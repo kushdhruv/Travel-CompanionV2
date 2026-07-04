@@ -1,0 +1,156 @@
+{
+  "schema_version": 3,
+  "group_id": "telegram:-1003605297142",
+  "group_title": "testin",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "186675376"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-1003605297142"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    }
+  },
+  "profile_variables": {
+    "demographics": {},
+    "behavioral_profile": {},
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "conversation_style": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "memory_events": [],
+    "group_persona": "",
+    "group_vibe": {},
+    "group_roles": {},
+    "group_constraints": [],
+    "user_personas": {
+      "186675376": {
+        "schema_version": 3,
+        "user_id": "186675376",
+        "display_name": "186675376",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-30T18:04:02.696Z",
+        "updated_at": "2026-06-30T18:04:02.696Z"
+      },
+      "6723722567": {
+        "schema_version": 3,
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-30T18:07:30.117Z",
+        "updated_at": "2026-06-30T18:07:30.117Z"
+      }
+    },
+    "travel_preferences": {}
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-30T18:04:02.696Z",
+  "trips": {},
+  "updated_at": "2026-07-01T23:08:30.076Z",
+  "type": "group"
+}

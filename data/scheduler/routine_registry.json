@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updated_at": "2026-07-03T07:23:29.385Z",
+  "targets": [
+    {
+      "group_id": "telegram:-1004348347570",
+      "group_title": "Sim",
+      "delivery": {
+        "channel": "telegram",
+        "to": "-1004348347570"
+      },
+      "active_trip_id": "trip_20260628_meghalaya",
+      "trip_status": "planning",
+      "trip_timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": null,
+        "end_date": null
+      },
+      "routines": {
+        "morning_brief": {
+          "enabled": true,
+          "local_time": "09:00"
+        },
+        "evening_checkin": {
+          "enabled": true,
+          "local_time": "21:00"
+        }
+      }
+    },
+    {
+      "group_id": "telegram:1708887445",
+      "group_title": "Direct Chat with 1708887445",
+      "delivery": {
+        "channel": "telegram",
+        "to": "1708887445"
+      },
+      "active_trip_id": "trip_20260701_badrinath_family_trip",
+      "trip_status": "planning",
+      "trip_timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": null,
+        "end_date": null
+      },
+      "routines": {
+        "morning_brief": {
+          "enabled": true,
+          "local_time": "09:00"
+        },
+        "evening_checkin": {
+          "enabled": true,
+          "local_time": "21:00"
+        }
+      }
+    }
+  ]
+}

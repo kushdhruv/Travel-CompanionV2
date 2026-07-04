@@ -1,0 +1,917 @@
+{
+  "city": "goa",
+  "commute_guide": {
+    "methods": [
+      {
+        "method": "flight",
+        "notes": "Best option for many first-time visitors, especially from North India; the video mentions one-way Delhi fares around Rs 4,000-5,000."
+      },
+      {
+        "method": "bus",
+        "notes": "An airport-to-city bus is presented as a cheaper alternative to taxis, with fares around Rs 200."
+      },
+      {
+        "method": "train",
+        "notes": "Main stations mentioned are Madgaon, Vasco da Gama, Karmali, and Thivim, but they are far from the main tourist areas."
+      },
+      {
+        "method": "scooter",
+        "notes": "Common for local movement and shown as roughly Rs 350 per day, but the video warns it can be risky for long distances or uncertain riders."
+      },
+      {
+        "method": "rental car",
+        "notes": "Presented as a more comfortable option for families or groups; rental cost mentioned around Rs 800-1,000 per day."
+      },
+      {
+        "method": "taxi/cab",
+        "notes": "Useful for airport transfers and safer nightlife travel, but can be expensive compared with bus or self-drive options."
+      }
+    ]
+  },
+  "scams_warnings": [
+    "Taxi transfers from airport or station to the hotel area can be expensive; the video suggests planning around Rs 1,500-2,000 one way if using a cab.",
+    "Parking fees are a recurring cost in Goa; the video mentions Rs 50 for scooter parking at many places.",
+    "Scooter travel is described as risky for some travelers, especially for long rides or unfamiliar roads.",
+    "Nightlife and casino visits require attention to transport safety; the video advises not to drink and then ride a scooter."
+  ],
+  "landmark_directory": {
+    "agueda_fort": "Popular fort for a North Goa day route.",
+    "reis_magos_fort": "Less crowded fort near the Mandovi river with scenic views.",
+    "chapora_fort": "Recommended for sunset.",
+    "basilica_of_bom_jesus": "Major church in Panaji; also known for the old mummy.",
+    "immaculate_conception_church": "Well-known church in Panaji.",
+    "dona_paula": "Evening viewpoint and scenic hangout spot.",
+    "st_anthony_church_querim_route": "Noted as a beautiful roadside stop during monsoon.",
+    "querim_beach": "Offbeat last beach of North Goa near the Maharashtra border.",
+    "arambol_beach": "Known for a more foreigner-heavy crowd and a less central vibe.",
+    "ashwem_beach": "Quieter beach next to Arambol, good for a calmer stay.",
+    "calangute_beach": "Busy beach with strong evening activity.",
+    "baga_beach": "Top party beach, heavy crowd, clubs, and nightlife.",
+    "candolim_beach": "Suggested as a practical stay base.",
+    "miramar_beach": "Included in the Panaji day route.",
+    "margao_colva_cabo_de_rama_route": "South Goa route highlighted for a different, calmer experience.",
+    "coco_jetty": "Starting point for the Grand Island water-sports day trip.",
+    "dudhsagar_waterfall_kulem_route": "Suggested as a longer day trip from Goa."
+  },
+  "dining_directory": {
+    "kolesco_lounge_bar": "Ashwem-area cafe/bar mentioned during the trip.",
+    "pure_veg_restaurants_candolim_area": "Several vegetarian restaurants are noted around Candolim and toward Calangute.",
+    "beach_clubs_baga_calangute": "Beachside eating and drinking spots that become active in the evening.",
+    "casino_buffet_drinks": "Casinos are described as offering food and unlimited drinks in entry packages.",
+    "local_shop_liquor_outlets": "Authorized liquor shops are mentioned for MRP sales and proper billing.",
+    "goan_feni_shops": "Local drink and souvenir options.",
+    "cashew_shops": "Popular gift item shops commonly found around tourist areas."
+  },
+  "vlog_insights": {
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "video_id": "2t_U2XFAzNA",
+        "trip_style_tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_2t_U2XFAzNA",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "video_id": "2t_U2XFAzNA",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ],
+    "itinerary_patterns": [
+      {
+        "text": "Start mornings with forts and churches, rest through the hottest part of the day, and move to beaches after 4 PM.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "A 3-day Goa plan is framed as: North Goa on day 1, Panaji and nearby heritage on day 2, South Goa on day 3.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Add a 4th day for water sports and a 5th day for Dudhsagar Waterfall if time allows.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "First-time visitors are encouraged to base themselves near Candolim, Calangute, or Baga for easier access to the main tourist circuit.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ],
+    "local_tips": [
+      {
+        "text": "Visit from September to March for the best weather window according to the video.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "For a quieter and more offbeat feel, consider Arambol, Ashwem, or Querim.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Grand Island water sports are better planned as a morning day trip and are said to be closed during monsoon.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "If staying longer, choose a base that reduces airport or station transfer pain since Goa's key rail and air points are spread out.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Panaji is useful for heritage, river views, dolphins, and casinos.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Evening in Goa is framed as the best time for beaches, clubs, and nightlife.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ],
+    "place_mentions": [
+      {
+        "text": "new mopa airport",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "querim beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "st. anthony church",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "candolim beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "calangute beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "baga beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "arambol beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "ashwem beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "reis magos fort",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "aguada fort",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "chapora fort",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "panaji",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "mandovi river",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "dona paula",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "basilica of bom jesus",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "immaculate conception church",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "miramar beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "majorda beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "colva beach",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "cabo de rama fort",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "indian naval aviation museum",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "coco jetty",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "dudhsagar waterfall",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "kulem",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ],
+    "warnings": [
+      {
+        "text": "Monsoon can close cave access near Querim and can limit water-sports activity.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Afternoon beach sitting is discouraged because of heat.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Scooter riding is not recommended for everyone because of accident risk and long-distance comfort issues.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Casino visits have dress and baggage restrictions, and mobile photos/videos are not allowed in gaming areas.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Drinkers are advised to use a cab rather than a scooter at night.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ],
+    "experience_summaries": [
+      {
+        "text": "Goa is presented as a place worth visiting multiple times, not just once, because different zones offer different moods.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "North Goa is the crowd, party, and classic first-timer circuit, while South Goa is calmer and more relaxed.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Querim, Arambol, and Ashwem are highlighted as ways to see a less standard Goa beyond the usual beach hotspots.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "The video positions Goa as especially strong for friend groups, couples, and package-based comfort travel, but still workable on a tight budget.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      },
+      {
+        "text": "Nightlife, beaches, forts, churches, and cafe stops are the core mix that makes the trip feel complete.",
+        "source_url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "friends_group",
+          "trip_vibe": "fun_spontaneous",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "scam_warning",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:53:04.310Z"
+      }
+    ]
+  },
+  "last_updated": "2026-06-26T19:13:52.970Z",
+  "city_insights": {
+    "overview": [
+      "Goa planning depends on base choice: North Goa for nightlife and busy beaches, quieter North for Ashwem/Arambol, South Goa for calmer beach days.",
+      "Transport choices shape the trip: scooter is flexible but risky for some groups, taxis are expensive, and rental cars suit families or luggage-heavy groups."
+    ],
+    "landmarks": [
+      "Aguada Fort and Reis Magos Fort: easy North/Panjim-side heritage stops with views.",
+      "Chapora Fort: popular sunset point; expect crowds and heat on the climb.",
+      "Basilica of Bom Jesus and Panaji churches: best for a heritage/culture half day.",
+      "Dona Paula and Miramar: light Panaji-side evening stops.",
+      "Baga and Calangute: busy nightlife and crowd-heavy beach belt.",
+      "Candolim: practical first-timer base with access to North Goa routes.",
+      "Ashwem, Arambol, Querim: quieter/offbeat North Goa beach choices.",
+      "Colva, Cabo de Rama, and South Goa routes: calmer beach day option away from Baga/Calangute.",
+      "Dudhsagar Waterfall: long day trip; verify access, season, and rules live."
+    ],
+    "food": [
+      "Beach shacks and clubs are convenient around Baga/Calangute but can be pricier in peak hours.",
+      "Vegetarian restaurants are easier around Candolim/Calangute than remote beach stretches.",
+      "Cashew, feni, and local liquor shopping should be done from authorized shops with proper billing.",
+      "Plan food stops by beach belt; long cross-Goa rides just for one restaurant can waste the day."
+    ],
+    "commute": [
+      "Airport or station transfers can be expensive; compare bus, prebooked cab, and rental options before arrival.",
+      "Scooters are flexible for confident riders, but avoid long unfamiliar rides, rain, and drinking before riding.",
+      "Rental cars are better for families, groups, luggage, and South Goa routes.",
+      "Taxis are useful at night but fares should be confirmed upfront.",
+      "Ferry crossings can be scenic and useful on some routes when timing works."
+    ],
+    "scams_warnings": [
+      "Airport/station taxi transfers can be costly; plan fares before landing.",
+      "Late-night taxi overcharging is common around party zones; confirm fare before boarding.",
+      "Do not drink and ride scooters after clubs, casinos, or beach shacks.",
+      "Parking fees add up at beaches and forts; keep small cash.",
+      "Water sports and Dudhsagar access can close in monsoon or bad weather; verify live before booking.",
+      "Scooter rental condition, fuel, helmet, and police checks need attention before leaving the shop."
+    ],
+    "stay_areas": [
+      "Candolim is a practical first-timer base for North Goa access without being as chaotic as Baga.",
+      "Baga/Calangute suits nightlife-first groups that accept crowds and higher prices.",
+      "Ashwem/Arambol suits quieter, slower, more offbeat trips.",
+      "Panjim works for heritage, casinos, and central access, but not a beach-first stay.",
+      "South Goa suits couples/families wanting calmer beaches and fewer party logistics."
+    ],
+    "itinerary_patterns": [
+      "Three-day first-timer route: North Goa beaches/forts, Panaji churches/heritage, South Goa or quieter beaches.",
+      "Do forts/churches in the morning, rest in afternoon heat, then beaches after 4 PM.",
+      "Add Grand Island or water sports as a dedicated morning activity, not after a late party night.",
+      "Keep Dudhsagar as a separate long day with live rule/weather checks."
+    ],
+    "budget_tips": [
+      "Budget for transfers, parking, fuel, and night taxis; Goa is not only beach costs.",
+      "Scooter is cheaper but only sensible for confident, sober riders in good weather.",
+      "Families/groups may save stress with rental cars despite higher daily cost.",
+      "Choose stay base carefully to reduce repeated long taxi rides."
+    ],
+    "season_weather": [
+      "September to March is the easier weather window for mainstream beach plans.",
+      "Monsoon makes Goa greener but can close water sports, affect Dudhsagar rules, and make scooter rides risky.",
+      "Peak season brings higher rates and heavier beach/club crowds; book stay and transport early."
+    ],
+    "local_tips": [
+      "Base near the part of Goa you will actually use; North-to-South zigzags waste time.",
+      "Keep nightlife transport decided before drinking starts.",
+      "Use quieter beaches when the group wants conversation, photos, or family time instead of party crowds."
+    ],
+    "audience_fit": {
+      "friends": [
+        "Baga/Calangute nightlife, forts, beach hopping, water sports, and casino evenings work if sober transport is sorted."
+      ],
+      "couples": [
+        "Ashwem, South Goa, sunset forts, and slower beach cafes fit better than crowded party belts."
+      ],
+      "family": [
+        "Candolim, Panaji heritage, rental car movement, and South Goa beaches are safer than scooter-heavy party routes."
+      ],
+      "solo": [
+        "Scooter freedom is useful for confident riders; avoid isolated late-night beach movement and keep return transport fixed."
+      ],
+      "mixed": [
+        "Split party seekers and calm-beach preferences by choosing a balanced base like Candolim and optional evenings."
+      ]
+    },
+    "trip_length_fit": {
+      "half_day": [
+        "Choose one beach belt or one Panaji heritage loop only."
+      ],
+      "one_day": [
+        "Aguada/Reis Magos or Chapora, one beach belt, sunset, and dinner near the stay base."
+      ],
+      "weekend_2_3_days": [
+        "North Goa, Panaji heritage, and South/quiet beach day."
+      ],
+      "short_trip_4_7_days": [
+        "Add water sports, Dudhsagar if open, quieter beaches, and slower cafe/beach recovery days."
+      ],
+      "under_1_month": [
+        "Rotate bases between North, Panaji, and South Goa to avoid long daily rides and explore beaches at a slower pace."
+      ]
+    }
+  }
+}

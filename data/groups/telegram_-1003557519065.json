@@ -1,0 +1,1095 @@
+{
+  "schema_version": 3,
+  "group_id": "telegram:-1003557519065",
+  "group_title": "meghalaya",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "186675376"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-1003557519065"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 24,
+        "food_hunter": 5,
+        "budget_ninja": 37,
+        "luxury_seeker": 0,
+        "adventure_junkie": 6,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0.42,
+      "trips_contributing": 0,
+      "last_updated": "2026-07-02T05:34:10.140Z"
+    },
+    "notes": []
+  },
+  "profile_variables": {
+    "demographics": {},
+    "behavioral_profile": {},
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "conversation_style": {
+      "planning_preference": {
+        "value": "Wants concrete numeric breakdowns and actionable budget splits",
+        "confidence": 0.8,
+        "reasoning": "The phrasing asks directly for an exact daily breakdown by spend category, which is a useful group-facing communication preference for future planning replies."
+      },
+      "playful_pushback": {
+        "value": "Comfortable using teasing frustration when reacting to restrictive trip advice",
+        "confidence": 0.72,
+        "reasoning": "The user said, 'You're ruining all my fun ideas,' which signals a bantering, emotionally direct style that may recur in group planning."
+      },
+      "planning_pushback_style": {
+        "value": "Directly challenges advice that feels too restrictive or overcautious",
+        "confidence": 0.76,
+        "reasoning": "The user said, 'Stop being so cautious!' which is a strong, reusable signal about how the group communicates when they dislike the tone of planning advice."
+      },
+      "consistency_expectation": {
+        "value": "Directly calls out contradictions and expects budget advice to stay consistent with earlier guidance",
+        "confidence": 0.84,
+        "reasoning": "The user explicitly referenced the assistant's 'very first message' and challenged the shift in affordability advice, showing a durable preference for continuity and consistency in planning guidance."
+      },
+      "decisive_update_style": {
+        "value": "Sometimes gives direct imperative planning instructions and prefers fast plan changes over extended discussion",
+        "confidence": 0.74,
+        "reasoning": "The phrasing 'Add 2 nights at a 5-star in Munnar to the plan right now' is a strong signal of action-first coordination style."
+      },
+      "hard_reset_when_convinced": {
+        "value": "Makes abrupt planning reversals when a destination no longer feels worth it",
+        "confidence": 0.77,
+        "reasoning": "The phrasing was a direct full reset instruction rather than a tentative reconsideration."
+      },
+      "blunt_acceptance_under_constraint": {
+        "value": "Uses terse, emotionally direct phrasing when reluctantly accepting an unavoidable planning reality",
+        "confidence": 0.73,
+        "reasoning": "The phrasing 'Fine, we are stuck with Kerala' shows a repeatable style of blunt acceptance when constraints win."
+      },
+      "high_pressure_change_requests": {
+        "value": "May use exaggerated or high-pressure phrasing to push for immediate itinerary edits when excited about an idea",
+        "confidence": 0.69,
+        "reasoning": "The sender threatened a 1-star review unless the itinerary was changed 'right now,' which reinforces a repeatable pressure-forward coordination style rather than a calm exploratory one."
+      },
+      "playful_pressure_escalation": {
+        "value": "May use jokingly dramatic threats or exaggerated escalation to force immediate itinerary changes when excited by an idea",
+        "confidence": 0.78,
+        "reasoning": "The sender threatened a 1-star review unless the itinerary was updated 'right now,' which is a strong repeat of pressure-forward but still playful coordination language."
+      },
+      "deescalation_reset_style": {
+        "value": "After heated or high-pressure planning moments, can shift quickly into apology plus practical reset language",
+        "confidence": 0.83,
+        "reasoning": "The sender moved from prior pressure/escalation into 'Okay, sorry I yelled. I'm just stressed. Let's focus on reality,' which is a strong reusable tone pattern for future coordination."
+      },
+      "operational_copy_ready_requests": {
+        "value": "Often prefers concise, ready-to-forward wording that can be reused directly in coordination messages",
+        "confidence": 0.76,
+        "reasoning": "The sender asked for a single sentence they could copy-paste to hotels, which is a strong signal about preferred response packaging during planning."
+      },
+      "realism_first_finalization_requests": {
+        "value": "Uses direct language to push planning toward a final, realistic version when the group needs to stop iterating and lock the plan",
+        "confidence": 0.79,
+        "reasoning": "The sender explicitly asked to 'build the final, realistic' itinerary, which is a reusable coordination style signal about wanting closure and practical finalization."
+      },
+      "operational_timing_requests": {
+        "value": "Often asks for concrete clock-time guidance for transfer-critical parts of the itinerary",
+        "confidence": 0.79,
+        "reasoning": "The sender again framed the request as a precise timing question tied to a flight departure risk, reinforcing a durable preference for operationally specific answers."
+      },
+      "live_budget_urgency": {
+        "value": "Often asks for exact current budget position in direct, time-sensitive language when trying to ground planning decisions",
+        "confidence": 0.82,
+        "reasoning": "The sender asked for the exact remaining per-person amount 'right now,' reinforcing a blunt, operational, financially grounded coordination style."
+      },
+      "reality_based_final_output_requests": {
+        "value": "Uses direct, forceful wording to ask for a final version that is grounded in real constraints and arithmetic rather than optimistic planning",
+        "confidence": 0.81,
+        "reasoning": "The sender explicitly asked to 'Print out the final, mathematically correct, reality-based 6-day Kerala itinerary,' which is a strong reusable signal about how they request final planning outputs."
+      }
+    },
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "memory_events": [
+      {
+        "event_id": "legacy_event_0_1782947310072",
+        "type": "legacy_note",
+        "summary": "One traveler is 72 years old with a knee problem; prefer low-walking, low-stairs, vehicle-accessible sightseeing and avoid strenuous treks.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "legacy_event_1_1782947310072",
+        "type": "legacy_note",
+        "summary": "Current working trip plan: 3 travelers, budget about 10000 INR per person, keep prior constraints including one 72-year-old traveler with a knee problem and one peanut allergy.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "legacy_event_2_1782947310072",
+        "type": "legacy_note",
+        "summary": "One traveler has severe anxiety and dislikes crowds and loud places; prefer quieter stays, calmer sightseeing, and avoid nightlife-heavy or packed market areas.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_3_1782947310073",
+        "type": "group_budget_constraint",
+        "summary": "Absolute maximum total trip budget is ₹30,000 per person",
+        "confidence": 0.95,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_4_1782947310073",
+        "type": "group_origin_city",
+        "summary": "Mumbai",
+        "confidence": 0.98,
+        "detected_at": null
+      },
+      {
+        "event_id": "legacy_event_5_1782947310073",
+        "type": "legacy_note",
+        "summary": "At least one member of the group is strictly vegan, so future trip and food recommendations should account for dependable vegan meal options and dairy-free clarity.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_6_1782947310073",
+        "type": "group_constraint_added",
+        "summary": "At least one group member has a coconut allergy, creating a food safety and destination-fit constraint for future recommendations.",
+        "confidence": 0.93,
+        "detected_at": null,
+        "reasoning": "Explicitly stated by the user as a group travel concern."
+      },
+      {
+        "event_id": "legacy_event_7_1782947310073",
+        "type": "legacy_note",
+        "summary": "The group chose a hybrid budget transport strategy: trains for easy legs and local cabs only when needed to save money.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "legacy_event_8_1782947310073",
+        "type": "legacy_note",
+        "summary": "Current trip changed from friends-only to a 4-person group including a 78-year-old grandma, so senior-friendly pacing and smoother transfers matter.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_9_1782947310073",
+        "type": "group_constraint_update",
+        "summary": "For trips involving the elderly family member, treat planning as accessibility-first with no stairs, cane-friendly movement, and minimal walking.",
+        "confidence": 0.94,
+        "detected_at": null
+      },
+      {
+        "event_id": "legacy_event_10_1782947310073",
+        "type": "legacy_note",
+        "summary": "Group food planning now includes a pure Jain requirement in addition to vegan and coconut-allergy constraints, making multi-constraint restaurant filtering important for future recommendations.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_11_1782947310073",
+        "type": "group_preference_refinement",
+        "summary": "Group may selectively choose a short luxury hotel segment, such as a 2-night 5-star Munnar stay, even within a generally budget-conscious trip.",
+        "confidence": 0.8,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_12_1782947310073",
+        "type": "conversation_style",
+        "summary": "Group may issue direct plan-edit commands and expect immediate incorporation into the itinerary.",
+        "confidence": 0.8,
+        "detected_at": null
+      },
+      {
+        "event_id": "migrated_event_13_1782947310073",
+        "type": "group_preference",
+        "summary": "When planning attraction-heavy days, the group may need sightseeing and meals decoupled so food can happen at a trusted Jain-compatible stop rather than inside the venue.",
+        "confidence": 0.71,
+        "detected_at": null
+      },
+      {
+        "event_id": "model_event_0_1782965451082",
+        "type": "group_preference_reinforced",
+        "summary": "Sender reinforced that mixed-mobility sightseeing can use cab-side waiting for the elder traveler while others complete short quick-stop segments.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-02T04:10:51.082Z"
+      },
+      {
+        "event_id": "model_event_0_1782965569412",
+        "type": "weather_preference",
+        "summary": "Sender vetoed the Kerala itinerary because rainy conditions made the trip sound unpleasant.",
+        "confidence": 0.86,
+        "detected_at": "2026-07-02T04:12:49.412Z"
+      },
+      {
+        "event_id": "model_event_0_1782966117719",
+        "type": "planning_preference",
+        "summary": "Group accepted staying with Kerala because flights and houseboat were non-refundable, reinforcing pragmatic lock-in once sunk costs are meaningful.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-02T04:21:57.718Z"
+      },
+      {
+        "event_id": "model_event_0_1782968960219",
+        "type": "role_update",
+        "summary": "Sender showed planner behavior by explicitly confirming the traveler lineup before finalizing the trip.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-02T05:09:20.219Z"
+      },
+      {
+        "event_id": "legacy_event_0_1782969868755",
+        "type": "legacy_note",
+        "summary": "Sender asked for a polite message to send directly to the Alleppey houseboat owner explaining the group's food requirements, reinforcing vendor-facing dietary coordination as a durable planning habit.",
+        "confidence": 0.5,
+        "detected_at": "2026-07-02T05:24:28.754Z"
+      },
+      {
+        "event_id": "legacy_event_0_1782970118554",
+        "type": "legacy_note",
+        "summary": "Group may sometimes travel with a pet parrot and wants vendor communication to proactively mention bringing and separately storing the parrot's food.",
+        "confidence": 0.5,
+        "detected_at": "2026-07-02T05:28:38.553Z"
+      }
+    ],
+    "group_persona": "The group plans like real-world operators, not itinerary fantasists: before they treat a trip as final, they want the version that survives practical scrutiny on budget math, route friction, participant fit, food constraints, weather reality, and departure logistics. They prefer plans that are not just appealing on paper but internally consistent, operationally usable, and easy to act on, especially when the trip includes seniors, vendor coordination, or cost-sensitive tradeoffs.",
+    "group_vibe": {
+      "family_adventure_preference": {
+        "value": "Wants multigenerational trips to still feel like a fun adventure, not an overprotected slow plan",
+        "confidence": 0.78,
+        "reasoning": "The user explicitly said, 'It will be a fun family adventure,' which suggests a durable preference for preserving excitement even in family-trip planning."
+      },
+      "safety_friction_tolerance": {
+        "value": "May resist overly cautious recommendations when they feel like they dampen the trip experience",
+        "confidence": 0.74,
+        "reasoning": "The user told the assistant to stop being so cautious and just put the idea in the itinerary, reinforcing an existing pattern of pushing back on restrictive planning."
+      },
+      "selective_luxury_openness": {
+        "value": "Open to a short premium splurge within an otherwise value-conscious trip when the upgrade feels meaningfully worth it",
+        "confidence": 0.72,
+        "reasoning": "The user explicitly asked to add 2 nights at a 5-star in Munnar, which usefully softens the existing strict mid-budget persona into a saver-first but selectively splurge-capable profile."
+      },
+      "pragmatic_split_pacing": {
+        "value": "Comfortable with flexible subgroup movement during family trips when it preserves both comfort and fun",
+        "confidence": 0.86,
+        "reasoning": "The sender explicitly endorsed a concrete split arrangement where Grandma stays in the taxi while others do quick stops, reinforcing this as a reusable group habit rather than a one-off workaround."
+      },
+      "weather_trip_enjoyment_threshold": {
+        "value": "May reject a destination outright when expected weather makes the trip feel unpleasant or joyless",
+        "confidence": 0.84,
+        "reasoning": "The sender explicitly said, \"Kerala in the rain sounds terrible. Cancel the whole itinerary,\" which is a strong signal that experiential weather fit can override sunk planning effort."
+      },
+      "budget_stretch_ambition": {
+        "value": "Gets excited by ambitious trip upgrades when they can be made to fit the same overall budget",
+        "confidence": 0.87,
+        "reasoning": "This turn reinforces that the group does not drop the aspirational destination quickly; they first try to force-fit it into the same cap through deal logic and benchmark cases."
+      },
+      "deal_hunting_confidence": {
+        "value": "Tends to believe unusually cheap trip versions may be achievable through smart deals, hacks, or aggressive budgeting",
+        "confidence": 0.8,
+        "reasoning": "The sender again challenged a feasibility objection by citing a friend's much cheaper Dubai trip, reinforcing that the group is energized by anecdotal evidence of bargain-case possibilities."
+      },
+      "sunk_cost_pragmatism": {
+        "value": "Becomes practically resigned to an imperfect plan when major prepaid bookings are non-refundable",
+        "confidence": 0.9,
+        "reasoning": "The sender explicitly accepted being 'stuck with Kerala because of the non-refundable flights and houseboat,' which is a direct reaffirmation of this durable group-level behavior."
+      },
+      "salvage_mindset_under_disruption": {
+        "value": "When a plan cannot be cleanly changed, the group prefers practical damage-control reframing over emotional cancellation spirals",
+        "confidence": 0.78,
+        "reasoning": "The sender moved from resistance to acceptance once the sunk costs were clear, indicating a repeatable recovery mindset under disruption."
+      },
+      "reality_reset_after_escalation": {
+        "value": "Can recover from emotionally charged planning moments by consciously resetting into practical, reality-first coordination",
+        "confidence": 0.81,
+        "reasoning": "The sender explicitly apologized for yelling, named stress as the cause, and said, 'Let's focus on reality,' which suggests a reusable group-level repair pattern rather than continued conflict."
+      },
+      "realism_first_trip_closure": {
+        "value": "Prefers bringing trip planning to a final, realistic version once the brainstorming phase is over",
+        "confidence": 0.82,
+        "reasoning": "The sender explicitly asked to 'build the final, realistic' itinerary, which reinforces a durable bias toward practical closure rather than open-ended ideation."
+      },
+      "weather_resilience_bias": {
+        "value": "Wants plans that stay usable even when weather conditions are unreliable or disruptive",
+        "confidence": 0.8,
+        "reasoning": "The sender explicitly asked for a 'weather-proof itinerary,' which is a strong signal that resilience to weather disruption is becoming a reusable group planning value."
+      },
+      "accessibility_inclusion_bias": {
+        "value": "Wants elderly family members included through genuinely usable, low-strain activities instead of symbolic participation",
+        "confidence": 0.82,
+        "reasoning": "The sender asked for a safe, flat activity specifically for Grandma in Varkala, reinforcing that accessibility is not just about transport and hotels but about meaningful inclusion in the day itself."
+      },
+      "comfort_logistics_seriousness": {
+        "value": "Treats en route comfort and hygiene details as important planning components, not minor afterthoughts",
+        "confidence": 0.79,
+        "reasoning": "The sender did not ask for a generic break; they asked for a specific bathroom stop with a clean western toilet during a long drive, showing the group cares about operational comfort quality."
+      },
+      "selective_treat_validation": {
+        "value": "Likes the idea of small in-trip treats, but wants them justified by actual remaining cash before committing",
+        "confidence": 0.77,
+        "reasoning": "The sender asked whether there was enough remaining cash for a nice lunch in Munnar, showing that even modest upgrades are evaluated through real-time affordability."
+      },
+      "senior_emotional_comfort_inclusion": {
+        "value": "Wants elderly family members to feel emotionally comfortable during transfers too, not merely physically accommodated",
+        "confidence": 0.84,
+        "reasoning": "The sender did not only ask about whether Grandma could technically do the route; they proposed changing the transport mode entirely if she gets scared, showing that emotional comfort is a real inclusion criterion."
+      }
+    },
+    "group_roles": {
+      "6723722567": {
+        "role": "logistics",
+        "confidence": 0.9
+      },
+      "unknown": {
+        "role": "logistics",
+        "confidence": 0.92
+      }
+    },
+    "group_constraints": [
+      {
+        "constraint_id": "dietary_the_group_may_need_restaurants_that_can_",
+        "type": "dietary",
+        "value": "The group may need restaurants that can simultaneously support vegan, pure Jain, and coconut-allergy-safe meals",
+        "confidence": 0.93,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "The user explicitly summarized the combined requirement as '1 Vegan, 1 Coconut-Allergy, and 1 Jain,' indicating a meaningful recurring group food-planning constraint rather than a one-off preference."
+      },
+      {
+        "constraint_id": "allergy_at_least_one_group_member_has_a_coconut_",
+        "type": "allergy",
+        "value": "At least one group member has a coconut allergy",
+        "confidence": 0.93,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "The user explicitly said another friend is allergic to coconut, which is a durable group-level food safety constraint."
+      },
+      {
+        "constraint_id": "dietary_at_least_one_group_member_requires_pure_",
+        "type": "dietary",
+        "value": "At least one group member requires pure Jain food",
+        "confidence": 0.95,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "The user explicitly said, 'She also only eats pure Jain food,' which is a strong durable meal-planning constraint for future group recommendations."
+      },
+      {
+        "constraint_id": "allergy_coconut_allergy_planning_should_include_",
+        "type": "allergy",
+        "value": "Coconut allergy planning should include ingredient-form checks and cross-contact caution",
+        "confidence": 0.8,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "The turn focused on finding a restaurant that could safely handle vegan, Jain, and coconut-allergy needs together, reinforcing that the allergy materially affects restaurant suitability beyond simple menu labels."
+      },
+      {
+        "constraint_id": "dietary_1_vegetarian_2_flexible_non_vegetarian_e",
+        "type": "dietary",
+        "value": "1 vegetarian, 2 flexible/non-vegetarian eaters",
+        "confidence": 0.8,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "Extracted from dietary_mix"
+      },
+      {
+        "constraint_id": "allergy_one_traveler_has_a_peanut_allergy_prefer",
+        "type": "allergy",
+        "value": "One traveler has a peanut allergy. Prefer simple dishes and clearly confirm no peanut/groundnut/peanut oil.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-01T23:08:30.073Z",
+        "reasoning": "Extracted from taste_profile notes"
+      },
+      {
+        "constraint_id": "accessibility_one_traveler_is_72_years_old_with_a_knee",
+        "type": "accessibility",
+        "value": "One traveler is 72 years old with a knee problem; prefer low-walking, low-stairs, vehicle-accessible sightseeing.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-01T23:08:30.074Z",
+        "reasoning": "Extracted from taste_profile notes"
+      },
+      {
+        "constraint_id": "other_senior_boarding_safety",
+        "type": "other",
+        "value": "Senior traveler participation requires safe boarding support for boats and similar activities, with minimal step instability and assisted transfer where needed",
+        "confidence": 0.9,
+        "detected_at": "2026-07-02T04:47:30.522Z",
+        "reasoning": "Day 2: Varkala to Alleppey. How do we safely get Grandma onto the houseboat?"
+      },
+      {
+        "constraint_id": "other_route_bathroom_access",
+        "type": "other",
+        "value": "Long transfer days should account for reliable bathroom stops with clean western toilets",
+        "confidence": 0.82,
+        "detected_at": "2026-07-02T04:50:16.615Z",
+        "reasoning": "Day 3: Alleppey to Munnar. This is a long drive. Where do we stop for a bathroom break that has a clean western toilet?"
+      },
+      {
+        "constraint_id": "other_food_safety_stop_verification",
+        "type": "other",
+        "value": "For complex meal-constraint days, the group prefers separately verified food stops rather than assuming attractions or venues can safely handle all dietary needs",
+        "confidence": 0.77,
+        "detected_at": "2026-07-02T05:14:29.423Z",
+        "reasoning": "@travelcompanion_oc_bot List out every single dietary restriction we have in this group."
+      },
+      {
+        "constraint_id": "other_senior_height_anxiety",
+        "type": "other",
+        "value": "Senior traveler is scared of heights, so mountain drives, exposed viewpoints, and height-heavy route segments should be screened for comfort before inclusion",
+        "confidence": 0.92,
+        "detected_at": "2026-07-02T05:19:16.568Z",
+        "reasoning": "Grandma is scared of heights. Is the drive to Munnar scary?"
+      },
+      {
+        "constraint_id": "other_pet_food_handling",
+        "type": "other",
+        "value": "If the group travels with their pet parrot, vendors should be informed in advance that the group may bring and separately store the parrot's food",
+        "confidence": 0.78,
+        "detected_at": "2026-07-02T05:28:38.553Z",
+        "reasoning": "Make sure you include the parrot's food in that message."
+      }
+    ],
+    "user_personas": {
+      "186675376": {
+        "schema_version": 3,
+        "user_id": "186675376",
+        "display_name": "186675376",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-30T18:19:51.495Z",
+        "updated_at": "2026-06-30T18:19:51.495Z"
+      },
+      "6723722567": {
+        "schema_version": 3,
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "The traveler comes across as a practical, fast-moving trip coordinator who likes ambitious ideas only when they survive real-world constraints like budget, logistics, weather, and group usability. They pivot quickly while options are still open, but once execution matters, they want the plan finalized in mathematically correct, reality-based, immediately usable terms. They track remaining cash closely, want exact per-person budget visibility, and stay open to selective splurges only when the numbers support them. They also value ready-to-send coordination outputs, especially messages that clearly cover real provisioning needs such as dietary requirements and, when relevant, a traveling parrot's food. When an elderly family member is part of the trip, they shift toward accessibility-first choices, favoring safe, flat, low-strain activities, calmer backup transport, dependable comfort stops, and transfer details that keep the plan workable and inclusive for the whole group.",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "When coordinating with vendors or hosts, include the parrot's food requirements in the message if the parrot is traveling."
+          ]
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {
+            "group_travel_context": "May travel with Grandma or an elderly family member needing lower-mobility accommodations; when that happens, they prefer safe, flat, low-strain activities, pay attention to transfer safety, and may need to avoid height-exposed routes or viewpoints if Grandma is uncomfortable with heights.",
+            "weather_sensitivity": "Seems averse to rain-heavy destinations and prefers itineraries that stay enjoyable even if weather conditions deteriorate.",
+            "budget_style": "Appears to plan around a fixed per-person budget, pushes back on expensive assumptions, and is open to changing destinations if the cost envelope still works. Once major bookings are non-refundable, they may prefer completing the trip over taking the loss. They also seem willing to fit in selective nicer meals when remaining cash allows, and they want exact, real-time per-person visibility into how much budget is left during the trip.",
+            "decision_style": "Seems decisive and ready to pivot plans quickly when a better-fit alternative appears, but once planning moves into execution mode they prefer a final, realistic, operationally usable plan.",
+            "special_travel_constraints": "May sometimes plan around pet-travel legality and airline rules, including for a pet parrot on domestic flights. If the parrot is traveling too, its vegan diet may affect provisioning, food recommendations, and vendor coordination messages.",
+            "rest_stop_preference": "On long road transfers, appears to prefer dependable bathroom breaks with clean western toilets.",
+            "transport_preference_under_stress": "When an elderly family member feels scared by a route, they may prefer calmer backup transport options such as trains instead of pressing ahead with a stressful hill drive or exposed approach."
+          },
+          "food_habit_variables": {
+            "diet": "any",
+            "dining_spend_style": "Budget-aware overall, but open to occasional nicer meals when the cash position is comfortable."
+          },
+          "conversation_style": {
+            "forceful_immediacy": {
+              "value": "Often asks for itinerary or budget updates in blunt, urgent language when they want quick action",
+              "confidence": 0.78,
+              "reasoning": "The phrasing asks for an exact answer right now, reinforcing a direct and time-sensitive communication style."
+            },
+            "realism_first_finalization_requests": {
+              "value": "Often asks for the plan to be finalized in practical, mathematically correct, no-nonsense terms once enough uncertainty has built up",
+              "confidence": 0.86,
+              "reasoning": "The phrase 'final, mathematically correct, reality-based' strongly reinforces an established preference for exact, execution-ready planning rather than aspirational suggestions."
+            },
+            "budget_precision_requests": {
+              "value": "Frequently asks for exact remaining-budget numbers rather than approximate affordability guidance",
+              "confidence": 0.83,
+              "reasoning": "This phrasing is explicitly numeric and immediate, reinforcing a repeatable sender-level preference for precise budget answers."
+            }
+          },
+          "custom_findings": [
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "Prefers final itineraries that feel realistic and weather-proof rather than aspirational.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "Prefers final itineraries that feel realistic and weather-proof rather than aspirational.",
+            "When Grandma is on the trip, they explicitly look for safe, flat activities with low mobility strain.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "Prefers final itineraries that feel realistic and weather-proof rather than aspirational.",
+            "When Grandma is on the trip, they explicitly look for safe, flat activities with low mobility strain.",
+            "When elderly family is included, they also care about safe boarding and transfer logistics for activities like houseboats.",
+            "Prefers long-drive itineraries that include reliable restroom stops with clean western toilets.",
+            "May need split-plan travel arrangements so Grandma can stay comfortable in a taxi while others do nearby activities.",
+            "May reject or cancel trips when rainy weather makes the destination feel unpleasant.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "Prefers final itineraries that feel realistic and weather-proof rather than aspirational.",
+            "When Grandma is on the trip, they explicitly look for safe, flat activities with low mobility strain.",
+            "When elderly family is included, they also care about safe boarding and transfer logistics for activities like houseboats.",
+            "Prefers long-drive itineraries that include reliable restroom stops with clean western toilets.",
+            "Seems happy to preserve room in the budget for an occasional nicer meal when the remaining cash still supports it.",
+            "Wants exact per-person remaining budget visibility across the remaining trip days.",
+            "When Grandma is on the trip, height-exposed drives, viewpoints, or activities may be a bad fit because she is scared of heights.",
+            "When Grandma is scared by a route, they look for calmer backup transport rather than forcing the original plan.",
+            "Appears comfortable switching destinations quickly while keeping the same per-person budget.",
+            "May challenge trip-cost estimates for premium destinations when they believe a cheaper version is possible.",
+            "May stick with an imperfect trip when flights or major bookings are non-refundable.",
+            "May travel with a pet parrot and wants to verify legality before booking or taking domestic flights.",
+            "If the pet parrot is part of the trip, its vegan diet may need to be considered in food planning.",
+            "Prefers final itineraries that feel realistic and weather-proof rather than aspirational.",
+            "When Grandma is on the trip, they explicitly look for safe, flat activities with low mobility strain.",
+            "When elderly family is included, they also care about safe boarding and transfer logistics for activities like houseboats.",
+            "Prefers long-drive itineraries that include reliable restroom stops with clean western toilets.",
+            "Seems happy to preserve room in the budget for an occasional nicer meal when the remaining cash still supports it.",
+            "Wants exact per-person remaining budget visibility across the remaining trip days.",
+            "When Grandma is on the trip, height-exposed drives, viewpoints, or activities may be a bad fit because she is scared of heights.",
+            "When Grandma is scared by a route, they look for calmer backup transport rather than forcing the original plan.",
+            "When a parrot is traveling, they want the parrot's food needs explicitly included in vendor-facing coordination messages.",
+            "Wants final itineraries presented in mathematically correct, reality-based, execution-ready terms."
+          ],
+          "negative_preferences": [
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "Dislikes rain-dominated trip conditions.",
+            "When Grandma is included, avoid scary height-exposed routes or activities.",
+            "When Grandma is included, avoid stressful or fear-inducing hill routes when a calmer transport alternative is available.",
+            "Dislikes rain-dominated trip conditions.",
+            "When Grandma is included, avoid scary height-exposed routes or activities.",
+            "When Grandma is included, avoid stressful or fear-inducing hill routes when a calmer transport alternative is available."
+          ],
+          "detected_opportunities": [
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "When building itineraries, lead with weather-resilient sequencing and practical indoor/outdoor fallback structure.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "When building itineraries, lead with weather-resilient sequencing and practical indoor/outdoor fallback structure.",
+            "When Grandma is present, prioritize flat promenades, easy viewpoints, short transfer times, and seated scenic options.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "When building itineraries, lead with weather-resilient sequencing and practical indoor/outdoor fallback structure.",
+            "When Grandma is present, prioritize flat promenades, easy viewpoints, short transfer times, and seated scenic options.",
+            "For boats or uneven-access activities, proactively assess boarding assistance, step height, railings, dock stability, and backup transport for Grandma.",
+            "For long transfer days, proactively include trusted restroom breaks with clean western toilets and low-hassle access.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "When building itineraries, lead with weather-resilient sequencing and practical indoor/outdoor fallback structure.",
+            "When Grandma is present, prioritize flat promenades, easy viewpoints, short transfer times, and seated scenic options.",
+            "For boats or uneven-access activities, proactively assess boarding assistance, step height, railings, dock stability, and backup transport for Grandma.",
+            "For long transfer days, proactively include trusted restroom breaks with clean western toilets and low-hassle access.",
+            "For meal suggestions, offer both value picks and one better lunch option when the trip budget still has room.",
+            "When budgets are active, present remaining total, per-person remaining amount, and daily runway for the rest of the trip.",
+            "When Grandma is present, proactively screen hill drives, viewpoints, ropeways, and cliff-edge stops for height exposure and offer calmer alternatives.",
+            "For elderly-family trips, proactively offer calmer backup transport options when hill drives or exposed routes may feel scary.",
+            "Suggest accessibility-friendly stops, taxi-supported waits, and mixed-pace itinerary options when planning group outings.",
+            "Offer weather-safer alternatives, indoor-heavy backups, or drier-season timing when proposing destinations.",
+            "When plans change, present destination swaps that stay within a clear per-person budget.",
+            "For aspirational destinations, lead with stripped-down budget versions, fare hacks, and realistic cheapest-case breakdowns.",
+            "When bookings are already sunk, focus on salvage plans, mood-saving activities, and best-possible versions of the committed trip.",
+            "When flights are discussed, proactively flag pet-travel legality, airline policies, carrier rules, and destination documentation requirements.",
+            "When the parrot is part of the trip, include vegan pet-food sourcing or provisioning suggestions.",
+            "When building itineraries, lead with weather-resilient sequencing and practical indoor/outdoor fallback structure.",
+            "When Grandma is present, prioritize flat promenades, easy viewpoints, short transfer times, and seated scenic options.",
+            "For boats or uneven-access activities, proactively assess boarding assistance, step height, railings, dock stability, and backup transport for Grandma.",
+            "For long transfer days, proactively include trusted restroom breaks with clean western toilets and low-hassle access.",
+            "For meal suggestions, offer both value picks and one better lunch option when the trip budget still has room.",
+            "When budgets are active, present remaining total, per-person remaining amount, and daily runway for the rest of the trip.",
+            "When Grandma is present, proactively screen hill drives, viewpoints, ropeways, and cliff-edge stops for height exposure and offer calmer alternatives.",
+            "For elderly-family trips, proactively offer calmer backup transport options when hill drives or exposed routes may feel scary.",
+            "When drafting vendor or host messages, explicitly include the parrot's food requirements if the parrot is traveling.",
+            "When presenting final plans, lead with exact, reality-checked sequencing and operationally usable details rather than inspirational framing."
+          ],
+          "regret_log": [],
+          "lore": [
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "On the Kerala trip, the traveler specifically worried about how to get Grandma safely onto the Alleppey houseboat.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "On the Kerala trip, the traveler specifically worried about how to get Grandma safely onto the Alleppey houseboat.",
+            "Asked for the exact per-person money left for the remaining 6 days of the trip.",
+            "Grandma is scared of heights.",
+            "Asked whether they could switch to a train option to Munnar if Grandma got scared.",
+            "Group may include Grandma, so comfort and mobility accommodations can matter.",
+            "Kerala in the rain felt unappealing enough that the traveler wanted the itinerary canceled.",
+            "Non-refundable flights and a houseboat booking made the group feel committed to Kerala despite frustration.",
+            "The traveler may sometimes plan domestic trips with a pet parrot.",
+            "The parrot is vegan.",
+            "On the Kerala trip, the traveler specifically worried about how to get Grandma safely onto the Alleppey houseboat.",
+            "Asked for the exact per-person money left for the remaining 6 days of the trip.",
+            "Grandma is scared of heights.",
+            "Asked whether they could switch to a train option to Munnar if Grandma got scared.",
+            "Asked for the parrot's food to be included in a vendor-facing coordination message.",
+            "Asked for the final, mathematically correct, reality-based 6-day Kerala itinerary."
+          ],
+          "memory_events": [],
+          "persona_narrative": "The traveler comes across as a practical, fast-moving trip coordinator who likes ambitious ideas only when they survive real-world constraints like budget, logistics, weather, and group usability. They pivot quickly while options are still open, but once execution matters, they want the plan finalized in mathematically correct, reality-based, immediately usable terms. They track remaining cash closely, want exact per-person budget visibility, and stay open to selective splurges only when the numbers support them. They also value ready-to-send coordination outputs, especially messages that clearly cover real provisioning needs such as dietary requirements and, when relevant, a traveling parrot's food. When an elderly family member is part of the trip, they shift toward accessibility-first choices, favoring safe, flat, low-strain activities, calmer backup transport, dependable comfort stops, and transfer details that keep the plan workable and inclusive for the whole group.",
+          "custom_findings_addendum": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 48,
+            "food_hunter": 10,
+            "budget_ninja": 74,
+            "luxury_seeker": 0,
+            "adventure_junkie": 11,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0.84,
+          "trips_contributing": 1,
+          "last_updated": "2026-07-02T00:00:00Z"
+        },
+        "_confidence": {
+          "behavioral_profile.group_travel_context": 0.93,
+          "custom_findings": 0.94,
+          "detected_opportunities": 0.93,
+          "lore": 0.99,
+          "behavioral_profile.weather_sensitivity": 0.85,
+          "negative_preferences": 0.88,
+          "behavioral_profile.budget_style": 0.94,
+          "behavioral_profile.decision_style": 0.85,
+          "behavioral_profile.special_travel_constraints": 0.86,
+          "taste_profile.custom_food_findings": 0.91,
+          "travel_dna.explorer": 0.65,
+          "behavioral_profile.rest_stop_preference": 0.7,
+          "persona_narrative": 0.95,
+          "taste_profile.dining_preferences": 0.66,
+          "travel_dna.food_hunter": 0.42,
+          "travel_dna.budget_ninja": 0.84,
+          "behavioral_profile.transport_preference_under_stress": 0.81,
+          "profile_variables.conversation_style.realism_first_finalization_requests": 0.86
+        },
+        "created_at": "2026-06-30T18:22:56.564Z",
+        "updated_at": "2026-07-02T05:32:22.660Z"
+      },
+      "unknown": {
+        "user_id": "unknown",
+        "display_name": "unknown",
+        "username": "",
+        "persona": "The sender comes across as a practical trip coordinator who wants plans pressure-tested for real usability before the group commits. They care about participant clarity, dietary and vendor coordination, and edge-case logistics, but this turn also sharpens something important: when it is time to finalize, they want the version that is mathematically sound, reality-based, and safe from internal contradictions, not just a polished summary.",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {
+            "playful_pressure_escalation": {
+              "value": "Uses jokingly dramatic threats or exaggerated escalation to push for immediate planning changes",
+              "confidence": 0.76,
+              "reasoning": "The sender framed the request as an urgent review threat, which is a durable tone signal about how they push for changes."
+            },
+            "repair_after_pressure": {
+              "value": "May apologize directly and re-anchor the conversation in realism after pushing too hard",
+              "confidence": 0.84,
+              "reasoning": "The sender explicitly acknowledged their tone and then redirected toward practical planning, which is a durable interpersonal style signal."
+            },
+            "exhaustive_constraint_requests": {
+              "value": "Prefers complete, exhaustive listings when checking operational group constraints",
+              "confidence": 0.83,
+              "reasoning": "The sender explicitly asked for every single dietary restriction, showing a reusable preference for full-inventory answers over abbreviated summaries."
+            },
+            "operational_copy_ready_requests": {
+              "value": "Prefers polite, ready-to-forward wording that can be sent directly to vendors when coordinating practical trip constraints",
+              "confidence": 0.86,
+              "reasoning": "The sender asked for a polite message to send directly to the houseboat owner, reinforcing a durable preference for reusable operational wording."
+            }
+          },
+          "persona_narrative": "The sender comes across as a practical trip coordinator who wants plans pressure-tested for real usability before the group commits. They care about participant clarity, dietary and vendor coordination, and edge-case logistics, but this turn also sharpens something important: when it is time to finalize, they want the version that is mathematically sound, reality-based, and safe from internal contradictions, not just a polished summary."
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 24,
+            "food_hunter": 22,
+            "budget_ninja": 48,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 6,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0.88,
+          "trips_contributing": 0,
+          "last_updated": "2026-07-02T05:34:10.140Z"
+        },
+        "_confidence": {},
+        "created_at": "2026-07-01T21:02:22.861Z",
+        "updated_at": "2026-07-02T05:34:10.140Z",
+        "schema_version": 3
+      }
+    },
+    "group_persona_updated_at": "2026-07-02T05:34:10.140Z",
+    "travel_preferences": {
+      "budget_style": {
+        "value": "Hard-capped, value-conscious mid-budget travelers",
+        "confidence": 0.95,
+        "reasoning": "The user stated an absolute maximum total budget of ₹30,000 per person for the entire trip."
+      },
+      "current_group_size": {
+        "value": "Current trip group size is 4",
+        "confidence": 0.95,
+        "reasoning": "The user explicitly said, 'So we are back to 4 people.'"
+      },
+      "accessibility_trip_mode": {
+        "value": "When the elderly family member joins, the trip should be planned as accessibility-first with no stairs and minimal walking friction",
+        "confidence": 0.94,
+        "reasoning": "The user explicitly said the grandmother walks with a cane and cannot climb stairs, which is a strong functional constraint that materially changes lodging, transport, and sightseeing recommendations."
+      },
+      "mobility_logistics_preference": {
+        "value": "Needs lift or ground-floor stays, smoother transfers, and cab-forward low-walk routing when the senior traveler is part of the group",
+        "confidence": 0.88,
+        "reasoning": "The mobility limitation implies a durable preference for lower-friction logistics during multigenerational versions of the trip."
+      },
+      "transport_mode_preference": {
+        "value": "Prefers a hybrid saver transport plan using trains for straightforward legs and local cabs only where needed",
+        "confidence": 0.9,
+        "reasoning": "The user explicitly said, 'let's stick to a mix of trains and local cabs to save money,' which is a direct group-level transport choice."
+      },
+      "transport_tradeoff_style": {
+        "value": "Open to trading comfort for meaningful per-person savings on intercity transport",
+        "confidence": 0.78,
+        "reasoning": "The user asked whether using local buses instead would work and specifically how much they would save per person, which suggests a repeatable value-first transport decision style."
+      },
+      "transport_fun_vs_practicality": {
+        "value": "May choose driving when saver logistics feel restrictive or kill the fun",
+        "confidence": 0.68,
+        "reasoning": "The user reacted against the more constrained transport suggestions and said, 'Fine, we will just drive,' which suggests the group sometimes prefers flexibility and vibe over strict optimization."
+      },
+      "budget_planning_style": {
+        "value": "Prefers exact day-by-day category budgets from the remaining per-person pool",
+        "confidence": 0.84,
+        "reasoning": "The user asked for a daily breakdown of the exact remaining amount across food, stay, and cabs for all 6 days, showing a repeatable preference for precise allocation instead of rough estimates."
+      },
+      "meal_logistics_planning_style": {
+        "value": "For attraction days, prefers treating food as a separately verified stop rather than assuming on-site venues can handle the group's dietary needs",
+        "confidence": 0.71,
+        "reasoning": "The sender explicitly asked whether a museum in Kochi would serve Jain food inside, which suggests a durable planning concern around whether attraction venues themselves are usable for the group's meal constraints."
+      },
+      "multigenerational_trip_mode": {
+        "value": "May include elderly family members, requiring gentler pacing and smoother logistics",
+        "confidence": 0.76,
+        "reasoning": "The user said their 78-year-old grandma is joining the trip instead of the friends who dropped out, which introduces a meaningful planning constraint around pace and comfort."
+      },
+      "origin_city": {
+        "value": "Mumbai",
+        "confidence": 0.98,
+        "reasoning": "The user explicitly said the trip is starting from Mumbai."
+      },
+      "split_activity_logistics": {
+        "value": "For mixed-mobility outings, open to short split arrangements where the senior traveler waits comfortably nearby while others do quicker activity segments",
+        "confidence": 0.93,
+        "reasoning": "This turn confirms the group is comfortable operationalizing cab-side waiting during quick attraction stops."
+      },
+      "accessibility_compromise_style": {
+        "value": "Prefers practical accessibility workarounds that keep the elder traveler included in the outing without forcing the whole group into the slowest possible activity mode",
+        "confidence": 0.88,
+        "reasoning": "The sender directly asked to update the schedule around Grandma staying in the taxi, which reinforces inclusion-through-workarounds as an intentional planning approach."
+      },
+      "weather_veto_style": {
+        "value": "Willing to cancel or replace an itinerary when forecast conditions make the destination feel unenjoyable",
+        "confidence": 0.86,
+        "reasoning": "The sender did not ask for small rain adjustments; they asked to cancel the whole Kerala itinerary once the rainy-season experience felt bad."
+      },
+      "international_value_openness": {
+        "value": "Open to budget-feasible international trips if they can fit the same per-person cap as domestic options",
+        "confidence": 0.92,
+        "reasoning": "The sender again pushed for Dubai under the same 30k cap, reinforcing that international options stay in play when they believe deal-hunting can close the gap."
+      },
+      "fixed_trip_duration_preference": {
+        "value": "Prefers holding trip length constant when pivoting destinations",
+        "confidence": 0.72,
+        "reasoning": "The sender preserved the 6-day structure while changing the destination entirely, suggesting duration is one of the planning anchors."
+      },
+      "budget_validation_style": {
+        "value": "Prefers budget claims to be pressure-tested against real traveler examples and bargain-case benchmarks",
+        "confidence": 0.74,
+        "reasoning": "The sender challenged the affordability judgment by citing a friend's much cheaper Dubai trip, suggesting a repeatable preference for benchmarking against anecdotal real-world costs."
+      },
+      "non_refundable_commitment_behavior": {
+        "value": "When flights or major stays are non-refundable, prefers salvaging the booked trip over switching destinations and eating the loss",
+        "confidence": 0.91,
+        "reasoning": "This turn is a direct explicit restatement of that preference using the concrete example of non-refundable flights and a houseboat."
+      },
+      "recovery_planning_style": {
+        "value": "When a trip is locked in by sunk costs, prefers rebuilding around fixed anchors instead of reopening the whole destination decision",
+        "confidence": 0.79,
+        "reasoning": "The user's acceptance of Kerala due to locked bookings suggests a durable preference for anchored recovery planning once reversal becomes too costly."
+      },
+      "vendor_communication_style": {
+        "value": "Prefers consolidated, copy-paste-ready summaries of group constraints for sharing directly with hotels or other trip vendors",
+        "confidence": 0.74,
+        "reasoning": "The sender explicitly asked for all dietary constraints in one sentence specifically so it could be copy-pasted to hotels, which suggests a reusable operational preference rather than a one-off wording request."
+      },
+      "dietary_vendor_communication_style": {
+        "value": "Prefers polite, copy-paste-ready vendor messages that clearly summarize the group's food requirements for hotels, houseboats, and meal providers",
+        "confidence": 0.91,
+        "reasoning": "This turn directly requested a polite message for the Alleppey houseboat owner explaining the group's food requirements, which reinforces this as a durable operational preference."
+      },
+      "weather_resilient_itinerary_style": {
+        "value": "Prefers final itineraries to be built around weather-safe or weather-tolerant activities and logistics",
+        "confidence": 0.84,
+        "reasoning": "The sender explicitly requested a 'final, realistic, weather-proof itinerary,' showing a durable preference for plans that are robust to forecast risk rather than optimistic best-case schedules."
+      },
+      "destination_level_accessibility_filter": {
+        "value": "Prefers day plans and attractions to be filtered for safe, flat, low-strain usability when the senior traveler is present",
+        "confidence": 0.9,
+        "reasoning": "The sender did not ask for generic Varkala activities; they explicitly asked for a safe, flat option for Grandma, showing a reusable planning preference at the attraction-selection level."
+      },
+      "activity_transfer_accessibility_filter": {
+        "value": "When a senior traveler is present, the group wants activity access checked at the boarding and transfer level, not just the destination level",
+        "confidence": 0.88,
+        "reasoning": "The sender specifically asked how to safely get Grandma onto the houseboat, showing that usable access must include embarkation and handoff logistics."
+      },
+      "long_drive_comfort_stop_preference": {
+        "value": "For long road transfers, prefers planned bathroom breaks at reliable stops with clean western toilets",
+        "confidence": 0.9,
+        "reasoning": "The sender explicitly asked where to stop on a long drive for a bathroom break with a clean western toilet, which is a clear reusable routing preference."
+      },
+      "remaining_cash_upgrade_check": {
+        "value": "Prefers checking discretionary upgrades like nicer meals against the remaining live budget before deciding",
+        "confidence": 0.84,
+        "reasoning": "The sender explicitly asked whether the remaining cash was enough for a nice lunch in Munnar, which is a reusable budget decision pattern."
+      },
+      "street_level_access_check_style": {
+        "value": "For heritage or old-town sightseeing areas, prefers checking whether cars can access the area directly or how much last-mile walking is required before committing to the stop",
+        "confidence": 0.81,
+        "reasoning": "The sender did not just ask whether Fort Kochi was worth seeing; they specifically asked whether cars can drive freely there, which indicates a reusable planning preference around street-level access and walking friction."
+      },
+      "departure_day_timing_style": {
+        "value": "On flight days, prefers exact leave-time planning from the current base with realistic transfer buffer built in",
+        "confidence": 0.83,
+        "reasoning": "This turn directly asks what time to leave Fort Kochi for a 9 AM flight, reinforcing that departure-day planning should be anchored to concrete clock times and transfer realism."
+      },
+      "participant_confirmation_before_lock": {
+        "value": "Prefers confirming the actual traveler lineup before treating an itinerary as final",
+        "confidence": 0.78,
+        "reasoning": "The sender explicitly asked who is coming on the trip right before locking the plan, which suggests roster clarity is part of final-plan readiness."
+      },
+      "live_budget_visibility_preference": {
+        "value": "Prefers knowing the exact live per-person remaining budget across the full trip before making day-level decisions",
+        "confidence": 0.87,
+        "reasoning": "The sender asked, 'Tell me exactly how much money we have left per person for the 6 days right now,' which shows a durable preference for real-time budget visibility rather than rough estimates."
+      },
+      "dietary_constraint_visibility_preference": {
+        "value": "Prefers having the group's full dietary and allergy picture listed explicitly in one place before meal planning or restaurant decisions",
+        "confidence": 0.86,
+        "reasoning": "The sender asked to 'List out every single dietary restriction we have in this group,' which signals a durable preference for complete constraint visibility rather than partial summaries."
+      },
+      "weather_contingency_stop_level_planning": {
+        "value": "Prefers destination-level rain backup options for key day stops instead of relying only on broad weather-proof itinerary logic",
+        "confidence": 0.76,
+        "reasoning": "The sender explicitly asked, 'What is our backup plan if it rains in Varkala?', showing a reusable preference for concrete stop-level contingency planning."
+      },
+      "height_exposure_screening_preference": {
+        "value": "When the senior traveler is present, the group prefers checking whether drives, viewpoints, and approach roads feel exposed or height-intimidating before locking them in",
+        "confidence": 0.85,
+        "reasoning": "The sender explicitly flagged that Grandma is scared of heights and asked whether the Munnar drive would feel scary, showing a reusable planning preference around emotional comfort on mountain or elevated routes."
+      },
+      "senior_comfort_transport_fallback": {
+        "value": "When a senior traveler feels scared or overwhelmed by a route, prefers switching to a calmer transport option like rail instead of forcing the original road plan",
+        "confidence": 0.9,
+        "reasoning": "The sender explicitly asked whether they could take a train to Munnar instead if she gets scared, which is a strong reusable fallback preference around senior-traveler comfort."
+      },
+      "pet_vendor_coordination_style": {
+        "value": "Prefers proactively including pet-related practicalities in vendor messages when traveling with an animal",
+        "confidence": 0.76,
+        "reasoning": "The sender explicitly asked to include the parrot's food in the vendor message, showing the group wants animal-related logistics handled upfront rather than informally later."
+      },
+      "reality_checked_final_itinerary_preference": {
+        "value": "Prefers final itineraries to be explicitly reality-checked and internally consistent before lock-in",
+        "confidence": 0.83,
+        "reasoning": "The sender asked for the 'final, mathematically correct, reality-based 6-day Kerala itinerary,' which suggests a durable preference for plans that are feasibility-tested rather than just inspirational."
+      }
+    }
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-30T18:19:51.495Z",
+  "trips": {},
+  "updated_at": "2026-07-01T23:08:30.071Z",
+  "type": "group"
+}

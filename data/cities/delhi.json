@@ -1,0 +1,2139 @@
+{
+  "city": "delhi",
+  "commute_guide": {
+    "methods": [
+      {
+        "name": "Delhi Metro",
+        "notes": [
+          "Best default option for budget sightseeing because autos can get expensive and traffic-heavy.",
+          "Useful for reaching Chandni Chowk, Sarojini Nagar, Qutub Minar and other major areas.",
+          "Expect heavy crowding, queues at entry/exit, and missed trains during peak times, Sundays and holidays."
+        ],
+        "suitability": [
+          "budget",
+          "solo",
+          "friends",
+          "mixed groups"
+        ]
+      },
+      {
+        "name": "DTC buses",
+        "notes": [
+          "Very cheap for short city hops, with fares mentioned around Rs 5 in the vlog.",
+          "Passengers should proactively collect tickets from the conductor after boarding.",
+          "Women may have free bus travel on eligible Delhi public buses."
+        ],
+        "suitability": [
+          "budget",
+          "local experience",
+          "solo",
+          "friends"
+        ]
+      },
+      {
+        "name": "Autos and ride-hailing",
+        "notes": [
+          "Autos may quote high rates around tourist areas, so compare with app-based options before accepting.",
+          "Ride-hailing priority bookings may still be unreliable in crowded areas."
+        ],
+        "suitability": [
+          "short hops",
+          "late evening",
+          "when metro is inconvenient"
+        ]
+      }
+    ]
+  },
+  "scams_warnings": [
+    {
+      "warning": "Pickpocketing and phone or wallet loss risk in dense markets and railway station areas.",
+      "areas": [
+        "railway stations",
+        "Chandni Chowk",
+        "crowded markets"
+      ],
+      "source_video_id": "XE1gzEmmQT4"
+    },
+    {
+      "warning": "Autos may overquote to tourists for short rides to landmarks.",
+      "areas": [
+        "India Gate routes",
+        "market exits",
+        "tourist areas"
+      ],
+      "source_video_id": "XE1gzEmmQT4"
+    },
+    {
+      "warning": "Air pollution can cause breathing discomfort and eye irritation, especially in winter months.",
+      "areas": [
+        "citywide"
+      ],
+      "source_video_id": "XE1gzEmmQT4"
+    },
+    {
+      "warning": "Heavy crowds and long queues are common on Sundays, festivals, Christmas and New Year periods.",
+      "areas": [
+        "Qutub Minar",
+        "Bangla Sahib",
+        "major tourist places",
+        "metro stations"
+      ],
+      "source_video_id": "XE1gzEmmQT4"
+    }
+  ],
+  "landmark_directory": {
+    "chandni_chowk": {
+      "name": "Chandni Chowk",
+      "notes": "Dense Old Delhi market area known for street food, shopping, crowds and pickpocket risk.",
+      "best_for": [
+        "street food",
+        "budget shopping",
+        "Old Delhi atmosphere"
+      ],
+      "watch_out_for": [
+        "crowds",
+        "phone and wallet safety",
+        "slow movement"
+      ]
+    },
+    "paranthe_wali_gali": {
+      "name": "Paranthe Wali Gali",
+      "notes": "Historic lane in Chandni Chowk with a handful of parantha shops, but also many wedding clothing shops nearby.",
+      "best_for": [
+        "fried paranthas",
+        "Old Delhi food walk",
+        "market wandering"
+      ],
+      "watch_out_for": [
+        "tourist hype",
+        "limited seating",
+        "crowds"
+      ]
+    },
+    "india_gate": {
+      "name": "India Gate",
+      "notes": "Popular public hangout with families, students, couples and snack stalls nearby.",
+      "best_for": [
+        "evening stroll",
+        "family outing",
+        "budget snacks"
+      ],
+      "watch_out_for": [
+        "pollution",
+        "crowds",
+        "overquoted autos"
+      ]
+    },
+    "sarojini_nagar_market": {
+      "name": "Sarojini Nagar Market",
+      "notes": "Budget fashion market popular with young shoppers, known for bargaining and brand-surplus style clothing.",
+      "best_for": [
+        "budget clothes",
+        "bargaining",
+        "friends shopping"
+      ],
+      "watch_out_for": [
+        "extreme crowding",
+        "slow walking",
+        "cashless payment dependence"
+      ]
+    },
+    "qutub_minar": {
+      "name": "Qutub Minar",
+      "notes": "Major heritage site with long queues on Sundays and holidays; mobile or QR ticketing can save time.",
+      "best_for": [
+        "heritage",
+        "photography",
+        "first-time Delhi sightseeing"
+      ],
+      "watch_out_for": [
+        "ticket queues",
+        "photo crowds",
+        "holiday congestion"
+      ],
+      "budget_note": "Entry was mentioned as around Rs 35 in the vlog."
+    },
+    "connaught_place": {
+      "name": "Connaught Place",
+      "notes": "Central Delhi evening area commonly called CP, useful for night strolling and food stops.",
+      "best_for": [
+        "evening hangout",
+        "central meeting point",
+        "food"
+      ],
+      "watch_out_for": [
+        "crowds",
+        "phone battery dependence for payments"
+      ]
+    },
+    "red_fort": {
+      "name": "Red Fort",
+      "notes": "Major Old Delhi landmark and photo stop, with security sensitivity and heavy tourist crowds.",
+      "best_for": [
+        "heritage",
+        "photos",
+        "Old Delhi route"
+      ],
+      "watch_out_for": [
+        "security restrictions",
+        "crowds in photos"
+      ]
+    },
+    "yamuna_river": {
+      "name": "Yamuna River",
+      "notes": "The vlog found the river area visually disappointing due to pollution, though migratory birds may be seen in winter.",
+      "best_for": [
+        "birdwatching in season"
+      ],
+      "watch_out_for": [
+        "pollution",
+        "rough surroundings"
+      ]
+    },
+    "gurudwara_bangla_sahib": {
+      "name": "Gurudwara Bangla Sahib",
+      "notes": "Peaceful spiritual stop with langar and kirtan; highlighted as one of the calmest places in Delhi.",
+      "best_for": [
+        "peaceful break",
+        "spiritual visit",
+        "families",
+        "solo travelers"
+      ],
+      "watch_out_for": [
+        "crowds on Sundays and holidays"
+      ]
+    },
+    "purana_qila": {
+      "name": "Purana Qila",
+      "notes": "Old Fort linked in the vlog to Sher Shah Suri, with layers of history, a museum, gate structures and a restored lake nearby.",
+      "best_for": [
+        "history",
+        "architecture",
+        "slow exploration"
+      ],
+      "watch_out_for": [
+        "underestimating how much time the site takes",
+        "pairing it with too many other stops in one day"
+      ]
+    },
+    "national_museum": {
+      "name": "National Museum",
+      "notes": "A major museum stop for a broad sweep of Indian history, art and artifacts, and the vlog recommends giving it several hours.",
+      "best_for": [
+        "history lovers",
+        "museum day",
+        "indoor sightseeing"
+      ],
+      "watch_out_for": [
+        "time pressure",
+        "museum fatigue"
+      ]
+    },
+    "gandhi_smriti": {
+      "name": "Gandhi Smriti",
+      "notes": "A memorial museum focused on Gandhi's final days, preserved belongings and reflective historical context.",
+      "best_for": [
+        "modern Indian history",
+        "reflective visit",
+        "solo travelers"
+      ],
+      "watch_out_for": [
+        "emotional intensity",
+        "rushing through the exhibits"
+      ]
+    },
+    "indira_gandhi_memorial": {
+      "name": "Indira Gandhi Memorial",
+      "notes": "Former residence converted into a museum that preserves political history and personal memorabilia.",
+      "best_for": [
+        "political history",
+        "museum visit",
+        "students"
+      ],
+      "watch_out_for": [
+        "time pressure if combined with multiple memorials in one day"
+      ]
+    },
+    "national_rail_museum": {
+      "name": "National Rail Museum",
+      "notes": "A good family-friendly stop for Indian Railways history, old engines, coaches, model trains and interactive exhibits.",
+      "best_for": [
+        "families",
+        "rail fans",
+        "children"
+      ],
+      "watch_out_for": [
+        "combining it with too many other attractions in the same day"
+      ]
+    },
+    "iskcon_temple": {
+      "name": "ISKCON Temple",
+      "notes": "A calm devotional stop in the Hare Krishna Hills with bhajans, kirtans and a peaceful atmosphere.",
+      "best_for": [
+        "spiritual visit",
+        "calm break",
+        "families"
+      ],
+      "watch_out_for": [
+        "planning around prayer timings if you want a quieter visit"
+      ]
+    },
+    "lotus_temple": {
+      "name": "Lotus Temple",
+      "notes": "A quiet Bahá'í worship space where the focus is on silence and open access rather than idol worship.",
+      "best_for": [
+        "architecture",
+        "quiet reflection",
+        "all religions"
+      ],
+      "watch_out_for": [
+        "crowds at peak times"
+      ]
+    },
+    "safdarjung_tomb": {
+      "name": "Safdarjung Tomb",
+      "notes": "A Mughal-era tomb set in formal gardens and useful for pairing with nearby green spaces and photography.",
+      "best_for": [
+        "architecture",
+        "gardens",
+        "photography"
+      ],
+      "watch_out_for": [
+        "planning enough daylight for the garden setting"
+      ]
+    },
+    "lodi_garden": {
+      "name": "Lodi Garden",
+      "notes": "A calm, green heritage park with tombs and a good break from Delhi's intensity.",
+      "best_for": [
+        "nature lovers",
+        "photography",
+        "slow walks"
+      ],
+      "watch_out_for": [
+        "crowds during popular photo hours"
+      ]
+    },
+    "shankars_international_dolls_museum": {
+      "name": "Shankar's International Dolls Museum",
+      "notes": "A large doll collection from many countries; the vlog highlights it as a kid-friendly cultural stop.",
+      "best_for": [
+        "children",
+        "families",
+        "cultural exhibits"
+      ],
+      "watch_out_for": [
+        "no photography inside"
+      ]
+    },
+    "gandhi_darshan_museum": {
+      "name": "Gandhi Darshan Museum",
+      "notes": "A museum built around Gandhi's life, ideas and legacy, presented in an exhibit-heavy format.",
+      "best_for": [
+        "history",
+        "education",
+        "reflective visit"
+      ],
+      "watch_out_for": [
+        "time management if you are doing a full heritage circuit"
+      ]
+    },
+    "qutbuddin_bakhtiyar_kaki_dargah": {
+      "name": "Qutbuddin Bakhtiyar Kaki Dargah",
+      "notes": "A Sufi dargah that the vlog presents as a place of devotion and interfaith respect.",
+      "best_for": [
+        "spiritual travel",
+        "interfaith understanding",
+        "quiet cultural visits"
+      ],
+      "watch_out_for": [
+        "respectful dress and behavior"
+      ]
+    },
+    "jahaz_mahal": {
+      "name": "Jahaz Mahal",
+      "notes": "A Lodhi-period structure beside water that looks ship-like from a distance and works well as a lesser-known historical stop.",
+      "best_for": [
+        "history",
+        "offbeat sightseeing",
+        "photography"
+      ],
+      "watch_out_for": [
+        "not overpacking the day with too many far-apart sites"
+      ]
+    },
+    "delhi_haat": {
+      "name": "Delhi Haat",
+      "notes": "A colorful craft-and-food market that the vlog recommends as a dinner stop for sampling food from multiple Indian states.",
+      "best_for": [
+        "dinner",
+        "street food variety",
+        "souvenirs",
+        "cultural browsing"
+      ],
+      "watch_out_for": [
+        "arriving too late if you want to browse stalls properly"
+      ]
+    }
+  },
+  "dining_directory": {
+    "chandni_chowk_street_food": {
+      "name": "Chandni Chowk street food",
+      "notes": "Strong area for chole kulche, chole bhature, samosa-style snacks and casual grazing.",
+      "budget_note": "One chole kulcha was mentioned at around Rs 40.",
+      "best_for": [
+        "budget food walk",
+        "friends",
+        "street food lovers"
+      ],
+      "watch_out_for": [
+        "crowds",
+        "hype versus taste at famous shops"
+      ]
+    },
+    "paranthe_wali_gali": {
+      "name": "Paranthe Wali Gali",
+      "notes": "Paranthas here are fried and served rich with butter; better for sampling than a light meal.",
+      "best_for": [
+        "classic Old Delhi snack",
+        "heavy food lovers"
+      ],
+      "watch_out_for": [
+        "rich oily food",
+        "tourist pricing"
+      ]
+    },
+    "india_gate_snacks": {
+      "name": "India Gate snack stalls",
+      "notes": "Area has small stalls selling items like hot dogs and bhel puri.",
+      "budget_note": "Hot dogs were mentioned at around Rs 20.",
+      "best_for": [
+        "quick snacks",
+        "families",
+        "evening strolls"
+      ],
+      "watch_out_for": [
+        "variable popularity and quality"
+      ]
+    },
+    "weekly_markets": {
+      "name": "Delhi weekly markets",
+      "notes": "Local day-named markets often combine cheap clothes, vegetables, household goods and popular snacks.",
+      "best_for": [
+        "local shopping",
+        "budget food",
+        "neighborhood exploring"
+      ],
+      "common_foods": [
+        "chole bhature",
+        "rajma chawal",
+        "kadhi chawal",
+        "chole chawal"
+      ]
+    },
+    "delhi_haat_food_stalls": {
+      "name": "Delhi Haat food stalls",
+      "notes": "A broad tasting stop for food from many Indian states, with a strong dinner-friendly vibe.",
+      "best_for": [
+        "dinner",
+        "variety tasting",
+        "groups",
+        "first-time visitors"
+      ],
+      "common_foods": [
+        "kulche",
+        "momos",
+        "dal baati",
+        "dosa",
+        "kulfi"
+      ],
+      "watch_out_for": [
+        "getting too full to enjoy the craft market after eating"
+      ]
+    }
+  },
+  "vlog_insights": {
+    "sources": [
+      {
+        "video_id": "XE1gzEmmQT4",
+        "url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "title": "unknown",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_XE1gzEmmQT4",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "video_id": "XE1gzEmmQT4",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "video_id": "lGfKXFLJVEQ",
+        "url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_lGfKXFLJVEQ",
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "video_id": "lGfKXFLJVEQ",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "channel": "Expedition With Sanjib",
+        "view_count": 151,
+        "upload_date": "2026-04-11",
+        "duration_seconds": 1287,
+        "discovery_query": "Delhi street food itinerary markets local tips travel guide travel vlog",
+        "discovery_score": 0.7453,
+        "quality_score": 0.8079,
+        "transcript_retained": false,
+        "ingested_at": "2026-06-26T18:37:42.894Z"
+      }
+    ],
+    "itinerary_patterns": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "pattern": "Budget Old Delhi food walk followed by central landmarks",
+        "stops": [
+          "Chandni Chowk",
+          "Paranthe Wali Gali",
+          "India Gate",
+          "Connaught Place"
+        ],
+        "notes": "Works well if using metro for Old Delhi and then switching to auto or bus depending on crowd and time."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "pattern": "Market-heavy shopping route",
+        "stops": [
+          "Chandni Chowk",
+          "Paranthe Wali Gali area",
+          "Sarojini Nagar Market",
+          "weekly local markets"
+        ],
+        "notes": "Good for budget shopping and food, but tiring because of crowding and slow walking."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "pattern": "Classic Delhi heritage circuit",
+        "stops": [
+          "Qutub Minar",
+          "Red Fort",
+          "India Gate",
+          "Gurudwara Bangla Sahib"
+        ],
+        "notes": "Avoid Sundays and major holidays if possible; online ticketing helps at Qutub Minar."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T18:37:42.894Z",
+        "pattern": "Packed three-day monument circuit that groups civic landmarks, forts, museums and memorials into long sightseeing blocks.",
+        "stops": [
+          "India Gate",
+          "Kartavya Path",
+          "Rashtrapati Bhavan",
+          "Parliament buildings",
+          "Pragati Maidan",
+          "Purana Qila",
+          "National Museum",
+          "Gandhi Smriti",
+          "Indira Gandhi Memorial",
+          "National Rail Museum",
+          "Qutub Minar",
+          "Qutbuddin Bakhtiyar Kaki Dargah",
+          "Jahaz Mahal",
+          "Delhi Haat"
+        ],
+        "notes": "This style of trip needs time buffering because several stops are museum-heavy or historically dense, and the route works best when you cluster nearby places instead of trying to force everything into one day."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T18:37:42.894Z",
+        "pattern": "A quieter South Delhi circuit balances big-ticket monuments with gardens, temples and reflective stops.",
+        "stops": [
+          "ISKCON Temple",
+          "Lotus Temple",
+          "Safdarjung Tomb",
+          "Lodi Garden",
+          "Shankar's International Dolls Museum",
+          "Gandhi Darshan Museum"
+        ],
+        "notes": "Good for a slower day because the mood shifts from heavy history into calmer green spaces and indoor cultural stops."
+      }
+    ],
+    "local_tips": [
+      {
+        "text": "Use Delhi Metro as the default backbone for sightseeing to save money and avoid traffic.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "For Qutub Minar, scan QR or book mobile tickets to skip long physical ticket queues when available.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Avoid major tourist sites on Sundays, festival days, Christmas and New Year periods due to extreme crowds.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Carry a mask, eye drops and pollution protection in winter or poor AQI periods.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Keep phone charged and carry a power bank because many small shops and stalls prefer online payments.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Bargain hard at Sarojini Nagar; quoted prices are often negotiable.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "In DTC buses, take the ticket yourself from the conductor after boarding to avoid embarrassment or fines.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Keep wallet and phone secure in Chandni Chowk, railway station areas and crowded markets.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Use Delhi Metro as the default backbone for sightseeing to save money and avoid traffic.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "For Qutub Minar, scan QR or book mobile tickets to skip long physical ticket queues when available.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Avoid major tourist sites on Sundays, festival days, Christmas and New Year periods due to extreme crowds.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Carry a mask, eye drops and pollution protection in winter or poor AQI periods.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Keep phone charged and carry a power bank because many small shops and stalls prefer online payments.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Bargain hard at Sarojini Nagar; quoted prices are often negotiable.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "In DTC buses, take the ticket yourself from the conductor after boarding to avoid embarrassment or fines.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Keep wallet and phone secure in Chandni Chowk, railway station areas and crowded markets.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "The vlog treats Purana Qila, National Museum, Gandhi Smriti, the Rail Museum and Delhi Haat as easy-to-combine stops for a full day of heritage and food.",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "The guide repeatedly favors slower, grouped sightseeing over rushing across the city, especially for museum-heavy days and calm South Delhi stops.",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Delhi Haat is presented as a reliable dinner stop when you want many regional foods in one place after a day of sightseeing.",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "The Qutub complex is worth treating as a cluster rather than just a minar photo stop because the surrounding structures are part of the experience.",
+        "confidence": 0.55
+      }
+    ],
+    "place_mentions": [
+      {
+        "text": "Delhi railway station",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Chandni Chowk",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Paranthe Wali Gali",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "India Gate",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Sarojini Nagar Market",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Delhi Metro",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "DTC bus",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Qutub Minar",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Connaught Place",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Red Fort",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Yamuna River",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Gurudwara Bangla Sahib",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "weekly markets such as Shani Bazaar, Shukr Bazaar and Budh Bazaar",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Delhi railway station",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Chandni Chowk",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Paranthe Wali Gali",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "India Gate",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Sarojini Nagar Market",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Delhi Metro",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "DTC bus",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Qutub Minar",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Connaught Place",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Red Fort",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Yamuna River",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Gurudwara Bangla Sahib",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "weekly markets such as Shani Bazaar, Shukr Bazaar and Budh Bazaar",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Purana Qila",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "National Zoological Park",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Khair-ul-Manazil Mosque",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "National Museum",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Gandhi Smriti",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Indira Gandhi Memorial",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "National Rail Museum",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "ISKCON Temple",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Lotus Temple",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Safdarjung Tomb",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Lodi Garden",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Shankar's International Dolls Museum",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Gandhi Darshan Museum",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Qutbuddin Bakhtiyar Kaki Dargah",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Jahaz Mahal",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Delhi Haat",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Rashtrapati Bhavan",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Kartavya Path",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Pragati Maidan",
+        "confidence": 0.55
+      }
+    ],
+    "warnings": [
+      {
+        "text": "Crowds are a recurring issue across markets, metro stations, buses and tourist landmarks.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Pollution can be severe enough to affect breathing and eyes, especially for visitors not used to Delhi air.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Auto fares around tourist routes may be inflated; app bookings may also be unreliable in peak crowd areas.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Popular or famous food shops may not always justify the hype compared with ordinary nearby stalls.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Sarojini Nagar can become extremely congested, making entry and exit slow.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "text": "Photos at Red Fort and Qutub Minar will often include many other visitors because of crowd density.",
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:14:15.946Z"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Crowds are a recurring issue across markets, metro stations, buses and tourist landmarks.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Pollution can be severe enough to affect breathing and eyes, especially for visitors not used to Delhi air.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Auto fares around tourist routes may be inflated; app bookings may also be unreliable in peak crowd areas.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Popular or famous food shops may not always justify the hype compared with ordinary nearby stalls.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Sarojini Nagar can become extremely congested, making entry and exit slow.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "text": "Photos at Red Fort and Qutub Minar will often include many other visitors because of crowd density.",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "A 34-place, 3-day plan can become exhausting quickly if you do not cluster nearby attractions and leave room for transit.",
+        "confidence": 0.6
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "Museum and memorial stops can be emotionally heavy and time-consuming, so the route benefits from a slower pacing strategy.",
+        "confidence": 0.55
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "text": "The whole itinerary suggests that photos at major monuments will often be crowded, so flexible expectations help.",
+        "confidence": 0.55
+      }
+    ],
+    "experience_summaries": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "summary": "Delhi is rewarding for food, markets, heritage and local energy, but the experience is shaped heavily by crowds, traffic, noise and air quality.",
+        "sentiment": "mixed_positive"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "summary": "The vlog strongly favors metro-first travel, with buses as a very cheap local option and autos as a backup when public transport becomes inconvenient.",
+        "sentiment": "practical"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "summary": "Old Delhi and Chandni Chowk offer a high-energy food and shopping experience, best enjoyed with patience, secure pockets and selective eating.",
+        "sentiment": "positive_with_cautions"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "famous_vlogger",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:14:15.946Z",
+        "summary": "Bangla Sahib is presented as a peaceful reset point within an otherwise intense city itinerary.",
+        "sentiment": "positive"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "summary": "Delhi works well as a dense, multi-day monument-and-food trip if you group nearby sights instead of trying to race across the entire city.",
+        "sentiment": "practical"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=lGfKXFLJVEQ",
+        "source_title": "Delhi Travel Guide 34 Monuments in 3 Days Complete Itinerary with Street Foods and Travel Tips",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "hi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00.000Z",
+        "summary": "The city mix in this vlog leans heavily toward forts, memorials, museums, temples and gardens, with Delhi Haat used as a rewarding food finish.",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  "last_updated": "2026-06-26T19:13:52.970Z",
+  "city_insights": {
+    "overview": [
+      "Delhi works best as clustered neighborhoods, not a single continuous sightseeing line: Old Delhi, Central Delhi, South Delhi monuments, and markets need separate blocks.",
+      "Metro-first planning avoids much of the traffic, but last-mile autos and walking still need fare and safety awareness."
+    ],
+    "landmarks": [
+      "Chandni Chowk and Paranthe Wali Gali: best for old-city food energy; go prepared for crowds and narrow lanes.",
+      "Red Fort: pair with Old Delhi, but check current access and timing before committing.",
+      "India Gate and Kartavya Path: easy Central Delhi evening walk when weather is tolerable.",
+      "Gurudwara Bangla Sahib: calm reset stop near Connaught Place; dress modestly and respect rules.",
+      "Qutub Minar and Mehrauli: strong South Delhi heritage block, better with enough travel buffer.",
+      "Humayun Tomb / Lodhi Garden / Khan Market side: good for a more polished, less chaotic day.",
+      "Sarojini Nagar: budget shopping, crowded, best with strict time and bag awareness.",
+      "Dilli Haat: easier controlled food/craft option than chaotic street markets for families or mixed groups."
+    ],
+    "food": [
+      "Old Delhi is best for street food groups comfortable with crowds and hygiene tradeoffs.",
+      "Connaught Place works as a central fallback for mixed food preferences and indoor breaks.",
+      "Khan Market, Lodhi, and South Delhi cafes suit slower premium or couple-friendly plans.",
+      "Keep a safe-food backup for anyone with sensitive stomachs before long travel days."
+    ],
+    "commute": [
+      "Delhi Metro should be the default for budget and time-predictable movement across major zones.",
+      "Autos and cycle-rickshaws are useful for short Old Delhi/market last mile, but confirm fare first.",
+      "Avoid stacking far-apart zones in one day; traffic can break evening plans.",
+      "Use app cabs for late-night returns, airport movement, or groups carrying luggage."
+    ],
+    "scams_warnings": [
+      "Pickpocketing risk is higher in metro crush, Chandni Chowk, railway stations, and crowded markets.",
+      "Autos may overquote around tourist gates, stations, and markets; negotiate or use app fares as reference.",
+      "Pollution can make outdoor-heavy days difficult; keep masks/indoor backups in bad AQI periods.",
+      "Some monuments and markets have heavy Sunday/festival crowds; verify closures and entry rules live.",
+      "Avoid unsolicited guide, shopping, or commission-based detours around major attractions."
+    ],
+    "stay_areas": [
+      "Connaught Place / Janpath is convenient for first-timers who want central access.",
+      "South Delhi suits cafes, safer late evenings, and Qutub/Humayun/Lodhi style plans.",
+      "Karol Bagh and Paharganj can be budget-friendly but need more caution with luggage, touts, and late-night movement.",
+      "Aerocity is practical for airport-heavy itineraries, not ideal for Old Delhi-focused sightseeing."
+    ],
+    "itinerary_patterns": [
+      "Old Delhi block: Red Fort area, Chandni Chowk, food lane, Jama Masjid area if relevant, then metro/cab out before fatigue peaks.",
+      "Central Delhi block: Bangla Sahib, Connaught Place, India Gate/Kartavya Path, optional museum depending on heat.",
+      "South Delhi block: Qutub/Mehrauli or Humayun/Lodhi/Khan Market, with fewer long transfers.",
+      "For families, replace chaotic street-food stretches with Dilli Haat, museums, or controlled indoor meal stops."
+    ],
+    "budget_tips": [
+      "Metro cards/tokens plus short autos are usually cheaper and more predictable than full-day cabs.",
+      "Street food is cheap but not always worth it for sensitive stomachs; budget for one safe sit-down meal.",
+      "Shopping markets need a fixed budget and time box to avoid drift."
+    ],
+    "season_weather": [
+      "Winter is best for walking but pollution can be severe; check AQI before outdoor-heavy plans.",
+      "Summer requires early starts, indoor afternoons, and hydrated movement.",
+      "Monsoon can disrupt roads and markets; keep metro-accessible backups."
+    ],
+    "local_tips": [
+      "Group nearby sights by zone; Delhi punishes zigzag planning.",
+      "Use Bangla Sahib, museums, malls, or cafes as recovery stops when Old Delhi gets overwhelming.",
+      "Keep current checks for monument closures, protests, traffic restrictions, AQI, and metro disruptions."
+    ],
+    "audience_fit": {
+      "friends": [
+        "Old Delhi food, Sarojini shopping, CP evenings, and South Delhi cafes work if the day is zone-clustered."
+      ],
+      "couples": [
+        "South/Central Delhi routes with Lodhi, Khan Market, Bangla Sahib, and India Gate are smoother than chaotic market-heavy plans."
+      ],
+      "family": [
+        "Use metro plus cabs, controlled food stops, museums, Dilli Haat, and fewer crowded lanes."
+      ],
+      "solo": [
+        "Metro works well by day; stay alert in stations/markets and use app cabs late."
+      ],
+      "mixed": [
+        "Balance one chaotic local block with one calm indoor or cafe-heavy block."
+      ]
+    },
+    "trip_length_fit": {
+      "half_day": [
+        "Pick one zone only: Old Delhi food/heritage, Central Delhi, or South Delhi monuments."
+      ],
+      "one_day": [
+        "Old Delhi morning, CP/Bangla Sahib reset, India Gate evening; avoid adding South Delhi unless necessary."
+      ],
+      "weekend_2_3_days": [
+        "Day 1 Old/Central Delhi, day 2 South Delhi heritage/cafes, day 3 shopping or museums."
+      ],
+      "short_trip_4_7_days": [
+        "Add Noida/Gurgaon outings, museums, food trails, and slower market days with pollution/weather checks."
+      ],
+      "under_1_month": [
+        "Use Delhi as a hub for neighborhood exploration, short NCR trips, food discovery, and flexible AQI-aware planning."
+      ]
+    }
+  }
+}

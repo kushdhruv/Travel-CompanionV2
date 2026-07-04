@@ -1,0 +1,91 @@
+{
+  "categories": {
+    "official": {
+      "trust_weight_boost": 0.3,
+      "domains": [
+        "jnto.go.jp",
+        "nyctourism.com",
+        "visitbritain.com",
+        "tourism.rajasthan.gov.in",
+        "delhitourism.gov.in"
+      ]
+    },
+    "general_guides": {
+      "trust_weight_boost": 0.2,
+      "domains": [
+        "lonelyplanet.com",
+        "fodors.com",
+        "frommers.com",
+        "travelandleisure.com",
+        "cntraveler.com",
+        "afar.com",
+        "roughguides.com"
+      ]
+    },
+    "budget_backpacking": {
+      "trust_weight_boost": 0.2,
+      "domains": [
+        "nomadicmatt.com",
+        "thebrokebackpacker.com",
+        "expertvagabond.com",
+        "neverendingfootsteps.com",
+        "adventureinyou.com"
+      ]
+    },
+    "travel_hacking": {
+      "trust_weight_boost": 0.1,
+      "domains": [
+        "thepointsguy.com",
+        "onemileatatime.com",
+        "frequentmiler.com",
+        "viewfromthewing.com",
+        "awardwallet.com/blog"
+      ]
+    },
+    "food_experience": {
+      "trust_weight_boost": 0.25,
+      "domains": [
+        "eater.com",
+        "migrationology.com",
+        "theinfatuation.com"
+      ]
+    },
+    "lifestyle_city": {
+      "trust_weight_boost": 0.1,
+      "domains": [
+        "handluggageonly.co.uk",
+        "theculturetrip.com",
+        "timeout.com",
+        "atlasobscura.com",
+        "roadtrippers.com"
+      ]
+    },
+    "adventure_outdoors": {
+      "trust_weight_boost": 0.2,
+      "domains": [
+        "expertvagabond.com",
+        "bearfoottheory.com",
+        "theadventurejunkies.com"
+      ]
+    },
+    "family_travel": {
+      "trust_weight_boost": 0.1,
+      "domains": [
+        "ytravelblog.com",
+        "earthtrekkers.com"
+      ]
+    }
+  },
+  "top_10_priority": [
+    "lonelyplanet.com",
+    "nomadicmatt.com",
+    "travelandleisure.com",
+    "cntraveler.com",
+    "afar.com",
+    "thepointsguy.com",
+    "handluggageonly.co.uk",
+    "expertvagabond.com",
+    "atlasobscura.com",
+    "eater.com"
+  ]
+}

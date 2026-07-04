@@ -1,0 +1,136 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "lan",
+    "auth": {
+      "mode": "token",
+      "token": "${OPENCLAW_GATEWAY_TOKEN}"
+    },
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": true
+        }
+      }
+    },
+    "port": 18789,
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openai/gpt-5.4-mini"
+      },
+      "workspace": "/home/node/.openclaw/workspace/projects/travel-companion"
+    },
+    "list": [
+      {
+        "id": "travel-companion",
+        "default": true,
+        "workspace": "/home/node/.openclaw/workspace/projects/travel-companion",
+        "skills": ["travel-companion-core"],
+        "model": "openai/gpt-5.4-mini",
+        "identity": {
+          "name": "Travel Companion",
+          "theme": "group-aware travel planning assistant",
+          "emoji": "travel"
+        },
+        "tools": {
+          "deny": [
+            "exec",
+            "file_fetch",
+            "file_write",
+            "dir_list",
+            "dir_fetch",
+            "browser",
+            "canvas",
+            "gateway",
+            "nodes",
+            "sessions_list",
+            "sessions_history",
+            "sessions_send",
+            "sessions_spawn",
+            "memory_get",
+            "memory_search"
+          ]
+        }
+      }
+    ]
+  },
+  "plugins": {
+    "entries": {
+      "openai": { "enabled": true },
+      "google": { "enabled": true, "config": {} },
+      "telegram": { "enabled": true },
+      "duckduckgo": { "enabled": true },
+      "travel-context-loader": { "enabled": true }
+    },
+    "allow": [
+      "duckduckgo",
+      "google",
+      "openai",
+      "telegram",
+      "travel-context-loader"
+    ],
+    "load": {
+      "paths": ["/app/local-openclaw-plugins/travel-context-loader"]
+    },
+    "bundledDiscovery": "allowlist"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "open",
+      "groupPolicy": "open",
+      "groupAllowFrom": ["*"],
+      "allowFrom": ["*"],
+      "groups": {
+        "*": {
+          "requireMention": false,
+          "skills": ["travel-companion-core"]
+        }
+      },
+      "direct": {
+        "*": {
+          "skills": ["travel-companion-core"]
+        }
+      },
+      "botToken": "${TELEGRAM_BOT_TOKEN}",
+      "streaming": { "mode": "off" },
+      "commands": {
+        "native": false,
+        "nativeSkills": false
+      }
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "travel-companion",
+      "match": { "channel": "telegram" }
+    },
+    {
+      "agentId": "travel-companion",
+      "match": { "channel": "web" }
+    }
+  ],
+  "commands": {
+    "ownerAllowFrom": ["telegram:${TRAVEL_COMPANION_ADMIN_USER_ID}"]
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "full",
+    "web": {
+      "search": {
+        "provider": "duckduckgo"
+      }
+    }
+  },
+  "cron": {
+    "enabled": true
+  }
+}

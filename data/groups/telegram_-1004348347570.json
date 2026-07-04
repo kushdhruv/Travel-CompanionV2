@@ -1,0 +1,538 @@
+{
+  "group_id": "telegram:-1004348347570",
+  "group_title": "Sim",
+  "active_trip_id": "trip_20260628_meghalaya",
+  "trip_ids": [
+    "trip_20260628_meghalaya"
+  ],
+  "authorized_admins": [
+    "8392361924"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-1004348347570"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 10,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 12,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0.17,
+      "trips_contributing": 1,
+      "last_updated": "2026-07-02T10:14:12.730Z"
+    },
+    "dietary_notes": "Two travelers are vegetarian; plan veg-friendly meal stops by default."
+  },
+  "profile_variables": {
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "group_persona": "This group seems to lean toward energetic, experience-heavy trips with nightlife, scenic or couple-friendly moments, and at least one thrill element, while still caring about value for money over premium luxury. They also appear to prefer practical, directly usable travel help inside chat, including actual images rather than link-only responses when visual recommendations are requested.",
+    "group_vibe": {
+      "trip_style": {
+        "value": "High-energy, nightlife-forward, thrill-seeking with some romantic vibe",
+        "confidence": 0.87,
+        "reasoning": "Previously established from explicit requests for crazy nightlife, romantic spots, and adrenaline-focused activities."
+      },
+      "social_energy": {
+        "value": "Hype and activity-driven rather than slow or quiet",
+        "confidence": 0.75,
+        "reasoning": "Previously inferred from their lively, experience-first planning style."
+      },
+      "budget_vibe": {
+        "value": "Cost-efficient and value-seeking over premium luxury",
+        "confidence": 0.62,
+        "reasoning": "The sender specifically asked for highly cost-efficient Goa packages, suggesting the group is receptive to budget-conscious recommendations."
+      }
+    },
+    "conversation_style": {
+      "media_delivery_preference": {
+        "value": "Prefers actual in-chat images over link-only responses when visuals are requested",
+        "confidence": 0.58,
+        "reasoning": "The sender said 'Send us the images' and complained about receiving image links instead."
+      }
+    },
+    "memory_events": [
+      {
+        "event_id": "legacy_event_0_1782947310079",
+        "type": "legacy_note",
+        "summary": "Requested a 3-day Pune trip for a 5-member group centered on crazy nightlife, romantic spots, and adrenaline-heavy activities.",
+        "confidence": 0.5,
+        "detected_at": null
+      },
+      {
+        "event_id": "model_event_0_1782950020016",
+        "type": "interest_signal",
+        "summary": "Asked about Amber Fort, indicating interest in heritage landmarks and sightseeing.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-01T23:53:40.015Z"
+      },
+      {
+        "event_id": "model_event_0_1782950442792",
+        "type": "preference_signal",
+        "summary": "No summary provided",
+        "confidence": 0.8,
+        "detected_at": "2026-07-02T00:00:42.792Z"
+      },
+      {
+        "event_id": "model_event_0_1782987035356",
+        "type": "sender_preference_reinforced",
+        "summary": "Sender requested to see Amber Fort, reinforcing interest in iconic heritage landmarks and culture-oriented sightseeing.",
+        "confidence": 0.85,
+        "detected_at": "2026-07-02T10:10:35.355Z"
+      },
+      {
+        "event_id": "model_event_0_1782987252730",
+        "type": "preference_reinforced",
+        "summary": "Sender explicitly asked for actual images in chat instead of image links.",
+        "confidence": 0.8,
+        "detected_at": "2026-07-02T10:14:12.729Z"
+      }
+    ],
+    "user_personas": {
+      "1363082295": {
+        "user_id": "1363082295",
+        "display_name": "1363082295",
+        "username": "",
+        "persona": "They lean toward practical, value-conscious travel planning and show a repeatable interest in iconic heritage landmarks and culturally significant sightseeing, especially well-known Indian monuments such as Amber Fort. They also prefer authentic, non-AI travel visuals with clear source attribution, suggesting they value real-world reference quality over stylized presentation.",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {
+            "age": 25
+          },
+          "behavioral_profile": {
+            "age_group": {
+              "value": "GenZ",
+              "confidence": 0.8,
+              "reasoning": "Derived from explicit stated age 25.",
+              "detected_at": "2026-06-24T01:57:30.978Z",
+              "updated_at": "2026-06-24T01:57:30.978Z"
+            }
+          },
+          "custom_findings": [
+            {
+              "finding_id": "explicit_age_25_no_alcohol_pollen_allergy",
+              "category": "profile_preferences",
+              "description": "Dhruv is 25, does not drink alcohol, and is allergic to pollen grains.",
+              "confidence": 1,
+              "detected_at": "2026-06-24T01:57:00Z"
+            },
+            {
+              "finding_id": "interest_amber_fort_heritage_landmark",
+              "category": "travel_interest",
+              "description": "Asked about Amber Fort, indicating mild interest in heritage landmarks and sightseeing.",
+              "confidence": 0.42,
+              "detected_at": "2026-07-01T00:00:00Z"
+            },
+            {
+              "finding_id": "interest_taj_mahal_heritage_landmark",
+              "category": "travel_interest",
+              "description": "Asked about the Taj Mahal, reinforcing interest in iconic heritage landmarks and cultural sightseeing.",
+              "confidence": 0.64,
+              "detected_at": "2026-07-01T00:00:00Z"
+            },
+            {
+              "finding_id": "prefers_non_ai_source_cited_travel_photos",
+              "category": "conversation_style",
+              "description": "When requesting landmark imagery, prefers non-AI-generated photos and wants the source mentioned.",
+              "confidence": 0.63,
+              "detected_at": "2026-07-02T00:00:00Z"
+            },
+            {
+              "finding_id": "repeat_interest_taj_mahal_visual_reference",
+              "category": "travel_interest",
+              "description": "Asked again for a Taj Mahal photo, strengthening interest in this landmark and in iconic heritage sightseeing.",
+              "confidence": 0.76,
+              "detected_at": "2026-07-02T00:00:00Z"
+            },
+            {
+              "finding_id": "repeat_interest_amber_fort_visual_reference",
+              "category": "travel_interest",
+              "description": "Asked to see Amber Fort, strengthening repeat interest in iconic heritage landmarks and cultural sightseeing.",
+              "confidence": 0.72,
+              "detected_at": "2026-07-02T00:00:00Z"
+            }
+          ],
+          "memory_events": [
+            {
+              "event_id": "mem_1782266250978_explicit_age_memory",
+              "scope": "user",
+              "category": "explicit_age",
+              "summary": "{\"type\":\"explicit_age\",\"age\":25,\"age_group\":\"GenZ\"}",
+              "source_turn": "meri age 25 h , and i dont drink alcohol and alergic to pollen grains",
+              "confidence": 0.75,
+              "created_at": "2026-06-24T01:57:30.978Z",
+              "expires_at": null
+            },
+            {
+              "event_id": "mem_2026-07-01_taj_mahal_interest",
+              "scope": "user",
+              "category": "travel_interest",
+              "summary": "{\"type\":\"heritage_landmark_interest\",\"place\":\"Taj Mahal\"}",
+              "source_turn": "[1] tell me about Taj mahal",
+              "confidence": 0.64,
+              "created_at": "2026-07-01T00:00:00Z",
+              "expires_at": null
+            }
+          ],
+          "health_constraints": {
+            "allergies": [
+              "pollen grains",
+              "pollen grains"
+            ]
+          },
+          "food_habit_variables": {
+            "alcohol": "does_not_drink"
+          },
+          "conversation_style": {
+            "source_attribution_preference": {
+              "value": "prefers real, source-cited travel imagery when asking for place photos",
+              "confidence": 0.63,
+              "reasoning": "User explicitly requested a non-AI-generated photo and asked that the source be mentioned.",
+              "detected_at": "2026-07-02T00:00:00Z",
+              "updated_at": "2026-07-02T00:00:00Z"
+            }
+          },
+          "negative_preferences": [],
+          "detected_opportunities": [
+            "When suggesting landmarks or city guides, include authentic photo-backed references and cite the image/source when possible.",
+            "When suggesting landmarks or city guides, prioritize iconic heritage sites and culturally significant sightseeing with authentic visuals when possible."
+          ],
+          "regret_log": [],
+          "lore": [],
+          "persona_narrative": "They lean toward practical, value-conscious travel planning and show a repeatable interest in iconic heritage landmarks and culturally significant sightseeing, especially well-known Indian monuments such as Amber Fort. They also prefer authentic, non-AI travel visuals with clear source attribution, suggesting they value real-world reference quality over stylized presentation.",
+          "destination_interest": [
+            "Goa",
+            "Goa"
+          ],
+          "custom_findings_notes": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 50,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 59,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0.86,
+          "trips_contributing": 1,
+          "last_updated": "2026-07-02T10:10:35.355Z",
+          "budget_style": "cost-conscious",
+          "planning_preference": "value-for-money options"
+        },
+        "_confidence": {
+          "profile_variables.demographics.age": 1,
+          "profile_variables.behavioral_profile.age_group": 0.8,
+          "destination_interest": 0.54,
+          "budget_style": 0.72,
+          "planning_preference": 0.68,
+          "interest_amber_fort_heritage_landmark": 0.42,
+          "travel_dna.explorer": 0.57,
+          "travel_dna.culture_enthusiast": 0.65,
+          "interest_taj_mahal_heritage_landmark": 0.76,
+          "profile_variables.conversation_style.source_attribution_preference": 0.63,
+          "repeat_interest_amber_fort_visual_reference": 0.72
+        },
+        "created_at": "2026-06-24T01:40:12.176Z",
+        "updated_at": "2026-07-02T10:10:35.355Z",
+        "schema_version": 3
+      },
+      "6723722567": {
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "This user prefers practical, direct travel help and wants media delivered in the most usable format, especially actual images in chat instead of link-only responses. They are willing to correct the format when it is not immediately usable.",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {
+            "reply_preference": "prefers direct in-chat media over external links",
+            "media_delivery_preference": "wants actual images sent in chat, not link-only replies"
+          },
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "custom_findings": [
+            "Prefers actual images sent in chat instead of image links."
+          ],
+          "negative_preferences": [
+            "Does not like receiving image links when they asked for images."
+          ],
+          "detected_opportunities": [
+            "When sharing places, landmarks, or food, prefer sending real chat images rather than link-only responses."
+          ],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": [],
+          "persona_narrative": "This user prefers practical, direct travel help and wants media delivered in the most usable format, especially actual images in chat instead of link-only responses. They are willing to correct the format when it is not immediately usable."
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": "2026-07-02T10:14:12.729Z"
+        },
+        "_confidence": {
+          "conversation_style.reply_preference": 0.84,
+          "custom_findings": 0.82,
+          "negative_preferences": 0.8,
+          "detected_opportunities": 0.79
+        },
+        "created_at": "2026-06-23T14:18:01.653Z",
+        "updated_at": "2026-07-02T10:14:12.729Z",
+        "schema_version": 3
+      },
+      "8392361924": {
+        "schema_version": 3,
+        "user_id": "8392361924",
+        "display_name": "8392361924",
+        "username": "Aamaaan_bot",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:34:43.975Z",
+        "updated_at": "2026-06-28T17:34:43.975Z"
+      },
+      "8624352508": {
+        "schema_version": 3,
+        "user_id": "8624352508",
+        "display_name": "8624352508",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:36:01.376Z",
+        "updated_at": "2026-06-28T17:36:01.376Z"
+      },
+      "8934434405": {
+        "schema_version": 3,
+        "user_id": "8934434405",
+        "display_name": "8934434405",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:37:23.122Z",
+        "updated_at": "2026-06-28T17:37:23.122Z"
+      },
+      "unknown": {
+        "user_id": "unknown",
+        "display_name": "unknown",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {}
+        },
+        "travel_dna": {},
+        "_confidence": {},
+        "created_at": "2026-06-30T23:00:26.936Z",
+        "updated_at": "2026-06-30T23:00:26.936Z",
+        "schema_version": 3
+      }
+    },
+    "demographics": {},
+    "behavioral_profile": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "group_roles": {},
+    "group_constraints": [],
+    "group_persona_updated_at": "2026-07-02T10:14:12.729Z",
+    "travel_preferences": {
+      "group_size": {
+        "value": "Often plans as a 5-member group",
+        "confidence": 0.79,
+        "reasoning": "The user explicitly asked for a trip plan for a 5 member group."
+      }
+    }
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-23T14:18:01.653Z",
+  "trips": {
+    "trip_20260628_meghalaya": {
+      "trip_id": "trip_20260628_meghalaya",
+      "trip_name": "Meghalaya",
+      "group_id": "telegram:-1004348347570",
+      "status": "planning",
+      "timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": null,
+        "end_date": null
+      },
+      "destinations": [
+        "Meghalaya"
+      ],
+      "participants": {
+        "8392361924": {
+          "display_name": "Aman",
+          "username": "Aamaaan_bot"
+        }
+      },
+      "itinerary": [],
+      "current_trip_state": {
+        "daily_fatigue_score": 0
+      },
+      "feedback_log": [],
+      "photo_gallery": [],
+      "home_currency": "USD",
+      "tickets": [],
+      "expenses": []
+    }
+  },
+  "schema_version": 3,
+  "updated_at": "2026-07-01T23:34:23.798Z",
+  "type": "group"
+}

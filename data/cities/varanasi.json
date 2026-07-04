@@ -1,0 +1,1603 @@
+{
+  "city": "varanasi",
+  "commute_guide": {
+    "methods": [
+      {
+        "name": "railway station to Godowlia/Nandi Chowk auto",
+        "typical_cost": "INR 150-200",
+        "notes": "Autos from the railway station can drop travelers around 0.5 km from Kashi Vishwanath Temple/Godowlia area; cars generally cannot enter the closest lanes."
+      },
+      {
+        "name": "airport government bus",
+        "typical_cost": "around INR 100",
+        "notes": "Airport is about 25 km from the city; government buses can connect to the railway station and are a budget option."
+      },
+      {
+        "name": "airport taxi",
+        "typical_cost": "INR 500-700",
+        "notes": "Better for families or travelers with luggage, especially from the airport to the city."
+      },
+      {
+        "name": "e-rickshaw/auto for local temple circuit",
+        "typical_cost": "INR 50-100 for nearby hops",
+        "notes": "Useful for short trips among temple areas; most core sights except Sarnath are within roughly a 5 km radius."
+      },
+      {
+        "name": "two-wheeler rental",
+        "typical_cost": "INR 400-500 per day",
+        "notes": "Scooty/bike rentals can be practical because two-wheelers can reach areas where cars cannot; carry a driving license."
+      },
+      {
+        "name": "shared boat ride on ghats",
+        "typical_cost": "INR 100-200 per person",
+        "notes": "Good way to see multiple ghats in one view; evening rides can pair with Ganga Aarti."
+      },
+      {
+        "name": "Ganga Aarti boat seating",
+        "typical_cost": "INR 100-400 per person depending on boat/seat",
+        "notes": "Different boats and seating positions charge different rates; arrive early for a better view."
+      }
+    ]
+  },
+  "scams_warnings": [
+    {
+      "type": "traffic_and_access",
+      "summary": "Avoid relying on cars in the old city core near Kashi Vishwanath and Godowlia; traffic and restricted lanes can waste time."
+    },
+    {
+      "type": "crowd_timing",
+      "summary": "Kashi Vishwanath queues can range from about 1 hour on normal days to 2-3 hours on weekends, Sawan, or festival periods."
+    },
+    {
+      "type": "temple_rules",
+      "summary": "Mobile phones, cameras, pens, and electronic gadgets may not be allowed inside major temples; use shop lockers or temple lockers where available."
+    },
+    {
+      "type": "time_buffer",
+      "summary": "Keep a generous margin for airport, station, or bus departures because Varanasi traffic can be very slow."
+    },
+    {
+      "type": "pricing_checks",
+      "summary": "Old-city room rates, boat fares, and assistance charges can vary; confirm the price before paying, especially near the temple core."
+    }
+  ],
+  "landmark_directory": {
+    "kashi_vishwanath_temple": {
+      "category": "jyotirlinga temple",
+      "tips": [
+        "Stay near the temple if the priority is repeated darshan, ghats, shopping, and food lanes.",
+        "Normal darshan may take around 1 hour, but peak periods can take much longer.",
+        "Sugan/Sugam Darshan paid tickets may be available for faster darshan; check official counters or the temple trust website.",
+        "Prasad and water offerings are allowed; buy before joining the queue.",
+        "The temple opens very early around Mangala Aarti and closes late at night, with temporary closures during aarti slots.",
+        "The vlog suggests following current gate and queue signage carefully because corridor access patterns can change, and the main gate may not always be the entry point."
+      ],
+      "family_fit": "Good for families and senior citizens if planned with queue time; wheelchair helpers may be available near Nandi Chowk for a paid round trip.",
+      "nearby": "Manikarnika Ghat, Godowlia market, temple lanes"
+    },
+    "kal_bhairav_temple": {
+      "category": "temple",
+      "tips": [
+        "Many pilgrims visit Kal Bhairav before Kashi Vishwanath because Kal Bhairav is considered the guardian of Kashi.",
+        "Located about 1.5 km from Kashi Vishwanath Temple."
+      ],
+      "family_fit": "Suitable for spiritual family itineraries, but expect crowds."
+    },
+    "dashashwamedh_ghat": {
+      "category": "ghat",
+      "tips": [
+        "Reach 1-2 hours before Ganga Aarti to secure a good sitting/viewing spot.",
+        "Aarti typically starts around 6:00-6:30 pm in winter and 7:00-7:30 pm in summer."
+      ],
+      "family_fit": "Strong family-friendly spiritual experience, but crowded."
+    },
+    "manikarnika_ghat": {
+      "category": "ghat",
+      "tips": [
+        "Close to Kashi Vishwanath corridor gate area.",
+        "Better approached with cultural sensitivity because it is an active cremation ghat and major moksha site."
+      ],
+      "family_fit": "Meaningful but intense; explain the context before taking children."
+    },
+    "sankat_mochan_temple": {
+      "category": "hanuman temple",
+      "tips": [
+        "Located around 4 km from Kashi Vishwanath Temple.",
+        "Mobile phones/cameras/gadgets are not allowed inside; free lockers may be available.",
+        "Closed around 12:00 pm to 3:00 pm; reopens until about 10:00 pm."
+      ],
+      "family_fit": "Good for families; plan outside the afternoon closure."
+    },
+    "durga_kund_temple": {
+      "category": "temple",
+      "tips": [
+        "About 0.5 km from Sankat Mochan Temple, easy to pair in the same circuit.",
+        "Known for its red-colored temple and nearby kund."
+      ],
+      "family_fit": "Easy add-on after Sankat Mochan."
+    },
+    "bhu_vishwanath_temple": {
+      "category": "temple",
+      "tips": [
+        "Can be paired with Sankat Mochan and Durga Kund because they are in the same broader side of the city."
+      ],
+      "family_fit": "Good calmer temple add-on if time allows."
+    },
+    "sarnath": {
+      "category": "buddhist heritage site",
+      "tips": [
+        "Around 15-20 km from Varanasi; keep a separate half-day block.",
+        "Key stops include large Buddha statue, archaeological museum, archaeological site, and Dhamek Stupa.",
+        "Allow 2-3 hours for the main Sarnath sights."
+      ],
+      "family_fit": "Good for families interested in history, Buddhism, and quieter sightseeing."
+    },
+    "godowlia_market": {
+      "category": "old-city market",
+      "tips": [
+        "The evening market around Godowlia and Dashashwamedh turns colorful and busy, making it a good place for sarees, salwar suits, and budget clothes.",
+        "Best visited in the evening when the lanes feel most alive."
+      ],
+      "family_fit": "Good for families and shopping-minded travelers, but expect crowding."
+    },
+    "nandi_chowk": {
+      "category": "access point",
+      "tips": [
+        "Useful as the practical access and parking anchor for Kashi Vishwanath area visits.",
+        "Cars usually stop short of the core lanes; two-wheelers can get closer.",
+        "Wheelchair assistance may be available nearby for senior citizens."
+      ],
+      "family_fit": "Helpful for families and seniors because it reduces the walking burden in the old-city core."
+    }
+  },
+  "dining_directory": {
+    "malaiyo": {
+      "category": "seasonal sweet",
+      "tips": [
+        "Must-try winter specialty; commonly available from roughly November to February.",
+        "Look for it in the old-city food lanes near the temple/Godowlia area."
+      ]
+    },
+    "lassi_and_rabri": {
+      "category": "sweet/drink",
+      "tips": [
+        "Lassi, rabri, and malai items are easy to find in the old lanes; prices are described as generally genuine in local shops."
+      ]
+    },
+    "thandai": {
+      "category": "drink",
+      "tips": [
+        "Classic Banaras drink to try while exploring the lanes; verify ingredients if avoiding bhang."
+      ]
+    },
+    "banarasi_paan": {
+      "category": "local specialty",
+      "tips": [
+        "Good post-meal local experience around market and ghat areas."
+      ]
+    },
+    "aloo_tikki": {
+      "category": "street food",
+      "tips": [
+        "Common snack option in the lanes and market areas."
+      ]
+    },
+    "poori_sabzi": {
+      "category": "breakfast",
+      "tips": [
+        "Recommended breakfast item for a local Banarasi start."
+      ]
+    },
+    "tea": {
+      "category": "drink",
+      "tips": [
+        "Banaras chai is part of the lane-food experience."
+      ]
+    },
+    "south_indian_food": {
+      "category": "fallback meal",
+      "tips": [
+        "Dosa and idli are available in many places due to South Indian pilgrim traffic; useful for families wanting familiar food."
+      ]
+    }
+  },
+  "vlog_insights": {
+    "sources": [
+      {
+        "video_id": "J89xAbDI5xY",
+        "url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "title": "unknown",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_J89xAbDI5xY",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "video_id": "J89xAbDI5xY",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "video_id": "J89xAbDI5xY",
+        "url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_J89xAbDI5xY",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "video_id": "J89xAbDI5xY",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      }
+    ],
+    "itinerary_patterns": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "1 night 2 days spiritual Varanasi circuit",
+        "summary": "Day 1: Kal Bhairav Temple, Kashi Vishwanath Temple, old lanes/food, evening Ganga Aarti at Dashashwamedh Ghat. Day 2: Sankat Mochan Temple, Durga Kund, BHU Vishwanath Temple, Sarnath for 2-3 hours, then return to ghats for boating before night departure.",
+        "best_for": [
+          "families",
+          "low-budget travelers",
+          "spiritual travelers",
+          "first-time visitors"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "temple-core stay strategy",
+        "summary": "Stay near Kashi Vishwanath/Godowlia if the goal is easy repeated access to darshan, ghats, market, food lanes, and evening aarti; expect basic rooms but strong Banarasi atmosphere."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "outer-budget stay tradeoff",
+        "summary": "Cheaper or better-value budget hotels can be found 4-5 km away, but commuting repeatedly to the temple/ghats can cost time and mental energy."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "1 night 2 days spiritual Varanasi circuit",
+        "summary": "Day 1: Kal Bhairav Temple, Kashi Vishwanath Temple, old lanes/food, evening Ganga Aarti at Dashashwamedh Ghat. Day 2: Sankat Mochan Temple, Durga Kund, BHU Vishwanath Temple, Sarnath for 2-3 hours, then return to ghats for boating before night departure.",
+        "best_for": [
+          "families",
+          "low-budget travelers",
+          "spiritual travelers",
+          "first-time visitors"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "temple-core stay strategy",
+        "summary": "Stay near Kashi Vishwanath/Godowlia if the goal is easy repeated access to darshan, ghats, market, food lanes, and evening aarti; expect basic rooms but strong Banarasi atmosphere."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "name": "outer-budget stay tradeoff",
+        "summary": "Cheaper or better-value budget hotels can be found 4-5 km away, but commuting repeatedly to the temple/ghats can cost time and mental energy."
+      }
+    ],
+    "local_tips": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For senior citizens, wheelchair assistance may be found near Nandi Chowk; one mentioned round-trip quote was around INR 400."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Nandi Chowk/Godowlia is a practical anchor point for Kashi Vishwanath access, parking, shops, and lanes."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Temple-area budget guesthouses can be very basic but may offer excellent proximity; one cited range was INR 1200 without AC and INR 1600 with AC for a double room very close to the temple."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For Ganga Aarti, arrive 1-2 hours early for a good spot, especially with family."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Winter, roughly November to mid-March, is the most comfortable season and also the time to try Malaiyo."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Sawan/July and weekends can be extremely crowded for temple darshan."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Use autos, e-rickshaws, walking, or two-wheelers in the old city; cars are inefficient in the dense core."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For shopping, the evening market around Godowlia/Dashashwamedh is colorful and good for sarees, salwar suits, and budget clothing finds."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Keep Sarnath as a separate half-day add-on rather than squeezing it into the temple-lane circuit."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For senior citizens, wheelchair assistance may be found near Nandi Chowk; one mentioned round-trip quote was around INR 400."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Nandi Chowk/Godowlia is a practical anchor point for Kashi Vishwanath access, parking, shops, and lanes."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Temple-area budget guesthouses can be very basic but may offer excellent proximity; one cited range was INR 1200 without AC and INR 1600 with AC for a double room very close to the temple."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For Ganga Aarti, arrive 1-2 hours early for a good spot, especially with family."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Winter, roughly November to mid-March, is the most comfortable season and also the time to try Malaiyo."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Sawan/July and weekends can be extremely crowded for temple darshan."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Use autos, e-rickshaws, walking, or two-wheelers in the old city; cars are inefficient in the dense core."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "For shopping, the evening market around Godowlia/Dashashwamedh is colorful and good for sarees, salwar suits, and budget clothing finds."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "tip": "Keep Sarnath as a separate half-day add-on rather than squeezing it into the temple-lane circuit."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00Z",
+        "tip": "The vlog shows that staying within the temple core saves repeated walking and auto rides; staying far out may be cheaper but adds mental fatigue."
+      }
+    ],
+    "place_mentions": [
+      {
+        "text": "Varanasi railway station",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Varanasi airport",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Godowlia Chowk",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Nandi Chowk",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Kashi Vishwanath Temple",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Annapurna Temple lane",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Uma Ganga Paying Guest House",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Kal Bhairav Temple",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Dashashwamedh Ghat",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Manikarnika Ghat",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Sankat Mochan Temple",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Durga Kund Temple",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "BHU Vishwanath Temple",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Sarnath",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Archaeological Museum Sarnath",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Dhamek Stupa",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "text": "Kashi Vishwanath Corridor",
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-24T10:18:39.449Z"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Varanasi railway station",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Varanasi airport",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Godowlia Chowk",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Nandi Chowk",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Kashi Vishwanath Temple",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Annapurna Temple lane",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Uma Ganga Paying Guest House",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Kal Bhairav Temple",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Dashashwamedh Ghat",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Manikarnika Ghat",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Sankat Mochan Temple",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Durga Kund Temple",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "BHU Vishwanath Temple",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Sarnath",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Archaeological Museum Sarnath",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Dhamek Stupa",
+        "confidence": 0.5
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "text": "Kashi Vishwanath Corridor",
+        "confidence": 0.5
+      }
+    ],
+    "warnings": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Do not carry phones, cameras, pens, or electronic gadgets into Kashi Vishwanath and Sankat Mochan interiors; deposit them in lockers."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Traffic can be so dense near the old city that even walking feels slow; avoid tight departure plans."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Sankat Mochan Temple closes in the afternoon, roughly 12 pm to 3 pm."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Budget hotels near the temple may be basic despite good location; inspect rooms if booking on arrival."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Boat/aarti seating has variable pricing, so confirm the per-person charge and view before sitting."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Do not carry phones, cameras, pens, or electronic gadgets into Kashi Vishwanath and Sankat Mochan interiors; deposit them in lockers."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Traffic can be so dense near the old city that even walking feels slow; avoid tight departure plans."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Sankat Mochan Temple closes in the afternoon, roughly 12 pm to 3 pm."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Budget hotels near the temple may be basic despite good location; inspect rooms if booking on arrival."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "warning": "Boat/aarti seating has variable pricing, so confirm the per-person charge and view before sitting."
+      }
+    ],
+    "experience_summaries": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "The vlog presents Varanasi as a low-budget, family-possible spiritual trip centered on Kashi Vishwanath, Kal Bhairav, Ganga Aarti, temple lanes, local food, and Sarnath."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "A practical total budget estimate from the source is around INR 3000 per person for a short 1-night/2-day trip, including shared hotel, food, autos, boating, and miscellaneous costs."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "The strongest positive experience is the combination of old lanes, temple darshan, ghats, food, and evening Ganga Aarti, which creates the classic Banarasi spiritual feel."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "Main friction points are crowding, traffic, restricted vehicle access, electronics restrictions at temples, and peak-season queue times."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "The vlog presents Varanasi as a low-budget, family-possible spiritual trip centered on Kashi Vishwanath, Kal Bhairav, Ganga Aarti, temple lanes, local food, and Sarnath."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "A practical total budget estimate from the source is around INR 3000 per person for a short 1-night/2-day trip, including shared hotel, food, autos, boating, and miscellaneous costs."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "The strongest positive experience is the combination of old lanes, temple darshan, ghats, food, and evening Ganga Aarti, which creates the classic Banarasi spiritual feel."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:18:39.449Z",
+        "summary": "Main friction points are crowding, traffic, restricted vehicle access, electronics restrictions at temples, and peak-season queue times."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+        "source_title": "Varanasi Complete Guide 2026 | Kashi Vishwanath Darshan, Budget, Itinerary, Hotels & Places to Visit",
+        "tags": {
+          "budget_level": "low_budget",
+          "traveler_type": "family",
+          "trip_vibe": "spiritual",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "hindi",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-26T00:00:00Z",
+        "summary": "Temple-core lodging is a tradeoff: the rooms may be basic, but staying close to the shrine and ghats reduces repeated autos, walking fatigue, and planning overhead."
+      }
+    ]
+  },
+  "last_updated": "2026-06-26T19:13:52.970Z",
+  "city_insights": {
+    "overview": [
+      "Varanasi is about ghats, lanes, temples, food, and ritual timing; walking and patience matter more than vehicle distance.",
+      "The temple/ghat core is powerful but crowded, restricted, and tiring, so plans need buffers and simple meeting points."
+    ],
+    "landmarks": [
+      "Dashashwamedh Ghat: main Ganga Aarti area; arrive early for space and expect crowds.",
+      "Assi Ghat: calmer morning/evening base and easier for slower travelers.",
+      "Kashi Vishwanath Temple: high-priority temple stop; check phone, bag, security, dress, and entry rules live.",
+      "Kal Bhairav Temple: important temple stop often paired with old-city movement.",
+      "Manikarnika / Harishchandra Ghat areas: sensitive cremation zones; observe respectfully and avoid intrusive photos.",
+      "Sarnath: separate half-day outside the ghat core for a calmer Buddhist heritage route.",
+      "Godowlia and old lanes: useful access points but crowded and vehicle-restricted."
+    ],
+    "food": [
+      "Kachori-sabzi, lassi, chaat, sweets, and thandai-style stops fit old-lane food walks.",
+      "Keep food walks early or in shorter stretches; lanes get crowded and hygiene varies.",
+      "Families or sensitive stomachs should mix local snacks with cleaner sit-down meals."
+    ],
+    "commute": [
+      "Walking is unavoidable near ghats and temple lanes; vehicles often cannot enter the core.",
+      "Use autos/e-rickshaws to reach Godowlia, Assi, Lanka, or hotel edges, then walk.",
+      "Two-wheelers can help experienced locals but are not a default for visitors in dense lanes.",
+      "Boats are useful for sunrise or evening ghat views, but price and safety should be checked before boarding."
+    ],
+    "scams_warnings": [
+      "Temple-area rules for phones, bags, belts, and electronics can change; verify before leaving hotel.",
+      "Boat prices, guide offers, and ritual/donation pressure should be agreed clearly upfront.",
+      "Crowds around Aarti and temple queues create pickpocket and separation risk.",
+      "Do not photograph cremation rituals or private religious moments.",
+      "Traffic and lane restrictions can make short distances slow; keep buffers."
+    ],
+    "stay_areas": [
+      "Assi works for a calmer ghat-side base with food and easier pacing.",
+      "Godowlia / Dashashwamedh core is closest to main action but crowded and hard for vehicles/luggage.",
+      "Cantonment or outer hotel areas are easier for cars and luggage but require daily transfers to ghats.",
+      "Lanka/BHU side can work for longer stays or calmer evenings away from the tight core."
+    ],
+    "itinerary_patterns": [
+      "Classic day: sunrise boat/ghat walk, breakfast, temple darshan, rest, evening Aarti.",
+      "Keep Kashi Vishwanath and old lanes as one focused block instead of combining with many far stops.",
+      "Use Sarnath as a separate calmer half-day when the group needs a break from ghat crowds.",
+      "For families/seniors, choose Assi and fewer lane-heavy transitions."
+    ],
+    "budget_tips": [
+      "Negotiate boat and auto fares before starting, especially around Aarti and sunrise demand.",
+      "Avoid paying for unwanted guide, puja, or donation add-ons under pressure.",
+      "Stay slightly outside the core if luggage access and room comfort matter more than doorstep ghats."
+    ],
+    "season_weather": [
+      "Winter mornings can be foggy but more comfortable for walking.",
+      "Summer needs very early starts, rest blocks, and shorter lane walks.",
+      "Monsoon and river levels can affect boat rides and ghat access; verify live."
+    ],
+    "local_tips": [
+      "Set a clear meeting point before entering crowded lanes or Aarti areas.",
+      "Carry minimal belongings for temple and ghat blocks.",
+      "Respect ritual spaces; Varanasi rewards slower observation more than checklist rushing."
+    ],
+    "audience_fit": {
+      "friends": [
+        "Sunrise ghats, food walks, Aarti, and Sarnath work if everyone accepts early starts and crowds."
+      ],
+      "couples": [
+        "Assi base, sunrise boat, quiet cafes, and a lighter temple/ghat route feel smoother."
+      ],
+      "family": [
+        "Use fewer lane transitions, Assi or car-accessible stays, and clear rest blocks for kids/seniors."
+      ],
+      "solo": [
+        "Daylight ghats and lanes are rich; keep belongings light and avoid isolated late-night wandering."
+      ],
+      "mixed": [
+        "Let spiritual/temple priorities lead the route, with optional food/cafe breaks for lower-energy members."
+      ]
+    },
+    "trip_length_fit": {
+      "half_day": [
+        "Choose either sunrise ghats plus breakfast or evening Aarti plus a short lane walk."
+      ],
+      "one_day": [
+        "Sunrise boat, old-lane breakfast, Kashi Vishwanath, rest, evening Aarti."
+      ],
+      "weekend_2_3_days": [
+        "Day 1 ghats/temple/Aarti, day 2 Sarnath and food lanes, day 3 slower Assi/BHU/local shopping."
+      ],
+      "short_trip_4_7_days": [
+        "Add deeper ghat walks, music/culture, nearby temples, and repeat sunrise/evening experiences without rushing."
+      ],
+      "under_1_month": [
+        "Use a calmer base and build routines around morning ghats, study/work blocks, food exploration, and periodic Sarnath/nearby trips."
+      ]
+    }
+  }
+}

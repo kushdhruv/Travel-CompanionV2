@@ -1,0 +1,19 @@
+# Compatibility override for users who already have an OpenClaw compose stack.
+# For a clean shareable setup, prefer docker-compose.standalone.yml.
+#
+# This override only changes the gateway command so the Travel Companion plugin
+# is copied into OpenClaw's local plugin path before startup. Merge it with your
+# existing OpenClaw service only if you are not using the standalone compose file.
+
+services:
+  openclaw:
+    environment:
+      TRAVEL_COMPANION_PROJECT_ROOT: ${TRAVEL_COMPANION_PROJECT_ROOT:-/home/node/.openclaw/workspace/projects/travel-companion}
+      TRAVEL_COMPANION_DATA_DIR: ${TRAVEL_COMPANION_DATA_DIR:-/home/node/.openclaw/workspace/projects/travel-companion/data}
+      TRAVEL_CONTEXT_LOADER_RUNTIME: ${TRAVEL_CONTEXT_LOADER_RUNTIME:-/app/local-openclaw-plugins/travel-context-loader}
+    command:
+      - bash
+      - -lc
+      - |
+        "$${TRAVEL_COMPANION_PROJECT_ROOT}/scripts/bootstrap-openclaw-container.sh"
+        exec openclaw gateway run

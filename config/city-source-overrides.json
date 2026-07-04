@@ -1,0 +1,16 @@
+{
+  "jaipur": {
+    "primary": [
+      "reddit.com/r/jaipur",
+      "tourism.rajasthan.gov.in"
+    ],
+    "scam_check_query": "jaipur tourist scam guide"
+  },
+  "delhi": {
+    "primary": [
+      "reddit.com/r/delhi",
+      "delhitourism.gov.in"
+    ],
+    "scam_check_query": "delhi tourist scam tourist trap airport taxi"
+  }
+}

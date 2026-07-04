@@ -1,0 +1,82 @@
+{
+    "id":  "travel-context-loader",
+    "activation":  {
+                       "onStartup":  true
+                   },
+    "name":  "Travel Context Loader",
+    "description":  "Secure scoped database loader to enforce group isolation and prevent raw SQL access.",
+    "version":  "1.3.0",
+    "configSchema":  {
+                         "type":  "object",
+                         "properties":  {
+
+                                        },
+                         "additionalProperties":  false
+                     },
+    "contracts":  {
+                      "tools":  [
+                                    "load_current_chat_context",
+                                    "get_start_intro",
+                                    "save_current_chat_update",
+                                    "convert_currency",
+                                    "lookup_public_city",
+                                    "propose_plan_b_intervention",
+                                    "resolve_plan_b_intervention",
+                                    "send_telegram_poll",
+                                    "debug_prompt",
+                                    "debug_memory",
+                                    "debug_tools",
+                                    "debug_request",
+                                    "debug_chat_brief",
+                                    "load_scheduler_targets",
+                                    "send_place_image"
+                                ]
+                  },
+    "toolMetadata":  {
+                         "load_current_chat_context":  {
+
+                                                       },
+                         "save_current_chat_update":  {
+
+                                                      },
+                         "lookup_public_city":  {
+
+                                                },
+                         "propose_plan_b_intervention":  {
+
+                                                         },
+                         "resolve_plan_b_intervention":  {
+
+                                                         },
+                         "debug_prompt":  {
+
+                                          },
+                         "debug_memory":  {
+
+                                          },
+                         "debug_tools":  {
+
+                                         },
+                         "debug_request":  {
+
+                                           },
+                         "load_scheduler_targets":  {
+
+                                                    },
+                         "send_telegram_poll":  {
+
+                                                },
+                         "convert_currency":  {
+
+                                              },
+                         "get_start_intro":  {
+
+                                             },
+                         "debug_chat_brief":  {
+
+                                              },
+                         "send_place_image":  {
+
+                                              }
+                     }
+}

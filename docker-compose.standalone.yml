@@ -1,0 +1,30 @@
+# Standalone Docker run for Travel Companion.
+#
+# Usage:
+#   cp .env.example .env
+#   # fill .env secrets
+#   cp openclaw.example.json openclaw.local.json
+#   # replace ${...} placeholders in openclaw.local.json or use your OpenClaw env interpolation flow
+#   docker compose -f docker-compose.standalone.yml up
+
+services:
+  openclaw-travel-companion:
+    image: ${OPENCLAW_IMAGE:-ghcr.io/openclaw/openclaw:latest}
+    env_file:
+      - .env
+    environment:
+      TRAVEL_COMPANION_PROJECT_ROOT: /home/node/.openclaw/workspace/projects/travel-companion
+      TRAVEL_COMPANION_DATA_DIR: /home/node/.openclaw/workspace/projects/travel-companion/data
+      TRAVEL_CONTEXT_LOADER_RUNTIME: /app/local-openclaw-plugins/travel-context-loader
+      OPENCLAW_CONFIG_PATH: /home/node/.openclaw/openclaw.json
+    ports:
+      - "${OPENCLAW_GATEWAY_PORT:-18789}:18789"
+    volumes:
+      - ./:/home/node/.openclaw/workspace/projects/travel-companion
+      - ./openclaw.local.json:/home/node/.openclaw/openclaw.json:ro
+    command:
+      - bash
+      - -lc
+      - |
+        /home/node/.openclaw/workspace/projects/travel-companion/scripts/bootstrap-openclaw-container.sh
+        exec openclaw gateway run

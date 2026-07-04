@@ -1,0 +1,6 @@
+data/diagnostics/
+*.log
+.env
+openclaw.local.json
+.openclaw/
+pitch/

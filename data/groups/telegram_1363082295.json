@@ -1,0 +1,315 @@
+{
+  "group_id": "telegram:1363082295",
+  "group_title": "Direct Chat with Hmm",
+  "active_trip_id": null,
+  "trip_ids": [
+    "trip_20260605_jaipur_trip",
+    "trip_20260608_patna_trip"
+  ],
+  "authorized_admins": [
+    "1363082295"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "1363082295"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [
+      "vegetarian"
+    ],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    }
+  },
+  "profile_variables": {
+    "demographics": {
+      "composition": "solo",
+      "has_kids": false,
+      "primary_gender_focus": "mixed"
+    },
+    "food_habit_variables": {
+      "diet": "vegetarian",
+      "spicy_tolerance": "medium",
+      "sweet_tooth": true
+    },
+    "group_persona": "",
+    "group_vibe": {},
+    "conversation_style": {},
+    "memory_events": [],
+    "user_personas": {
+      "1363082295": {
+        "user_id": "1363082295",
+        "display_name": "Dhruv",
+        "username": "dhruv_t",
+        "persona": "",
+        "taste_profile": {
+          "budget_preference": "medium",
+          "dining_preferences": [
+            "vegetarian"
+          ],
+          "pacing": "mixed",
+          "interests": [
+            "history",
+            "culture",
+            "food"
+          ],
+          "historical_fatigue_threshold": 3.5,
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "visit_history": {
+            "visited_destinations": [],
+            "is_first_time_in_target_region": true
+          },
+          "demographics": {
+            "composition": "solo",
+            "has_kids": false,
+            "primary_gender_focus": "mixed",
+            "age": 22
+          },
+          "pacing_tolerance": {
+            "early_bird_weight": 0.5,
+            "fatigue_susceptibility": 0.5,
+            "intensity_preference": "medium"
+          },
+          "lifestyle_interest_weights": {
+            "history_culture": 0.5,
+            "adventure_outdoors": 0.5,
+            "shopping_handicrafts": 0.5,
+            "food_culinary": 0.5,
+            "nightlife_social": 0.5,
+            "wellness_relaxation": 0.5
+          },
+          "food_habit_variables": {
+            "diet": "vegetarian",
+            "spicy_tolerance": "medium",
+            "sweet_tooth": true
+          },
+          "seasonal_awareness": {
+            "heat_sensitive": false,
+            "rain_sensitive": false
+          },
+          "behavioral_profile": {
+            "age_group": {
+              "value": "GenZ",
+              "confidence": 0.8,
+              "reasoning": "Derived from explicit stated age 22.",
+              "detected_at": "2026-06-16T00:03:27.711Z",
+              "updated_at": "2026-06-16T15:14:34.551Z"
+            }
+          },
+          "custom_findings": [
+            {
+              "finding_id": "explicit_age",
+              "category": "demographics",
+              "description": "User explicitly stated their age is 22.",
+              "source_turn": "meri age 22 h",
+              "confidence": 1,
+              "detected_at": "2026-06-16T15:14:34.551Z"
+            }
+          ],
+          "names": {
+            "preferred_name": "Dhruv"
+          },
+          "detected_opportunities": [
+            {
+              "dream_id": "drm_kyoto",
+              "city": "Kyoto",
+              "country": "Japan",
+              "note": "Experience cherry blossom season and historical temples.",
+              "priority": "ASAP",
+              "best_season": "Spring 🌸",
+              "created_at": "2026-06-20T19:44:17.071Z"
+            },
+            {
+              "dream_id": "drm_amalfi",
+              "city": "Amalfi Coast",
+              "country": "Italy",
+              "note": "Walk the coastal roads and enjoy delicious seafood pasta.",
+              "priority": "Next Year",
+              "best_season": "Summer ☀️",
+              "created_at": "2026-06-20T19:44:17.071Z"
+            },
+            {
+              "dream_id": "drm_santorini",
+              "city": "Santorini",
+              "country": "Greece",
+              "note": "Watch iconic sunsets and see the blue domes.",
+              "priority": "Someday",
+              "best_season": "Autumn 🍂",
+              "created_at": "2026-06-20T19:44:17.071Z"
+            }
+          ],
+          "conversation_style": {},
+          "negative_preferences": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {
+          "profile_variables.demographics.age": 1,
+          "profile_variables.behavioral_profile.age_group": 0.8,
+          "display_name": 0.98,
+          "profile_variables.names.preferred_name": 0.98
+        },
+        "created_at": "2026-06-12T22:38:34.609Z",
+        "updated_at": "2026-07-02T11:02:57.511Z",
+        "schema_version": 2
+      }
+    },
+    "behavioral_profile": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "group_roles": {},
+    "group_constraints": [],
+    "travel_preferences": {}
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-05T13:55:00Z",
+  "trips": {
+    "trip_20260605_jaipur_trip": {
+      "trip_id": "trip_20260605_jaipur_trip",
+      "group_id": "telegram:1363082295",
+      "trip_name": "Jaipur Trip",
+      "status": "completed",
+      "timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": "2026-06-07",
+        "end_date": "2026-06-12"
+      },
+      "destinations": [
+        "Jaipur"
+      ],
+      "participants": {
+        "1363082295": {
+          "display_name": "Dhruv",
+          "username": "dhruv_t"
+        }
+      },
+      "itinerary": [],
+      "current_trip_state": {
+        "daily_fatigue_score": 0,
+        "last_pacing_check": "2026-06-05T13:55:00Z",
+        "completed_at": "2026-06-12T09:45:00.201Z"
+      },
+      "feedback_log": [],
+      "photo_gallery": [],
+      "home_currency": "USD",
+      "tickets": [],
+      "expenses": []
+    },
+    "trip_20260608_patna_trip": {
+      "trip_id": "trip_20260608_patna_trip",
+      "group_id": "telegram:1363082295",
+      "trip_name": "Patna Trip",
+      "status": "completed",
+      "timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": "2026-06-10",
+        "end_date": "2026-06-15"
+      },
+      "destinations": [
+        "Patna"
+      ],
+      "participants": {
+        "Dhruv": {
+          "display_name": "Dhruv",
+          "username": ""
+        },
+        "Ankit": {
+          "display_name": "Ankit",
+          "username": ""
+        },
+        "Bhawani": {
+          "display_name": "Bhawani",
+          "username": ""
+        },
+        "Vinay": {
+          "display_name": "Vinay",
+          "username": ""
+        },
+        "Sameer": {
+          "display_name": "Sameer",
+          "username": ""
+        },
+        "Hmm": {
+          "display_name": "Hmm",
+          "username": ""
+        },
+        "Priyanshi": {
+          "display_name": "Priyanshi",
+          "username": ""
+        }
+      },
+      "itinerary": [],
+      "current_trip_state": {
+        "completed_at": "2026-06-23T10:48:00Z"
+      },
+      "feedback_log": [],
+      "photo_gallery": [],
+      "home_currency": "USD",
+      "tickets": [],
+      "expenses": []
+    }
+  },
+  "schema_version": 3,
+  "updated_at": "2026-07-02T11:02:57.511Z",
+  "type": "dm"
+}

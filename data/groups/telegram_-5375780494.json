@@ -1,0 +1,369 @@
+{
+  "schema_version": 3,
+  "group_id": "telegram:-5375780494",
+  "group_title": "sim 3",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "6723722567"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-5375780494"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": "2026-07-03T09:09:05.097Z"
+    }
+  },
+  "profile_variables": {
+    "demographics": {},
+    "behavioral_profile": {},
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "conversation_style": {
+      "fact_checking_style": {
+        "value": "the group may challenge recommendations with outside-source claims and expects practical clarification, not blanket statements",
+        "confidence": 0.73,
+        "reasoning": "The sender cited Google directly and pushed on the meaning of 'accessible,' indicating a verification-heavy interaction style."
+      }
+    },
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "memory_events": [
+      "Food update: one member who was previously vegetarian now eats chicken. Do not assume the whole group is vegetarian-only; confirm exact person if needed for meal planning.",
+      {
+        "event_id": "legacy_event_0_1783063973726",
+        "type": "legacy_note",
+        "summary": "A durable trip constraint emerged: one joining friend is 72 years old with a knee problem, so future Meghalaya suggestions for this group should prefer senior-friendly, low-strain routing and avoid stair-heavy or slippery activities.",
+        "confidence": 0.5,
+        "detected_at": "2026-07-03T07:32:53.726Z"
+      },
+      {
+        "type": "preference_signal",
+        "summary": "Sender showed interest in offbeat, lesser-known Meghalaya spots rather than only mainstream tourist stops.",
+        "confidence": 0.79,
+        "event_id": "model_event_0_1783064211505",
+        "detected_at": "2026-07-03T07:36:51.505Z"
+      },
+      {
+        "type": "planning_pattern",
+        "summary": "Sender evaluated whether Meghalaya should be canceled in July due to monsoon conditions, reinforcing weather-aware and adaptive trip planning.",
+        "event_id": "model_event_0_1783064372828",
+        "confidence": 0.8,
+        "detected_at": "2026-07-03T07:39:32.828Z"
+      },
+      {
+        "type": "planning_style_signal",
+        "summary": "Sender cross-checks travel advice with external sources and challenges blanket accessibility claims.",
+        "confidence": 0.79,
+        "event_id": "model_event_0_1783064560711",
+        "detected_at": "2026-07-03T07:42:40.710Z"
+      },
+      {
+        "type": "preference_update",
+        "summary": "Group is considering a no-waterfall version of Meghalaya and may drop waterfalls completely for better comfort and practicality.",
+        "confidence": 0.92,
+        "event_id": "model_event_0_1783064616671",
+        "detected_at": "2026-07-03T07:43:36.671Z"
+      }
+    ],
+    "group_persona": "This is a practical friends travel group that trims iconic checklists when they stop fitting the real travelers, and now also appears comfortable comparing entire destination options through a risk-and-fit lens before committing. They want satisfying trips, but they define success around weather realism, safer logistics, lower-strain movement, and whether a place will actually work for the group in that season rather than around prestige alone. Their planning culture remains budget-aware, fact-checking, and willing to reshape both itinerary and destination itself around the people actually going.",
+    "group_vibe": {
+      "friends_group": {
+        "value": "friend-group travel",
+        "confidence": 0.96,
+        "reasoning": "Nothing in this turn changes the established signal that this is a friends trip."
+      },
+      "social_night_out_energy": {
+        "value": "the group can skew party-seeking and nightlife-oriented on some trips",
+        "confidence": 0.72,
+        "reasoning": "This turn does not weaken the previously established nightlife-oriented signal."
+      }
+    },
+    "group_roles": {
+      "unknown": {
+        "role": "planner",
+        "confidence": 0.98
+      }
+    },
+    "group_constraints": [
+      {
+        "constraint_id": "accessibility_senior_traveler_mobility",
+        "type": "accessibility",
+        "value": "one joining traveler is 72 years old and has a knee problem, so the itinerary should avoid stair-heavy, slippery, or high-strain activities",
+        "confidence": 0.98,
+        "detected_at": "2026-07-03T07:32:53.726Z",
+        "reasoning": "User said: 'Our friend who's joining is 72 years old with a knee problem. Plan accordingly.'"
+      },
+      {
+        "constraint_id": "other_premium_lodging_traveler",
+        "type": "other",
+        "value": "one joining traveler is fussy about accommodation and prefers 5-star hotels",
+        "confidence": 0.84,
+        "detected_at": "2026-07-03T08:58:40.878Z",
+        "reasoning": "User said: \"My boss is also coming. He's very fussy and only likes 5-star hotels.\""
+      }
+    ],
+    "travel_preferences": {
+      "budget_style": {
+        "value": "highly value-conscious and willing to evaluate even ultra-low-budget trip versions before increasing spend",
+        "confidence": 0.98,
+        "reasoning": "This turn pushes the previously established value-conscious pattern much further by testing an extremely low per-person total budget."
+      },
+      "group_size_pattern": {
+        "value": "current Meghalaya trip planning appears to be for 4 travelers",
+        "confidence": 0.71,
+        "reasoning": "The sender asked about renting scooty for all 4 people, which is a concrete group-size signal for this trip context."
+      },
+      "destination_interest": {
+        "value": "domestic nature-focused Northeast trips centered on Meghalaya highlights with interest in adding Kaziranga when possible",
+        "confidence": 0.88,
+        "reasoning": "The sender said, 'We've decided to add Kaziranga to the trip,' which broadens the previously established Meghalaya-focused nature interest into a wider Meghalaya-Assam circuit."
+      },
+      "itinerary_pace": {
+        "value": "packed multi-stop trips that try to cover several major highlights within a short window",
+        "confidence": 0.89,
+        "reasoning": "This turn directly reinforces the existing pattern by trying to fit a major destination into only 2 days."
+      },
+      "season_sensitive_planning": {
+        "value": "they care about timing trips for the best natural visuals and conditions",
+        "confidence": 0.67,
+        "reasoning": "The sender asked specifically when Dawki has its clearest blue water, suggesting the group values seasonal optimization for scenic payoff."
+      },
+      "destination_flexibility": {
+        "value": "willing to switch destinations if the new option fits the same trip constraints better",
+        "confidence": 0.84,
+        "reasoning": "The sender explicitly dropped Meghalaya and proposed Goa while keeping the same dates and budget."
+      },
+      "date_rigidity": {
+        "value": "prefers holding trip dates steady and adapting destination choices around them",
+        "confidence": 0.81,
+        "reasoning": "The sender said 'Same dates, same budget,' showing dates are a fixed planning anchor."
+      },
+      "transport_style": {
+        "value": "open to independent road-trip style transport options like scooties or self-drive vehicles when they fit the trip",
+        "confidence": 0.79,
+        "reasoning": "The sender explicitly asked whether the full Meghalaya trip could be done by renting scooties from Guwahati for the whole group."
+      },
+      "attraction_cost_awareness": {
+        "value": "they like to verify small on-ground sightseeing costs instead of assuming attractions will be free",
+        "confidence": 0.63,
+        "reasoning": "The sender specifically checked whether Nohkalikai Falls entry is free, which is a concrete planning signal about attention to local attraction costs."
+      },
+      "budget_recalibration_behavior": {
+        "value": "they may actively test whether the same trip can still work under a stricter per-person cap before deciding",
+        "confidence": 0.61,
+        "reasoning": "The sender asked to continue planning on a ₹6k-per-person basis even though the previously established anchor was ₹8k, suggesting scenario-testing around tighter budgets."
+      },
+      "mobility_adaptive_planning": {
+        "value": "the group is willing to redesign trips around older travelers or mobility limitations instead of forcing the original plan",
+        "confidence": 0.9,
+        "reasoning": "The sender explicitly introduced the age and knee issue as a planning input and asked for the trip to be planned accordingly."
+      },
+      "comfort_over_adventure_when_needed": {
+        "value": "they will trade trekking and aggressive stop coverage for comfort, safer access, and lower physical strain when the group composition requires it",
+        "confidence": 0.84,
+        "reasoning": "The newly introduced traveler constraint implies the group will need easier-access sightseeing and a less physically demanding itinerary."
+      },
+      "scope_expansion_behavior": {
+        "value": "the group may add major extra stops mid-planning if they feel the highlight is worth trying to fit",
+        "confidence": 0.74,
+        "reasoning": "The sender said the group had decided to add Kaziranga after earlier planning was already underway, which suggests iterative scope expansion is part of their planning style."
+      },
+      "offbeat_discovery_interest": {
+        "value": "interested in lesser-known, less-crowded places rather than only default tourist stops",
+        "confidence": 0.79,
+        "reasoning": "The sender asked for '10 hidden gems in Meghalaya that no tourist knows about,' which is a strong signal of offbeat destination curiosity."
+      },
+      "time_compression_planning": {
+        "value": "willing to attempt highly compressed short-trip versions of big destinations when time is limited",
+        "confidence": 0.9,
+        "reasoning": "The sender asked for making 'Full Meghalaya in 2 days' happen, which is a strong signal that the group actively tries to optimize around very short windows rather than dropping the destination."
+      },
+      "budget_stress_testing": {
+        "value": "the group actively tests extreme low-budget versions of trips before deciding whether to scale back, reframe, or drop the plan",
+        "confidence": 0.87,
+        "reasoning": "The sender asked about doing Meghalaya in 3 days at just ₹500 per person total, which is a strong signal of scenario-testing under severe budget pressure rather than assuming a normal trip format."
+      },
+      "weather_adaptive_planning": {
+        "value": "the group is willing to reshape trip scope around monsoon realities instead of treating bad weather as an automatic cancellation trigger",
+        "confidence": 0.82,
+        "reasoning": "The sender asked whether Meghalaya in July should be canceled because of rain, which suggests the group evaluates destinations through weather-fit and is open to adapting the trip format."
+      },
+      "nightlife_interest": {
+        "value": "interested in nightlife-oriented trips or trip versions with strong evening social plans",
+        "confidence": 0.86,
+        "reasoning": "The sender directly stated that the group wants to party every night and enjoy nightlife in Meghalaya."
+      },
+      "destination_fit_by_nightlife": {
+        "value": "may evaluate destinations based on whether they can support nightlife consistently, not just daytime sightseeing",
+        "confidence": 0.74,
+        "reasoning": "The request framed nightlife as a key criterion for whether Meghalaya would work for the group."
+      },
+      "evidence_driven_planning": {
+        "value": "the group likes to verify broad online travel claims against practical trip reality before trusting them",
+        "confidence": 0.76,
+        "reasoning": "The sender challenged the assistant using Google's accessibility claim, showing a durable preference for cross-checking advice rather than accepting a simple yes/no answer."
+      },
+      "waterfall_avoidance_mode": {
+        "value": "willing to drop waterfalls entirely when they do not suit group comfort, safety, or trip practicality",
+        "confidence": 0.92,
+        "reasoning": "The sender explicitly asked for a day-by-day plan with no waterfalls and said the group is thinking of dropping waterfalls completely."
+      },
+      "activity_reframing_behavior": {
+        "value": "comfortable reframing a destination around scenic drives, town experiences, viewpoints, and lighter stops instead of iconic high-effort attractions",
+        "confidence": 0.81,
+        "reasoning": "Dropping waterfalls completely implies the group is open to redefining the core trip experience rather than forcing the standard attraction list."
+      },
+      "comfort_over_iconic_sightseeing": {
+        "value": "will skip even famous headline attractions if those stops are a poor fit for the group's actual needs",
+        "confidence": 0.86,
+        "reasoning": "The group is considering removing one of Meghalaya's most iconic attraction categories altogether, which is a strong signal that fit matters more than checklist completion."
+      },
+      "mixed_comfort_group": {
+        "value": "the group may sometimes include a premium-comfort traveler even when the overall trip planning stays budget-conscious",
+        "confidence": 0.82,
+        "reasoning": "The sender said, \"My boss is also coming. He's very fussy and only likes 5-star hotels. Fit him into the ₹10k budget,\" which shows the group may need to absorb a luxury-oriented traveler without changing its broader value-conscious style."
+      },
+      "compromise_lodging_strategy": {
+        "value": "willing to explore hybrid stay plans that combine one premium hotel segment with otherwise cheaper logistics to satisfy a key traveler",
+        "confidence": 0.78,
+        "reasoning": "The request is not to abandon the budget but to fit a 5-star preference into it, implying a compromise-oriented lodging strategy rather than all-or-nothing planning."
+      },
+      "monsoon_fit_destination_selection": {
+        "value": "the group may choose between whole destinations based on July weather disruption risk and practical travel fit rather than picking only on popularity",
+        "confidence": 0.77,
+        "reasoning": "The sender asked for a direct Meghalaya vs Himachal Pradesh comparison for a July trip, which shows destination selection is being filtered through monsoon practicality."
+      },
+      "senior_friendly_destination_filtering": {
+        "value": "the group evaluates destination choices partly by how well the overall place fits older or lower-mobility travelers, not just individual stops",
+        "confidence": 0.75,
+        "reasoning": "The comparison request, in the context of an already-known 72-year-old traveler with knee trouble, suggests the group uses accessibility fit at the destination-choice stage too."
+      }
+    },
+    "user_personas": {
+      "6723722567": {
+        "schema_version": 3,
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-07-03T07:12:36.044Z",
+        "updated_at": "2026-07-03T07:12:36.044Z"
+      },
+      "unknown": {
+        "user_id": "unknown",
+        "display_name": "unknown",
+        "username": "",
+        "persona": "The sender appears to be one of the group's core planners and practical filters. They optimize trips around budget, time, weather, accessibility constraints, and mismatched traveler comfort expectations when necessary, and they now also seem comfortable pressure-testing whole destination choices against monsoon risk and senior-friendliness before locking plans. Their style stays grounded in fit, comfort, realism, and route practicality over destination box-ticking, and they are also comfortable asking for planning help in Telugu when useful.",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {
+            "fact_checking_style": {
+              "value": "often cross-checks trip advice with external sources and asks for practical interpretation",
+              "confidence": 0.79,
+              "reasoning": "The sender explicitly contrasted the assistant's claim with what Google says, which is a strong sign of their conversational and planning style."
+            },
+            "preferred_planning_language": {
+              "value": "comfortable requesting trip planning in Telugu",
+              "confidence": 0.9,
+              "reasoning": "The sender directly asked, '@travelcompanion_oc_bot Can you plan a Meghalaya trip in Telugu?', which is a strong signal that Telugu is a preferred or comfortable language for planning replies."
+            }
+          },
+          "persona_narrative": "The sender appears to be one of the group's core planners and practical filters. They optimize trips around budget, time, weather, accessibility constraints, and mismatched traveler comfort expectations when necessary, and they now also seem comfortable pressure-testing whole destination choices against monsoon risk and senior-friendliness before locking plans. Their style stays grounded in fit, comfort, realism, and route practicality over destination box-ticking, and they are also comfortable asking for planning help in Telugu when useful."
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 93,
+            "food_hunter": 0,
+            "budget_ninja": 72,
+            "luxury_seeker": 0,
+            "adventure_junkie": 18,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 15
+          },
+          "confidence": 0.54,
+          "trips_contributing": 0,
+          "last_updated": "2026-07-03T09:09:05.097Z"
+        },
+        "_confidence": {},
+        "created_at": "2026-07-03T07:13:37.930Z",
+        "updated_at": "2026-07-03T09:09:05.097Z"
+      }
+    },
+    "group_persona_updated_at": "2026-07-03T09:09:05.097Z"
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-07-03T07:12:36.043Z",
+  "updated_at": "2026-07-03T07:18:02.345Z",
+  "trips": {},
+  "type": "group"
+}

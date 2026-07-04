@@ -1,0 +1,15 @@
+{
+  "name": "travel-context-loader",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Secure scoped database loader to enforce group isolation and prevent raw SQL access.",
+  "type": "module",
+  "dependencies": {
+    "typebox": "1.1.38"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

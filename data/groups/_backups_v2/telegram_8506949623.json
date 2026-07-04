@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "group_id": "telegram:8506949623",
+  "group_title": "Direct Chat with 8506949623",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "8506949623"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "8506949623"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    }
+  },
+  "profile_variables": {
+    "demographics": {},
+    "behavioral_profile": {},
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "conversation_style": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "memory_events": [],
+    "group_persona": "",
+    "group_vibe": {},
+    "group_roles": {},
+    "group_constraints": [],
+    "user_personas": {}
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-30T14:17:56.594Z",
+  "trips": {},
+  "updated_at": "2026-06-30T14:17:56.570Z"
+}

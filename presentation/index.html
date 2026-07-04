@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Companion - Project Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+  <script>
+    mermaid.initialize({
+      theme: 'dark',
+      startOnLoad: true,
+      securityLevel: 'loose',
+      flowchart: { useMaxWidth: true, htmlLabels: true }
+    });
+  </script>
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="floating-header">
+    <div class="header-logo">
+      <span class="logo-emoji">✈️</span>
+      <span class="logo-name">Travel Companion</span>
+    </div>
+    <div class="mode-toggle-area">
+      <button class="mode-btn active" id="btn-mode-slides">📺 Slides Mode</button>
+      <button class="mode-btn" id="btn-mode-scroll">📜 Scroll Mode</button>
+    </div>
+    <nav class="scrollspy-nav">
+      <a href="#slide-welcome" class="nav-link">Home</a>
+      <a href="#slide-different" class="nav-link">Different</a>
+      <a href="#slide-features" class="nav-link">Features</a>
+      <a href="#slide-architecture" class="nav-link">Architecture</a>
+      <a href="#slide-skills" class="nav-link">Skills</a>
+      <a href="#slide-commands" class="nav-link">Commands</a>
+      <a href="#slide-database" class="nav-link">JSON Data</a>
+      <a href="#slide-memory" class="nav-link">Memory</a>
+      <a href="#slide-tts-reminder" class="nav-link">TTS Reminders</a>
+      <a href="#slide-ingestion" class="nav-link">YouTube Ingest</a>
+      <a href="#slide-performance" class="nav-link">Conclusion</a>
+    </nav>
+    <div class="header-badge">Presentation Board</div>
+  </header>
+
+  <!-- Presentation Slides Wrapper -->
+  <div class="slides-container" id="presentation-container">
+    
+    <!-- Slide 1: Welcome & Pitch -->
+    <section class="slide-section active" id="slide-welcome">
+      <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+      <div class="slide-content">
+        <span class="slide-tag">Project Overview</span>
+        <h1 class="main-title">Travel Companion</h1>
+        <p class="slide-desc text-large">
+          A multi-layered, group-aware travel buddy agent running on the **OpenClaw Gateway**. 
+          We replaced static single-user search bots with a social group chat participant who learns user personas, manages consensus polls, schedules reminders, and parses vlog search citations.
+        </p>
+        <div class="grid-4 stats-row">
+          <div class="stat-box" style="border-top: 2px solid var(--accent-cyan);">
+            <span class="stat-num" style="font-size: 1.5rem; font-family: var(--heading-font);">DNA & Persona</span>
+            <span class="stat-lbl" style="margin-top: 4px; display: block; font-size: 12px;">Consensual style profiling & adaptive Hinglish banter</span>
+          </div>
+          <div class="stat-box" style="border-top: 2px solid var(--accent-violet);">
+            <span class="stat-num" style="font-size: 1.5rem; font-family: var(--heading-font);">Poll & Reminder</span>
+            <span class="stat-lbl" style="margin-top: 4px; display: block; font-size: 12px;">Consensus-building polls & offline scheduled alarms</span>
+          </div>
+          <div class="stat-box" style="border-top: 2px solid var(--accent-cyan);">
+            <span class="stat-num" style="font-size: 1.5rem; font-family: var(--heading-font);">Search Citations</span>
+            <span class="stat-lbl" style="margin-top: 4px; display: block; font-size: 12px;">Curating vlog transcripts for safety scams & guides</span>
+          </div>
+          <div class="stat-box" style="border-top: 2px solid var(--accent-violet);">
+            <span class="stat-num" style="font-size: 1.5rem; font-family: var(--heading-font);">Split Ledger</span>
+            <span class="stat-lbl" style="margin-top: 4px; display: block; font-size: 12px;">FX ledgers with transaction minimization splits</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: Why & How It's Different -->
+    <section class="slide-section" id="slide-different">
+      <div class="slide-content">
+        <span class="slide-tag">01 / The Pitch</span>
+        <h2 class="slide-title">What makes it distinct?</h2>
+        <p class="slide-desc">
+          Most travel utilities are transactional form-fillers. Travel Companion behaves like an actual participant in the conversation, managing group vetoes, fatigue levels, and social banter.
+        </p>
+        
+        <div class="grid-2">
+          <div class="glass-card border-accent">
+            <h3>🤖 Standard Bots</h3>
+            <ul class="bullet-list">
+              <li>Assumes a single-user model; no sense of relationships or group dynamics.</li>
+              <li>Ignores dietary vetoes, allergies, pacing fatigue, or budget differences.</li>
+              <li>Strictly reactive; cannot check alerts or trigger notifications in the background.</li>
+              <li>Demands paid premium API keys for basic tools and translations.</li>
+              <li>Mechanical, dry, and robotic dialogue style.</li>
+            </ul>
+          </div>
+          <div class="glass-card border-cyan">
+            <h3>✈️ Travel Companion</h3>
+            <ul class="bullet-list cyan-dots">
+              <li><strong>Social Vibe Adaptive</strong>: Learns the group comfort levels, teases members, and chats in natural Hinglish.</li>
+              <li><strong>Multi-User Consensus</strong>: Integrates and profiles every group member's constraints simultaneously.</li>
+              <li><strong>Proactive Plan B Checker</strong>: Offline scheduled workers query weather/transit alerts to suggest itinerary swaps.</li>
+              <li><strong>100% Keyless Public Stack</strong>: Zero API key setup friction (wttr.in, Frankfurter FX, Microsoft Edge TTS).</li>
+              <li><strong>India Voice Note Delivery</strong>: Streams Indian English neural announcements directly to the group.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Deep Dive Features -->
+    <section class="slide-section" id="slide-features">
+      <div class="slide-content">
+        <span class="slide-tag">02 / Features Deep Dive</span>
+        <h2 class="slide-title">Core Capability Breakdown</h2>
+        <p class="slide-desc">
+          We engineered highly specific, keyless travel algorithms and intelligence services directly into the agent.
+        </p>
+        
+        <div class="grid-3" style="max-height: 480px; overflow-y: auto; padding-right: 8px;">
+          <div class="glass-card">
+            <h3>🧬 Travel DNA Profiling</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              Aggregates individual user travel styles (Explorer, Budget Ninja, Luxury Seeker, Adventure Junkie) into a group profile. Calculates compatibility indices to alert of potential friction.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>💳 Currency Splits Ledger</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              Pulls live FX rates from Frankfurter API and caches them for 24 hours. The transaction minimizer reduces debt payment steps between group travelers.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>🚨 Proactive Disruption Checker</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              An offline cron script scans local weather (wttr.in) and transit warnings. If storms or monument closures occur, it automatically injects alternative swaps, suppressed for 12h to prevent alert fatigue.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>⚠️ Scam & Tourist Trap Indexes</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              Feeds on processed travel vlog transcripts to compile common tourist scams, street traps, and safety directories for offline group lookup via <code>/scams</code>.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>🚇 Transit Commute Guides</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              Maps local transit options, metro guides, bus details, fare estimations, and taxi-hailing apps for the target destination via <code>/commute</code>.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>🗣️ Edge Indian Neural TTS</h3>
+            <p style="font-size: 12.5px; color: var(--text-secondary); line-height: 1.45;">
+              Translates textual cron reminder alarms into Edge-neural audio voice notes (using <code>en-IN-NeerjaNeural</code>) so alerts sound natural and familiar to the group.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Overall Architecture -->
+    <section class="slide-section" id="slide-architecture">
+      <div class="slide-content">
+        <span class="slide-tag">03 / Orchestration Stack</span>
+        <h2 class="slide-title">System Architecture</h2>
+        <p class="slide-desc">
+          A modular, secure, and isolated stack. The orchestrator routes user inputs, loading files only when required, and relies on a middleware plugin for atomic JSON reads/writes.
+        </p>
+
+        <div class="architecture-grid">
+          <div class="mermaid-container">
+            <div class="mermaid">
+              graph TD
+                A[User / Telegram Group] -->|Message update| B[OpenClaw Gateway]
+                B -->|1. Preloads brief cache| C(chat_brief)
+                B -->|2. Route Intent| D{Core Orchestrator}
+                
+                D -->|Lazy Loads| E[Sub-Skills File Directory]
+                E -->|setup commands| E1[Setup Skill]
+                E -->|itinerary route| E2[Itinerary Skill]
+                E -->|expense ledgers| E3[Expenses Skill]
+                E -->|cron alerts & TTS| E4[Reminders Skill]
+                
+                D -->|External APIs| F[Travel MCP Router]
+                F -->|Weather & Scams| F1[Live Signals]
+                F -->|en-IN Voice Note| F2[Edge TTS API]
+                
+                D -->|JSON read/write| G[travel-context-loader]
+                G -->|Atomic JSON patches| H[(JSON Flat Files)]
+            </div>
+          </div>
+          <div class="arch-notes">
+            <h4>Security Sandbox Gating</h4>
+            <ul class="styled-list">
+              <li><strong>Zero-Trust Boundaries</strong>: Operating system shell commands (<code>exec</code>), direct filesystem writes/reads (<code>file_write</code>, <code>file_fetch</code>), and cross-session routing are strictly blocked via the gateway config.</li>
+              <li><strong>Audited Loader Plugin</strong>: The agent is locked to the project folder and cannot run raw code.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: The Skill Modularity Matrix -->
+    <section class="slide-section" id="slide-skills">
+      <div class="slide-content">
+        <span class="slide-tag">04 / Modularity & Codebase</span>
+        <h2 class="slide-title">Modular Sub-Skills Directory</h2>
+        <p class="slide-desc">
+          To fit within tight token budgets and minimize prompt bloat, Travel Companion maps domain logic to independent sub-skills.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">🛠️</span><h4>travel-companion-core</h4></div>
+            <p>The primary Orchestrator. Evaluates intent, validates administrative bypass permissions, and routes calls. Core prompt is kept small (124 lines).</p>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">⚙️</span><h4>travel-companion-setup</h4></div>
+            <p>Maps active trip IDs, configures local timezones, aggregates overall traveler profiles, and initializes new itineraries.</p>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">📍</span><h4>travel-companion-itinerary</h4></div>
+            <p>Handles stops addition, chronological sorting, transit schedules, and maps destination details.</p>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">💳</span><h4>travel-companion-expenses</h4></div>
+            <p>Splits bills, checks currency exchange rates, balances ledgers, and Suggests who pays next.</p>
+          </div>
+
+          <div class="skill-box highlight">
+            <div class="skill-header"><span class="skill-icon">⏰</span><h4>travel-companion-reminders</h4></div>
+            <p>Interfaces with cron. Configures flight alarms, schedules wake-up tasks, and triggers en-IN voice alerts.</p>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">🧭</span><h4>travel-companion-guides</h4></div>
+            <p>Provides emergency contacts, safety warnings, street tourist traps list, packing lists, and local transit commute guidelines.</p>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-header"><span class="skill-icon">💬</span><h4>travel-companion-engagement</h4></div>
+            <p>Owns the social buddy tone: Hinglish banter, digital postcards (<code>/postcard</code>), travel trivia quizzes (<code>/trivia</code>), and manual consensus polls (<code>/poll</code>) powered by the <code>send_telegram_poll</code> tool.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 6: Registered Commands Index -->
+    <section class="slide-section" id="slide-commands">
+      <div class="slide-content">
+        <span class="slide-tag">05 / Command Registry</span>
+        <h2 class="slide-title">Interactive Commands Index</h2>
+        <p class="slide-desc">
+          Click any command card to explore its functional parameter signature and trace the tool loader execution flow.
+        </p>
+
+        <div class="commands-explorer">
+          <div class="commands-bar">
+            <button class="cmd-tab-btn active" onclick="filterCommands('all')">All</button>
+            <button class="cmd-tab-btn" onclick="filterCommands('setup')">Setup</button>
+            <button class="cmd-tab-btn" onclick="filterCommands('itinerary')">Itinerary</button>
+            <button class="cmd-tab-btn" onclick="filterCommands('budget')">Expenses</button>
+            <button class="cmd-tab-btn" onclick="filterCommands('routines')">Routines & Alarms</button>
+            <button class="cmd-tab-btn" onclick="filterCommands('intelligence')">City Guides</button>
+          </div>
+          
+          <div class="cmd-cards-grid" id="cmd-grid">
+            <!-- Populated via Javascript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Flat JSON Data Structure -->
+    <section class="slide-section" id="slide-database">
+      <div class="slide-content">
+        <span class="slide-tag">06 / Data Schemas</span>
+        <h2 class="slide-title">Flat JSON Storage Explorer</h2>
+        <p class="slide-desc">
+          There is **no SQLite database**. State is preserved in nested flat JSON files (groups/telegram_[id].json, users/[id].json, scheduler/routine_registry.json). Select a file below to explore its complete, detailed nested field matrix (vibe indexes, user profiles, travel styles).
+        </p>
+
+        <div class="schema-explorer-layout">
+          <!-- Navigation -->
+          <div class="schema-nav">
+            <div class="schema-nav-item active" onclick="selectSchemaTable('groups')">
+              <h4>groups/telegram_[id].json</h4>
+              <p>Trip metadata, packing, and group settings</p>
+            </div>
+            <div class="schema-nav-item" onclick="selectSchemaTable('users')">
+              <h4>users/[id].json</h4>
+              <p>User demographics, Travel DNA, and constraints</p>
+            </div>
+            <div class="schema-nav-item" onclick="selectSchemaTable('routines')">
+              <h4>scheduler/routine_registry.json</h4>
+              <p>Chronological active cron trigger jobs list</p>
+            </div>
+          </div>
+
+          <!-- Viewer -->
+          <div class="schema-viewer">
+            <div class="schema-viewer-header">
+              <span class="schema-viewer-title" id="schema-viewer-title">File Schema</span>
+            </div>
+            <table class="schema-table">
+              <thead>
+                <tr>
+                  <th style="width: 25%;">Field</th>
+                  <th style="width: 25%;">Type</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody id="schema-tbody">
+                <!-- Populated via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Memory Flusher & Debounce Queue -->
+    <section class="slide-section" id="slide-memory">
+      <div class="slide-content">
+        <span class="slide-tag">07 / Conversational State</span>
+        <h2 class="slide-title">Debounced Background Memory Flusher</h2>
+        <p class="slide-desc">
+          In high-speed group chats, saving files on every single user message would choke the gateway and thrash files. 
+          We built a **decoupled message buffering queue**.
+        </p>
+
+        <div class="grid-2 align-center">
+          <div class="glass-card">
+            <h3>⏳ 7-Second Quiet Window</h3>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 12px;">
+              Active conversation turns are not written to JSON immediately. They are pushed into an in-memory buffer (`memoryBuffersByChatSender`).
+            </p>
+            <div class="timeline-v">
+              <div class="time-node">
+                <span class="time-dot">1</span>
+                <div><strong>Banter Buffer</strong>: Messages accumulate as long as users speak.</div>
+              </div>
+              <div class="time-node">
+                <span class="time-dot">2</span>
+                <div><strong>Quiet Checker</strong>: The queue checks for 7s of absolute silence (or 30s max age).</div>
+              </div>
+              <div class="time-node">
+                <span class="time-dot">3</span>
+                <div><strong>Background Flush</strong>: Triggers background `profile-updater.mjs` jobs to distill and write updates.</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card">
+            <h3>🔒 Strict Explicit Override</h3>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5;">
+              If the orchestrator detects an **explicit user intent to record a preference** (e.g. <em>"remember that I am vegetarian"</em> or <em>"save this"</em>), it ignores the 7s queue delay.
+            </p>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5; margin-top: 10px;">
+              The agent immediately loads the writing scope, updates the JSON file, and writes the patch before sending the final turn confirmation.
+            </p>
+            <div class="quote-box">
+              "If you imply that a fact is 'saved' or 'noted', you MUST call save_current_chat_update in that same turn."
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9: Flight Alarm & Indian Accent TTS -->
+    <section class="slide-section" id="slide-tts-reminder">
+      <div class="slide-content">
+        <span class="slide-tag">08 / Interactive Simulator</span>
+        <h2 class="slide-title">Reminders & Indian Neural TTS</h2>
+        <p class="slide-desc">
+          When the cron alert fires, the bot checks local signals, updates the text, and attaches a neural voice note. 
+          Click **"Fire Alarm"** to simulate the cron wake event.
+        </p>
+
+        <div class="simulator-layout">
+          <!-- Chat Wrapper -->
+          <div class="chat-wrapper">
+            <div class="chat-head">
+              <div class="chat-status-dot"></div>
+              <div class="chat-name">Goa Trip 2026 🌴</div>
+            </div>
+            <div class="chat-body" id="chat-messages-slides">
+              <div class="msg user-msg">
+                <span class="msg-sender">Dhruv</span>
+                <p class="msg-content">/remind 14:30 flight from Goa to Delhi</p>
+                <span class="msg-time">15:20</span>
+              </div>
+              <div class="msg bot-msg">
+                <span class="msg-sender">Travel Companion ✈️</span>
+                <p class="msg-content">⏰ <strong>Reminder Set!</strong> I will alert the group here at <strong>14:30</strong> (IST) for: *flight from Goa to Delhi*.</p>
+                <span class="msg-time">15:20</span>
+              </div>
+            </div>
+            <div class="chat-footer">
+              <input type="text" class="chat-input" value="[System Trigger: Cron job fires]" disabled>
+              <button class="chat-send-btn" id="btn-fire-alarm-slides">Fire Alarm</button>
+            </div>
+          </div>
+
+          <!-- Simulator Details -->
+          <div class="simulator-details">
+            <h3>Indian Voice Neural Synthesis</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 12px;">
+              We resolved the provider to Microsoft Edge Neural TTS with no keys required. 
+              The voice note uses the <code>en-IN-NeerjaNeural</code> profile to sound like an Indian companion.
+            </p>
+            <div class="audio-feedback" id="audio-status-slides">
+              Click "Fire Alarm" to trigger the demo.
+            </div>
+            <div class="glass-card font-mono" style="padding: 16px; font-size: 11px; margin-top: 12px;">
+              <strong>TTS directive format:</strong><br>
+              <code>[[tts:provider=edge voice=en-IN-NeerjaNeural]] Attention please...</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10: Vlog/YouTube Ingestion Pipeline -->
+    <section class="slide-section" id="slide-ingestion">
+      <div class="slide-content">
+        <span class="slide-tag">09 / Information Pipeline</span>
+        <h2 class="slide-title">YouTube Vlog Ingestion Workflow</h2>
+        <p class="slide-desc">
+          How Travel Companion curates street warnings, local scams, transit rates, and landmarks directly from vlog video transcripts:
+        </p>
+
+        <div class="grid-2">
+          <!-- Left side: The 4-step pipeline list -->
+          <div class="glass-card">
+            <h3>🔄 Step-by-Step Processing Flow</h3>
+            <ul style="list-style-type: none; font-size: 13px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 12px; text-align: left; padding-left: 0; margin-top: 8px;">
+              <li>
+                <strong style="color: var(--accent-cyan);">1. CLI Trigger (Sanitized Name)</strong>
+                <div style="font-size: 12px; margin-top: 2px;">The script <code>vlog-knowledge-ingester.mjs</code> runs with parameters: <code>--city &lt;city_name&gt; --url &lt;youtube_url&gt;</code>.</div>
+              </li>
+              <li>
+                <strong style="color: var(--accent-cyan);">2. Caption Fetch (Waterfall check)</strong>
+                <div style="font-size: 12px; margin-top: 2px;">It searches for captions using: Python <code>youtube-transcript-api</code> $\rightarrow$ <code>supadata.ai</code> API proxy $\rightarrow$ direct HTML caption webpage scrape.</div>
+              </li>
+              <li>
+                <strong style="color: var(--accent-cyan);">3. Curator AI Distillation</strong>
+                <div style="font-size: 12px; margin-top: 2px;">
+                  • If captions exist: Calls the local Vlog Curator agent completions on <code>/v1/chat/completions</code>.<br>
+                  • If captions fail: Sends watch URL directly to Google's <code>gemini-2.5-flash</code> via multimodal direct file input.
+                </div>
+              </li>
+              <li>
+                <strong style="color: var(--accent-cyan);">4. Anonymize & Save Cache</strong>
+                <div style="font-size: 12px; margin-top: 2px;">Strips creator metadata (views, tags, keys), merges finding nodes, and writes the cache file at <code>data/cities/[city_name].json</code>.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right side: Simplified Summary Card -->
+          <div class="glass-card">
+            <h3>💡 Why Video Transcripts?</h3>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 12px;">
+              Generic travel review blogs are often outdated, sponsored, or robotic. YouTube travel vlogs capture genuine traveler regrets, street scams, transit hacks, and current operating hours. 
+            </p>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.6;">
+              By converting vlogs to clean structured JSON data, we give our agent access to "crowdsourced street wisdom" that API directories like Google Places don't provide.
+            </p>
+            <div class="quote-box" style="margin-top: 15px; font-size: 12px; padding: 12px;">
+              <strong>Extracted Output:</strong> "Includes popular tourist warnings, metro ticket pricing, and ingredients details for vegetarian dining."
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 11: Concluding Vision & Market Impact -->
+    <section class="slide-section" id="slide-performance">
+      <div class="slide-content">
+        <span class="slide-tag">10 / Concluding Vision</span>
+        <h2 class="slide-title">Market Impact & User Value</h2>
+        <p class="slide-desc">
+          By shifting from a transactional travel search engine to a socially aware, group travel buddy, we resolve the primary friction points of group journeys.
+        </p>
+
+        <div class="grid-3">
+          <div class="glass-card" style="border-top: 3px solid var(--accent-cyan);">
+            <h3>🤝 Group Consensus</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-top: 8px;">
+              Eliminates group planning friction. Aggregates pacing styles, dietary vetoes, and budget thresholds into a cohesive DNA profile to prevent pacing burnout.
+            </p>
+          </div>
+          <div class="glass-card" style="border-top: 3px solid var(--accent-violet);">
+            <h3>💳 Conflict-Free Splits</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-top: 8px;">
+              Saves travelers money and arguments. Auto-logs multi-currency ledger payments, minimizes transaction chains, and specifies payment handlers.
+            </p>
+          </div>
+          <div class="glass-card" style="border-top: 3px solid var(--accent-cyan);">
+            <h3>🛡️ Safety & Peace of Mind</h3>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-top: 8px;">
+              Protects group safety. Proactively warns of weather issues, proposes indoor itinerary swaps, and flags street scams compiled from vlog transcripts.
+            </p>
+          </div>
+        </div>
+        
+        <div class="glass-card" style="margin-top: 24px; padding: 16px 24px; background: linear-gradient(135deg, rgba(0, 242, 254, 0.04) 0%, rgba(124, 58, 237, 0.04) 100%); border-color: rgba(255, 255, 255, 0.1);">
+          <p style="font-size: 14px; text-align: center; color: #fff; font-weight: 500;">
+            🚀 <strong>Travel Companion:</strong> Making group adventures seamless, secure, and stress-free.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Command Details Modal -->
+  <div class="cmd-modal-overlay" id="cmd-modal">
+    <div class="cmd-modal-content">
+      <button class="cmd-modal-close" onclick="closeCmdModal()">&times;</button>
+      <div class="cmd-modal-title" id="modal-name">/command</div>
+      <div class="cmd-modal-params" id="modal-params">/command parameters</div>
+      
+      <div class="cmd-modal-section-title">Functional Description</div>
+      <div class="cmd-modal-desc" id="modal-desc">Detailed explanation of the command.</div>
+
+      <div class="cmd-modal-section-title">Execution Pipeline & DB Actions</div>
+      <pre class="cmd-modal-code" id="modal-code">
+// Execution path details.
+      </pre>
+    </div>
+  </div>
+
+  <!-- Slides Controller Footer -->
+  <footer class="slides-footer" id="controller-footer">
+    <button class="control-btn" id="btn-prev">⬅ Previous Slide</button>
+    <span class="slide-indicator" id="slide-indicator-text">Slide 1 of 11</span>
+    <button class="control-btn" id="btn-next">Next Slide ➡</button>
+  </footer>
+
+  <footer class="presentation-footer">
+    <p>© 2026 Travel Companion Project. Built on top of the OpenClaw Gateway.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

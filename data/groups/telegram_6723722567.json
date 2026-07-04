@@ -1,0 +1,91 @@
+{
+  "group_id": "telegram:6723722567",
+  "group_title": "Trip Group",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "6723722567"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "6723722567"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [
+      "non_veg_budget_under_500"
+    ],
+    "custom_food_findings": [],
+    "transport_preference": "sleeper_train_plus_considering_scooty_from_guwahati",
+    "current_planning_request": {
+      "destination": "Meghalaya",
+      "origin_city": "Motihari",
+      "participants": 2,
+      "budget_per_person_inr": 7500,
+      "depart_not_before": "2026-06-27",
+      "return_by": "2026-07-05",
+      "transport_note": "User wants optimized GHY-to-GHY plan using Shillong scooty rental at INR 700/day with approximate daily riding distance; Dawki conditional due road disturbance.",
+      "assumed_arrival_guwahati": "2026-06-28 late night",
+      "preferred_route": "Guwahati-Shillong-Sohra-Dawki/Mawlynnong-Guwahati",
+      "day_1_plan": "2026-06-29 morning Guwahati to Shillong, stay Shillong/Police Bazaar, light Shillong local day",
+      "transport_analysis_request": "User wants day-by-day comparison for using a rented scooty from Shillong for all Meghalaya days to save money.",
+      "budget_scope": "Guwahati to Meghalaya to Guwahati local trip estimate, excluding Motihari-Guwahati train unless stated otherwise",
+      "route_focus": "GHY-Shillong-Laitlum-Sohra-Nongriat/Sohra backup-Shillong-GHY, Dawki skipped unless road improves",
+      "interest_note": "User wants day-wise best places plus hidden gems for low-budget scooty-based itinerary.",
+      "current_city": "Jaipur",
+      "current_area": "Raja Park",
+      "current_evening_window": "2026-06-25 17:00-20:30",
+      "food_request": "Non-veg dinner/snack under INR 500 near Raja Park"
+    }
+  },
+  "profile_variables": {
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "group_persona": "",
+    "group_vibe": {},
+    "conversation_style": {},
+    "memory_events": [],
+    "user_personas": {
+      "6723722567": {
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {}
+        },
+        "travel_dna": {},
+        "_confidence": {},
+        "created_at": "2026-06-23T10:47:36.956Z",
+        "updated_at": "2026-07-02T11:02:57.516Z"
+      }
+    },
+    "group_constraints": [],
+    "travel_preferences": {},
+    "group_roles": {}
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-23T10:47:36.938Z",
+  "trips": {},
+  "schema_version": 3,
+  "updated_at": "2026-07-02T11:02:57.516Z",
+  "type": "dm"
+}

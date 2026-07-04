@@ -1,0 +1,456 @@
+{
+  "group_id": "telegram:-1004348347570",
+  "group_title": "Sim",
+  "active_trip_id": "trip_20260628_meghalaya",
+  "trip_ids": [
+    "trip_20260628_meghalaya"
+  ],
+  "authorized_admins": [
+    "8392361924"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-1004348347570"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    },
+    "dietary_notes": "Two travelers are vegetarian; plan veg-friendly meal stops by default."
+  },
+  "profile_variables": {
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "group_persona": "This group tends to prefer energetic, experience-heavy trips over quiet sightseeing. They seem drawn to a mix of crazy nightlife, romantic or scenic couple-friendly moments, and adrenaline-based activities, so recommendations should usually balance social party energy with stylish hangout spots and at least one thrill element. The current planning context also suggests they often travel as a 5-member group.",
+    "group_vibe": {
+      "group_size": {
+        "value": "Often plans as a 5-member group",
+        "confidence": 0.79,
+        "reasoning": "The user explicitly asked for a trip plan for a 5 member group."
+      },
+      "trip_style": {
+        "value": "High-energy, nightlife-forward, thrill-seeking with some romantic vibe",
+        "confidence": 0.87,
+        "reasoning": "The user explicitly asked for crazy nightlife, romantic spots, and adrenaline rush activities."
+      },
+      "social_energy": {
+        "value": "Hype and activity-driven rather than slow or quiet",
+        "confidence": 0.75,
+        "reasoning": "Their requested mix points toward a lively, experience-first group dynamic."
+      }
+    },
+    "conversation_style": {},
+    "memory_events": [
+      "Requested a 3-day Pune trip for a 5-member group centered on crazy nightlife, romantic spots, and adrenaline-heavy activities."
+    ],
+    "user_personas": {
+      "1363082295": {
+        "user_id": "1363082295",
+        "display_name": "1363082295",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {
+            "age": 25
+          },
+          "behavioral_profile": {
+            "age_group": {
+              "value": "GenZ",
+              "confidence": 0.8,
+              "reasoning": "Derived from explicit stated age 25.",
+              "detected_at": "2026-06-24T01:57:30.978Z",
+              "updated_at": "2026-06-24T01:57:30.978Z"
+            }
+          },
+          "custom_findings": [
+            {
+              "finding_id": "explicit_age_25_no_alcohol_pollen_allergy",
+              "category": "profile_preferences",
+              "description": "Dhruv is 25, does not drink alcohol, and is allergic to pollen grains.",
+              "confidence": 1,
+              "detected_at": "2026-06-24T01:57:00Z"
+            }
+          ],
+          "memory_events": [
+            {
+              "event_id": "mem_1782266250978_explicit_age_memory",
+              "scope": "user",
+              "category": "explicit_age",
+              "summary": "{\"type\":\"explicit_age\",\"age\":25,\"age_group\":\"GenZ\"}",
+              "source_turn": "meri age 25 h , and i dont drink alcohol and alergic to pollen grains",
+              "confidence": 0.75,
+              "created_at": "2026-06-24T01:57:30.978Z",
+              "expires_at": null
+            }
+          ],
+          "health_constraints": {
+            "allergies": [
+              "pollen grains"
+            ]
+          },
+          "food_habit_variables": {
+            "alcohol": "does_not_drink"
+          },
+          "conversation_style": {},
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {
+          "profile_variables.demographics.age": 1,
+          "profile_variables.behavioral_profile.age_group": 0.8
+        },
+        "created_at": "2026-06-24T01:40:12.176Z",
+        "updated_at": "2026-06-24T01:57:30.978Z",
+        "schema_version": 2
+      },
+      "6723722567": {
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "conversation_style": {},
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-23T14:18:01.653Z",
+        "updated_at": "2026-06-23T22:09:42.862Z",
+        "schema_version": 2
+      },
+      "8392361924": {
+        "schema_version": 2,
+        "user_id": "8392361924",
+        "display_name": "8392361924",
+        "username": "Aamaaan_bot",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:34:43.975Z",
+        "updated_at": "2026-06-28T17:34:43.975Z"
+      },
+      "8624352508": {
+        "schema_version": 2,
+        "user_id": "8624352508",
+        "display_name": "8624352508",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:36:01.376Z",
+        "updated_at": "2026-06-28T17:36:01.376Z"
+      },
+      "8934434405": {
+        "schema_version": 2,
+        "user_id": "8934434405",
+        "display_name": "8934434405",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-28T17:37:23.122Z",
+        "updated_at": "2026-06-28T17:37:23.122Z"
+      },
+      "unknown": {
+        "user_id": "unknown",
+        "display_name": "unknown",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {}
+        },
+        "travel_dna": {},
+        "_confidence": {},
+        "created_at": "2026-06-30T23:00:26.936Z",
+        "updated_at": "2026-06-30T23:00:26.936Z"
+      }
+    },
+    "demographics": {},
+    "behavioral_profile": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "group_roles": {},
+    "group_constraints": [],
+    "group_persona_updated_at": "2026-06-30T23:00:26.936Z"
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-23T14:18:01.653Z",
+  "trips": {
+    "trip_20260628_meghalaya": {
+      "trip_id": "trip_20260628_meghalaya",
+      "trip_name": "Meghalaya",
+      "group_id": "telegram:-1004348347570",
+      "status": "planning",
+      "timezone": "Asia/Kolkata",
+      "trip_window": {
+        "start_date": null,
+        "end_date": null
+      },
+      "destinations": [
+        "Meghalaya"
+      ],
+      "participants": {
+        "8392361924": {
+          "display_name": "Aman",
+          "username": "Aamaaan_bot"
+        }
+      },
+      "itinerary": [],
+      "current_trip_state": {
+        "daily_fatigue_score": 0
+      },
+      "feedback_log": [],
+      "photo_gallery": [],
+      "home_currency": "USD",
+      "tickets": [],
+      "expenses": []
+    }
+  },
+  "schema_version": 2,
+  "updated_at": "2026-06-28T17:37:23.094Z"
+}

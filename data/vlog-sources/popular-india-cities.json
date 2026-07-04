@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "city": "Jaipur",
+      "url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+      "budget_level": "mid_range",
+      "traveler_type": "mixed",
+      "trip_vibe": "raw_local",
+      "creator_type": "small_creator",
+      "risk_profile": "safe_mainstream",
+      "language": "english",
+      "season_context": "unknown",
+      "priority": 10
+    },
+    {
+      "city": "Jaipur",
+      "url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+      "budget_level": "mid_range",
+      "traveler_type": "mixed",
+      "trip_vibe": "stable_planned",
+      "creator_type": "travel_company",
+      "risk_profile": "safe_mainstream",
+      "language": "english",
+      "season_context": "unknown",
+      "priority": 20
+    },
+    {
+      "city": "Delhi",
+      "url": "https://www.youtube.com/watch?v=XE1gzEmmQT4",
+      "budget_level": "mid_range",
+      "traveler_type": "mixed",
+      "trip_vibe": "stable_planned",
+      "creator_type": "famous_vlogger",
+      "risk_profile": "safe_mainstream",
+      "language": "english",
+      "season_context": "unknown",
+      "priority": 30
+    },
+    {
+      "city": "Mumbai",
+      "url": "https://www.youtube.com/watch?v=Kt6_uceoYd0",
+      "budget_level": "high_budget",
+      "traveler_type": "mixed",
+      "trip_vibe": "luxury_curated",
+      "creator_type": "famous_vlogger",
+      "risk_profile": "safe_mainstream",
+      "language": "english",
+      "season_context": "unknown",
+      "priority": 40
+    },
+    {
+      "city": "Goa",
+      "url": "https://www.youtube.com/watch?v=2t_U2XFAzNA",
+      "budget_level": "low_budget",
+      "traveler_type": "friends_group",
+      "trip_vibe": "fun_spontaneous",
+      "creator_type": "famous_vlogger",
+      "risk_profile": "scam_warning",
+      "language": "hindi",
+      "season_context": "unknown",
+      "priority": 50
+    },
+    {
+      "city": "Varanasi",
+      "url": "https://www.youtube.com/watch?v=J89xAbDI5xY",
+      "budget_level": "low_budget",
+      "traveler_type": "family",
+      "trip_vibe": "spiritual",
+      "creator_type": "small_creator",
+      "risk_profile": "safe_mainstream",
+      "language": "hindi",
+      "season_context": "unknown",
+      "priority": 60
+    }
+  ]
+}

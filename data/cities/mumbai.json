@@ -1,0 +1,576 @@
+{
+  "city": "mumbai",
+  "commute_guide": {
+    "methods": [
+      "Uber and Ola from the airport",
+      "metered taxis",
+      "air-conditioned bus to the Gateway of India",
+      "private driver / airport pickup"
+    ]
+  },
+  "scams_warnings": [
+    "Monsoon season can bring torrential rain and chaotic flooding, making movement across the city harder."
+  ],
+  "landmark_directory": {
+    "chhatrapati_shivaji_maharaj_airport": "Main international airport for Mumbai; the vlog says transfers to South Mumbai can take around 45 minutes.",
+    "colaba": "Recommended area to stay in for colonial charm, tourist sites, and historic cafes.",
+    "gateway_of_india": "Mentioned as the bus endpoint for the cheapest airport transfer option.",
+    "south_mumbai": "Central area referenced as a practical base and home to the more touristy accommodation."
+  },
+  "dining_directory": {
+    "delhi_darbar": "Chain restaurant used for delivery; ordered via Zomato and recommended by a traveler the creators met.",
+    "bombay_sandwich": "Street-food style snack tried on a food tour; described as crunchy and lightly spicy.",
+    "butter_chicken": "Ordered as part of the first meal in Mumbai.",
+    "biryani": "Ordered alongside butter chicken through food delivery.",
+    "zomato": "Food delivery app that worked smoothly with the creators' foreign credit card."
+  },
+  "vlog_insights": {
+    "sources": [
+      {
+        "video_id": "Q4VHur22Ht4",
+        "title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_Q4VHur22Ht4",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "video_id": "Q4VHur22Ht4",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "channel": "Rhett and Claire",
+        "view_count": 158701,
+        "upload_date": "2026-01-31",
+        "duration_seconds": 1756,
+        "discovery_query": "Mumbai itinerary street food local train markets budget safety travel guide travel vlog",
+        "discovery_score": 0.7684,
+        "quality_score": 0.8562,
+        "transcript_retained": false,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ],
+    "itinerary_patterns": [
+      {
+        "text": "Use Mumbai as a food-and-first-impressions city: start with a food tour to learn meals, history, and culture at the same time.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Split the stay between a more local neighborhood and a central tourist area to compare different sides of the city.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Arrive, rest, and use food delivery on the first night if travel fatigue and heat hit hard.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ],
+    "local_tips": [
+      {
+        "text": "Colaba is the recommended area to stay for first-time visitors.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Uber, Ola, metered taxis, and airport buses are all viable from the airport.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "October to March is the easiest window for walking and coastal exploring.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "April and May bring stronger humidity, and June starts monsoon season.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Zomato worked well for food delivery during the trip.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "India Someday's women-led food tours were highlighted as a strong way to learn the city.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ],
+    "place_mentions": [
+      {
+        "text": "Mumbai / Bombay",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Chhatrapati Shivaji Maharaj Airport",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Colaba",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "South Mumbai",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Gateway of India",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Shamrock Homeay",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Abode Hotel",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Delhi Darbar",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ],
+    "warnings": [
+      {
+        "text": "Mumbai heat and humidity can feel intense on arrival.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "The monsoon can flood streets and make the city feel chaotic.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Private healthcare can be expensive, so travel insurance was emphasized.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ],
+    "experience_summaries": [
+      {
+        "text": "The creators were surprised by how modern, wealthy, colorful, and cosmopolitan Mumbai felt compared with their expectations.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "They noticed sharp contrasts between expensive villas, luxury hotels, and nearby slums.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "They found the airport experience smooth and easy, especially with pre-arranged visas and transfer support.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Their first food experiences were positive, and they felt Mumbai was a strong city for eating well.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      },
+      {
+        "text": "Compared with Delhi, Mumbai felt more modern and less historical-rundown to them.",
+        "source_url": "https://www.youtube.com/watch?v=Q4VHur22Ht4",
+        "source_title": "We didn't expect this from Mumbai 😱 Our FIRST TIME here!😍 (3-Day Guide)",
+        "tags": {
+          "budget_level": "unknown",
+          "traveler_type": "unknown",
+          "trip_vibe": "unknown",
+          "creator_type": "unknown",
+          "risk_profile": "unknown",
+          "language": "en",
+          "season_context": "unknown"
+        },
+        "confidence": 0.5,
+        "ingested_at": "2026-06-26T18:45:21.453Z"
+      }
+    ]
+  },
+  "last_updated": "2026-06-26T19:13:52.970Z",
+  "city_insights": {
+    "overview": [
+      "Mumbai rewards neighborhood clustering: South Mumbai/Colaba, Bandra, Juhu, markets, and food trails should not be crammed without traffic buffers.",
+      "First-timers usually benefit from a South Mumbai base for heritage, Gateway, Colaba, Marine Drive, and food access."
+    ],
+    "landmarks": [
+      "Gateway of India and Colaba: classic first-timer anchor; combine with heritage walks, cafes, or ferry checks.",
+      "Marine Drive: easy evening reset and low-pressure group stop.",
+      "Chhatrapati Shivaji Maharaj Terminus and Fort area: heritage/photo route best done in daylight.",
+      "Bandra: cafes, street art, sea-facing walks, and nightlife fit a separate western-suburbs block.",
+      "Juhu: beach and food energy but traffic-heavy; keep it with Bandra/airport-side plans.",
+      "Elephanta Caves: ferry-dependent half-day; verify timings, weather, and closures live."
+    ],
+    "food": [
+      "Bombay sandwich, vada pav, kebabs, biryani, and food tours give better city feel than only restaurants.",
+      "Colaba/Fort works for first-night delivery or easy food after arrival.",
+      "Use Zomato/food delivery when arrival is late or the group is tired.",
+      "Premium cafes and bars fit Bandra/Colaba, but keep travel time in the budget."
+    ],
+    "commute": [
+      "Airport to South Mumbai can take around 45 minutes or much longer with traffic; keep arrival day light.",
+      "Uber/Ola, metered taxis, and airport buses are all possible depending on luggage and budget.",
+      "Local trains are fast but crowded and not ideal for luggage-heavy first-timers.",
+      "Use neighborhood blocks to avoid spending the day in cabs."
+    ],
+    "scams_warnings": [
+      "Traffic can break tight cross-city plans, especially airport, Bandra, Juhu, and South Mumbai combinations.",
+      "Monsoon can cause flooding and delays; keep indoor backups and avoid risky coastal movement in heavy rain.",
+      "Private healthcare can be expensive; travel insurance is sensible for longer visitors.",
+      "Keep valuables secure in crowded stations, markets, beaches, and tourist photo points."
+    ],
+    "stay_areas": [
+      "Colaba/Fort is best for first-timers focused on Gateway, heritage, Marine Drive, and South Mumbai food.",
+      "Bandra suits cafes, nightlife, sea walks, and a more local upscale feel.",
+      "Airport/Andheri works for short business or transit stays, not South Mumbai sightseeing.",
+      "Juhu suits beach/nightlife preference but adds traffic for heritage plans."
+    ],
+    "itinerary_patterns": [
+      "Arrival day: keep it light, settle in, order food or do a short nearby walk.",
+      "South Mumbai day: Gateway/Colaba, Fort heritage, cafes/food, Marine Drive evening.",
+      "Western suburbs day: Bandra cafes/street art/sea walk, optional Juhu food/beach later.",
+      "Use a food tour or guided walk when the group wants dense local context without logistics work."
+    ],
+    "budget_tips": [
+      "Budget extra for cabs during rain, late nights, or cross-city transfers.",
+      "Stay location can save more time than choosing the cheapest room far from daily plans.",
+      "Street snacks are cheap, but sit-down meals and bars in Colaba/Bandra can raise daily spend quickly."
+    ],
+    "season_weather": [
+      "October to March is the easiest weather window for walking-heavy plans.",
+      "April-May is hot and humid; use shorter outdoor blocks and indoor breaks.",
+      "June monsoon can be atmospheric but disruptive; check rain, flooding, ferry status, and traffic live."
+    ],
+    "local_tips": [
+      "Plan by neighborhood, not by attraction count.",
+      "Keep ferry, train, and weather-dependent details live-verified before leaving.",
+      "Use Marine Drive or a nearby cafe as a recovery stop when traffic or humidity drains the group."
+    ],
+    "audience_fit": {
+      "friends": [
+        "Food tours, Colaba, Bandra, bars, Marine Drive, and street snacks work with late-night cab budgeting."
+      ],
+      "couples": [
+        "Colaba heritage, Marine Drive, Bandra cafes, and a slower sea-facing route fit better than market rushing."
+      ],
+      "family": [
+        "South Mumbai base, cabs, heritage stops, Marine Drive, and indoor breaks are easier than crowded train-heavy plans."
+      ],
+      "solo": [
+        "Neighborhood walks and local trains can work by day; avoid luggage-heavy train rides and isolated late-night movement."
+      ],
+      "mixed": [
+        "Split high-energy food/market plans from calmer sea-facing or cafe breaks."
+      ]
+    },
+    "trip_length_fit": {
+      "half_day": [
+        "Gateway/Colaba plus Marine Drive, or Bandra cafes/sea walk only."
+      ],
+      "one_day": [
+        "South Mumbai heritage, Colaba food, Marine Drive evening; skip far suburbs unless staying there."
+      ],
+      "weekend_2_3_days": [
+        "Day 1 South Mumbai, day 2 Bandra/Juhu, day 3 Elephanta/markets/food buffer if weather allows."
+      ],
+      "short_trip_4_7_days": [
+        "Add food tours, art/heritage walks, markets, Elephanta, and slower neighborhood exploration."
+      ],
+      "under_1_month": [
+        "Choose a neighborhood base by lifestyle, then explore zones slowly around work/rest and monsoon/traffic patterns."
+      ]
+    }
+  }
+}

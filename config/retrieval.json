@@ -1,0 +1,16 @@
+{
+  "source_trust_weights": {
+    "structured_official": 1.0,
+    "discussion_forums": 0.6,
+    "social_chatter": 0.2
+  },
+  "freshness_decay_windows": {
+    "live_signals": "12h",
+    "weather_transit": "2h",
+    "places_hotels": "30d"
+  },
+  "limits": {
+    "max_sources_per_query": 5,
+    "search_results_limit": 10
+  }
+}

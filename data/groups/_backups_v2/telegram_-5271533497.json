@@ -1,0 +1,126 @@
+{
+  "group_id": "telegram:-5271533497",
+  "group_title": "goa trip234",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "1363082295"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-5271533497"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    }
+  },
+  "profile_variables": {
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "group_persona": "",
+    "group_vibe": {},
+    "memory_events": [],
+    "user_personas": {
+      "1363082295": {
+        "user_id": "1363082295",
+        "display_name": "1363082295",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-24T02:03:10.997Z",
+        "updated_at": "2026-06-24T02:03:10.997Z",
+        "schema_version": 2
+      }
+    },
+    "demographics": {},
+    "behavioral_profile": {},
+    "conversation_style": {},
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "group_roles": {},
+    "group_constraints": []
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-24T02:03:10.997Z",
+  "trips": {},
+  "schema_version": 2,
+  "updated_at": "2026-06-27T18:41:20.907Z"
+}

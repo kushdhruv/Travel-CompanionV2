@@ -1,0 +1,1215 @@
+{
+  "city": "jaipur",
+  "commute_guide": {
+    "methods": [
+      {
+        "type": "Shared Auto",
+        "description": "Board from Sindhi Camp to Ajmeri Gate or Badi Chaupar. Costs ₹10-20 per seat. Do not book the whole auto.",
+        "etiquette": "Pay exact change at the end of the ride."
+      },
+      {
+        "type": "Metro",
+        "description": "Best for traversing Mansarovar to Badi Chaupar (directly serves the old pink city). Clean and fast.",
+        "pricing": "₹6 to ₹22"
+      },
+      {
+        "type": "E-Rickshaw",
+        "description": "Great for short distances within the narrow walled city lanes.",
+        "pricing": "₹10-30 depending on distance"
+      },
+      {
+        "type": "Self-drive road trip",
+        "description": "Jaipur works well as a short road-trip city for groups who want a flexible staycation-style trip, especially when staying in a BnB and moving between meals, shoots, and nearby experiences.",
+        "etiquette": "Start with water and snack stops planned, rotate drivers only if everyone is comfortable, and avoid pushing late-night returns if tired."
+      }
+    ]
+  },
+  "scams_warnings": [
+    {
+      "target_location": "Amber Fort Entrance",
+      "scam_type": "Overpriced unofficial guides",
+      "description": "Guides at the entrance gate charge up to ₹1000 and claim online tickets are invalid. Book only through government portal.",
+      "reports_count": 1
+    },
+    {
+      "target_location": "Local Bazaars",
+      "scam_type": "Tuk-Tuk Commission traps",
+      "description": "Tuk-tuk or auto drivers might insist on taking you to specific handicraft emporiums (claiming Gov shops). They get high commissions; prices there are inflated by 3x.",
+      "reports_count": 1
+    }
+  ],
+  "landmark_directory": {
+    "amber_palace": {
+      "name": "Amber Palace / Fort",
+      "average_visitor_score": 4.6,
+      "timings": "08:00 AM - 05:30 PM",
+      "ticket_pricing": "₹100 (Indians), ₹500 (Foreigners)",
+      "kids_friendly": true,
+      "accessibility": "Medium (steep climb, elephant ride or jeep available)",
+      "crowd_avoidance_tip": "Go before 09:30 AM to beat the tour buses. Note: Heat inside the fort after 12:00 PM is brutal in summer.",
+      "user_reviews": [
+        "Amazing fort, but highly taxing climb. Keep water handy."
+      ]
+    },
+    "jantar_mantar": {
+      "name": "Jantar Mantar",
+      "average_visitor_score": 4.4,
+      "timings": "09:00 AM - 04:30 PM",
+      "ticket_pricing": "₹50 (Indians), ₹200 (Foreigners)",
+      "kids_friendly": true,
+      "accessibility": "High (flat paved ground, very kid-friendly)",
+      "crowd_avoidance_tip": "Hire a guide or use audio guide. Unshaded area; wear a hat.",
+      "user_reviews": [
+        "Fascinating collection of astronomical instruments. Kids loved the sundial."
+      ]
+    },
+    "hawa_mahal": {
+      "name": "Hawa Mahal (Palace of Winds)",
+      "average_visitor_score": 4.5,
+      "timings": "09:00 AM - 05:00 PM",
+      "ticket_pricing": "₹50 (Indians), ₹200 (Foreigners)",
+      "kids_friendly": true,
+      "accessibility": "Medium (narrow stairs inside, crowded corridors)",
+      "crowd_avoidance_tip": "Best photographed from the rooftop cafes opposite the street at sunrise.",
+      "user_reviews": [
+        "Beautiful facade. Inside is a bit tight but worth a quick walkthrough."
+      ]
+    },
+    "rajmahal_palace": {
+      "name": "Rajmahal Palace",
+      "average_visitor_score": null,
+      "timings": "Verify before visiting",
+      "ticket_pricing": "Breakfast experience mentioned around ₹3600 plus GST per person in the vlog",
+      "kids_friendly": true,
+      "accessibility": "Medium-high for dining and garden areas; verify with property before booking",
+      "crowd_avoidance_tip": "Better for a slow luxury breakfast, photos, and garden/property ambience than for budget sightseeing. Go hungry because the meal is expensive and filling.",
+      "user_reviews": [
+        "Very pretty pink interiors, beautiful gardens, and many photo spots; especially useful for content creators."
+      ]
+    },
+    "chokhi_dhani": {
+      "name": "Chokhi Dhani",
+      "average_visitor_score": null,
+      "timings": "Verify before visiting",
+      "ticket_pricing": "Verify before visiting",
+      "kids_friendly": true,
+      "accessibility": "Medium; plan transport in advance because it may feel far after a tiring day",
+      "crowd_avoidance_tip": "Do not leave it as an optional late-night plan after a full day. The vlog group skipped it because it felt too far and they were tired.",
+      "user_reviews": [
+        "Good candidate for a Rajasthani thali/cultural dinner, but distance and fatigue can make it easy to drop."
+      ]
+    },
+    "city_palace": {
+      "name": "City Palace",
+      "average_visitor_score": null,
+      "timings": "Verify before visiting",
+      "ticket_pricing": "Special stay and dinner experience via Airbnb mentioned in the vlog; verify current availability and pricing",
+      "kids_friendly": true,
+      "accessibility": "Medium; guest-access areas are limited and the premium experience depends on booking terms",
+      "crowd_avoidance_tip": "If you want the special dinner experience at Sheesh Mahal, plan ahead because it is only accessible to guests staying in the palace.",
+      "user_reviews": [
+        "A surreal, once-in-a-lifetime stay-style experience with royal ambience and an exclusive dinner setting."
+      ]
+    },
+    "patrika_gate": {
+      "name": "Patrika Gate",
+      "average_visitor_score": null,
+      "timings": "Open public monument; verify before visiting",
+      "ticket_pricing": "Free or low-cost; verify current status",
+      "kids_friendly": true,
+      "accessibility": "High for a photo stop",
+      "crowd_avoidance_tip": "Works best as a quick photography stop rather than a long visit.",
+      "user_reviews": [
+        "A colorful, very Instagrammable gate and a good meeting point for local explorations."
+      ]
+    },
+    "albert_hall_museum": {
+      "name": "Albert Hall Museum",
+      "average_visitor_score": null,
+      "timings": "Verify before visiting",
+      "ticket_pricing": "Verify before visiting",
+      "kids_friendly": true,
+      "accessibility": "High for a typical museum visit",
+      "crowd_avoidance_tip": "Best paired with a relaxed city loop rather than a rushed monument sprint.",
+      "user_reviews": [
+        "A classic Jaipur museum stop mentioned in a local scooter exploration day."
+      ]
+    },
+    "nahargarh_trek": {
+      "name": "Nahargarh Trek / Viewpoint",
+      "average_visitor_score": null,
+      "timings": "Sunrise-friendly; verify access and local conditions",
+      "ticket_pricing": "Usually low or free for the trek route; verify current rules",
+      "kids_friendly": false,
+      "accessibility": "Low to medium; involves early start and walking/trekking",
+      "crowd_avoidance_tip": "Go early for sunrise and bring tea or water if you want a slow scenic start.",
+      "user_reviews": [
+        "A memorable local sunrise spot that feels special because many visitors do not know the exact route."
+      ]
+    },
+    "jal_mahal": {
+      "name": "Jal Mahal",
+      "average_visitor_score": null,
+      "timings": "Best for early morning or scenic stop; verify before visiting",
+      "ticket_pricing": "Free to view from outside; verify any boat or access options",
+      "kids_friendly": true,
+      "accessibility": "High for a roadside viewing stop",
+      "crowd_avoidance_tip": "Early visits can be calmer and prettier, especially if you want bird sightings and a relaxed chai break nearby.",
+      "user_reviews": [
+        "One of the most beautiful places in Jaipur, especially for scenic views and a local tea stop."
+      ]
+    },
+    "galtaji_temple": {
+      "name": "Galtaji Temple / Monkey Temple",
+      "average_visitor_score": null,
+      "timings": "Verify before visiting",
+      "ticket_pricing": "Verify before visiting",
+      "kids_friendly": false,
+      "accessibility": "Low to medium; requires a hike after parking",
+      "crowd_avoidance_tip": "Keep your phone and bag secure because monkeys can get aggressive around food and belongings.",
+      "user_reviews": [
+        "A sacred hill temple with a hike, ritual bathing tradition, and very bold monkeys."
+      ]
+    },
+    "blue_pottery_workshop": {
+      "name": "Blue Pottery Workshop",
+      "average_visitor_score": null,
+      "timings": "About 2 hours for a workshop",
+      "ticket_pricing": "Verify before booking",
+      "kids_friendly": true,
+      "accessibility": "High for most visitors",
+      "crowd_avoidance_tip": "Book it as an experiential activity rather than a passive shopping stop.",
+      "user_reviews": [
+        "A strong Jaipur craft experience and a good hands-on activity for travelers who want something beyond monuments."
+      ]
+    }
+  },
+  "dining_directory": {
+    "rawat_mishthan_bhandar": {
+      "name": "Rawat Mishthan Bhandar",
+      "average_score": 4.7,
+      "dietary_tags": [
+        "pure-veg",
+        "vegan-options"
+      ],
+      "cuisine_type": "Rajasthani Street Food / Sweets",
+      "signature_dishes": [
+        "Pyaaz Kachori",
+        "Mawa Kachori"
+      ],
+      "budget_tier": "low",
+      "typical_wait_time": "15-20 mins",
+      "tips_from_reddit_and_maps": [
+        "Extremely crowded during breakfast, buy coupons first.",
+        "Onion kachori is heavily spiced but a must-try."
+      ]
+    },
+    "laxmi_misthan_bhandar": {
+      "name": "Laxmi Misthan Bhandar (LMB)",
+      "average_score": 4.3,
+      "dietary_tags": [
+        "pure-veg"
+      ],
+      "cuisine_type": "Rajasthani Thali / Fine Sweets",
+      "signature_dishes": [
+        "Rajasthani Thali",
+        "Ghewar"
+      ],
+      "budget_tier": "medium-high",
+      "typical_wait_time": "10-15 mins",
+      "tips_from_reddit_and_maps": [
+        "Thali is slightly expensive but gives a complete taste of Rajasthani cuisine.",
+        "Located inside Johri Bazaar, perfect stop during shopping."
+      ]
+    },
+    "rajmahal_palace_breakfast": {
+      "name": "Rajmahal Palace Breakfast",
+      "average_score": null,
+      "dietary_tags": [
+        "vegetarian-options",
+        "mixed-breakfast"
+      ],
+      "cuisine_type": "Luxury hotel breakfast / palace dining",
+      "signature_dishes": [
+        "Pancakes",
+        "Poha",
+        "Stuffed masala item",
+        "Sweet lassi"
+      ],
+      "budget_tier": "high",
+      "typical_wait_time": "Reservation recommended",
+      "tips_from_reddit_and_maps": [
+        "The vlog frames it as very expensive, roughly ₹3600 plus GST per person.",
+        "Best for palace ambience, garden photos, and a slow premium breakfast rather than value-for-money eating.",
+        "Go hungry; the group felt full quickly and joked that they could not fully recover the price through food."
+      ]
+    },
+    "ghewar_local_friend_pickup": {
+      "name": "Ghewar from a local friend/source",
+      "average_score": null,
+      "dietary_tags": [
+        "vegetarian",
+        "sweet"
+      ],
+      "cuisine_type": "Rajasthani sweet",
+      "signature_dishes": [
+        "Ghewar"
+      ],
+      "budget_tier": "low-medium",
+      "typical_wait_time": "Varies by shop",
+      "tips_from_reddit_and_maps": [
+        "Ghewar appears as an easy local sweet to bring back to a BnB or share with the group.",
+        "Good low-effort Jaipur food experience when the group is resting indoors."
+      ]
+    },
+    "bnb_self_catering": {
+      "name": "BnB self-catering and delivery",
+      "average_score": null,
+      "dietary_tags": [
+        "flexible"
+      ],
+      "cuisine_type": "Self-cooked / ordered food",
+      "signature_dishes": [
+        "Poha",
+        "Maggi",
+        "Mango shake"
+      ],
+      "budget_tier": "low-medium",
+      "typical_wait_time": "Depends on delivery and prep",
+      "tips_from_reddit_and_maps": [
+        "A BnB with a kitchen can support content shoots, late-night snacks, and relaxed group meals.",
+        "Clean food containers quickly in Jaipur heat or ants can become a problem.",
+        "Stock the fridge early if planning shoot days or long indoor stays."
+      ]
+    }
+  },
+  "vlog_insights": {
+    "sources": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "video_id": "OAkrojCw9SA",
+        "video_title": "unknown",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_OAkrojCw9SA",
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "video_id": "OAkrojCw9SA",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:03:58.062Z"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "video_id": "u6Ol9OIe_As",
+        "video_title": "unknown",
+        "transcript_source": "youtube_transcript_api",
+        "trip_style_tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        }
+      },
+      {
+        "source_id": "youtube_u6Ol9OIe_As",
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "",
+        "video_id": "u6Ol9OIe_As",
+        "provider": "python",
+        "transcript_source": "youtube_transcript_api",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "transcript_retained": false,
+        "ingested_at": "2026-06-24T10:51:50.458Z"
+      }
+    ],
+    "itinerary_patterns": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Short road-trip Jaipur staycation",
+        "details": "The group used Jaipur as a quick replacement trip after another plan was cancelled, making it suitable for a flexible 2-3 day friend/couple-plus-one getaway."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Arrival day kept light",
+        "details": "After reaching Jaipur, the first day was mostly BnB check-in, settling in, ordering supplies, shooting content, resting, and dinner with a friend."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "BnB as base camp",
+        "details": "A spacious, cute, photo-friendly BnB with kitchen, fridge, multiple rooms, and outdoor areas can work well for groups who want a mix of work, shoots, cooking, and downtime."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "One premium breakfast anchor",
+        "details": "Rajmahal Palace was used as a high-cost breakfast and photo stop rather than a full sightseeing day."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Avoid overplanning the last night",
+        "details": "The group considered Chokhi Dhani for dinner but dropped it because it felt too far and they were tired, then chose dinner delivery and an earlier night return."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Palace stay as a premium anchor",
+        "details": "The itinerary framed City Palace as a special overnight experience, with the stay and dinner itself treated as the main event rather than just a hotel stop."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Monument cluster day",
+        "details": "A practical Jaipur sightseeing loop from this source is City Palace, Jantar Mantar, and Hawa Mahal together, with Hawa Mahal close enough to combine with the palace area."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Early sunrise excursion",
+        "details": "The trip included a very early morning outing for Nahargarh trek and sunrise, showing that Jaipur can reward an early start with a quieter scenic experience."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "pattern": "Mix of iconic sights and local crafts",
+        "details": "The source blends heritage sightseeing with a Blue Pottery workshop, making Jaipur feel like a city where you can alternate between monuments and hands-on cultural activities."
+      }
+    ],
+    "local_tips": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Jaipur heat can affect pacing, so keep midday plans lighter and avoid pushing distant dinner plans after a full day.",
+        "applies_to": [
+          "friends",
+          "couples",
+          "content creators",
+          "road trippers"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "For content creators, prioritize stays with multiple rooms, kitchen access, pretty interiors, and outdoor/garden spots because the accommodation itself can become the shoot location.",
+        "applies_to": [
+          "content creators",
+          "small groups"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "If booking a high-end breakfast like Rajmahal Palace, treat it as both dining and an experience/photo stop to justify the spend.",
+        "applies_to": [
+          "mid-range travelers splurging once",
+          "couples",
+          "creators"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Keep snacks, water, and basic groceries stocked for BnB stays, especially if the itinerary includes long indoor shoots or late-night hunger.",
+        "applies_to": [
+          "groups",
+          "families",
+          "road trippers"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Clean kitchen counters and food vessels quickly in a BnB; leftover food attracted ants in the vlog.",
+        "applies_to": [
+          "BnB stays",
+          "self-catering groups"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "For City Palace, the exclusive dinner experience is the real draw, so book it as an experience rather than expecting a normal sightseeing visit.",
+        "applies_to": [
+          "couples",
+          "mid-range travelers",
+          "luxury-curious travelers"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Jantar Mantar is best appreciated with a guide or enough context to understand the scientific instruments, especially for kids.",
+        "applies_to": [
+          "families",
+          "students",
+          "first-time visitors"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Hawa Mahal is worth seeing from both the outside and inside because many travelers only see the facade and miss the interior context.",
+        "applies_to": [
+          "first-time visitors",
+          "photographers"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "The sunrise trek near Nahargarh is a strong early-morning activity when you want a quieter scenic Jaipur moment away from the main tourist flow.",
+        "applies_to": [
+          "early risers",
+          "couples",
+          "friends"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "At Galtaji, protect your phone, bag, and snacks because monkeys are bold enough to grab things from visitors.",
+        "applies_to": [
+          "all travelers",
+          "families",
+          "solo travelers"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "tip": "Blue Pottery is a worthwhile hands-on stop if you want to leave Jaipur with something you made yourself instead of only buying souvenirs.",
+        "applies_to": [
+          "creators",
+          "couples",
+          "culture-focused travelers"
+        ]
+      }
+    ],
+    "place_mentions": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Rajmahal Palace",
+        "type": "luxury breakfast / palace property",
+        "context": "Visited for an expensive breakfast with poha, pancakes, sweet lassi, pretty pink interiors, gardens, and many photo spots."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Chokhi Dhani",
+        "type": "cultural dinner / thali experience",
+        "context": "Considered for dinner but skipped because it was too far and the group was tired."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Jaipur BnB",
+        "type": "accommodation",
+        "context": "Chosen selectively for cute interiors, kitchen, multiple rooms, fridge, and content-friendly locations."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Ghewar",
+        "type": "local sweet",
+        "context": "Brought by a friend and shared at the BnB as a casual Jaipur food moment."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "City Palace",
+        "type": "royal palace / overnight experience",
+        "context": "Used as a premium stay and dinner experience, including guest-access areas and the Sheesh Mahal dinner setting."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Hawa Mahal",
+        "type": "landmark",
+        "context": "Presented as Jaipur's iconic face and worth seeing from both outside and inside, not just from the road."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Jantar Mantar",
+        "type": "astronomical monument",
+        "context": "Highlighted as a scientific and educational stop that helps visitors understand historical astronomy."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Patrika Gate",
+        "type": "photo spot / meeting point",
+        "context": "Used as a meetup location and described as one of the most Instagrammable places in Jaipur."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Albert Hall Museum",
+        "type": "museum",
+        "context": "Included in the city exploration route as a heritage stop built in 1887."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Nahargarh trek",
+        "type": "sunrise hike / viewpoint",
+        "context": "A local early-morning hike and viewpoint stop used for sunrise and tea."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Jal Mahal",
+        "type": "scenic lake palace viewpoint",
+        "context": "Visited as a scenic stop with birds and nearby chai, especially appealing in the morning."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Galtaji Temple",
+        "type": "hill temple / pilgrimage site",
+        "context": "A hike-up temple complex with sacred bathing traditions and bold monkeys."
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "name": "Blue Pottery workshop",
+        "type": "hands-on craft experience",
+        "context": "A two-hour craft activity where visitors paint and take home what they make."
+      }
+    ],
+    "warnings": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "Do not schedule Chokhi Dhani as a casual backup after a tiring day unless transport and energy are sorted.",
+        "severity": "medium"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "Rajmahal Palace breakfast can feel expensive if the group is not hungry enough or is expecting pure food value.",
+        "severity": "low"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "Jaipur heat was noticeable enough to affect enthusiasm for going out, so keep hydration and rest breaks built in.",
+        "severity": "medium"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "Self-catering BnBs need basic cleanliness discipline; leftover breakfast caused ants in the vlog.",
+        "severity": "low"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "The City Palace dinner experience is exclusive and should be treated as a premium booking rather than a casual walk-in plan.",
+        "severity": "medium"
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "warning": "Galtaji's monkeys can snatch bags or phones, so visitors should secure belongings and avoid dangling food.",
+        "severity": "medium"
+      }
+    ],
+    "experience_summaries": [
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "summary": "This vlog presents Jaipur as a safe, casual, friend-group road trip destination where the stay itself can be part of the experience.",
+        "best_for": [
+          "friend groups",
+          "couples with friends",
+          "content creators",
+          "mid-range travelers"
+        ],
+        "not_ideal_for": [
+          "travelers wanting a tightly packed monument itinerary",
+          "budget travelers avoiding luxury splurges"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=OAkrojCw9SA",
+        "source_title": "",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "raw_local",
+          "creator_type": "small_creator",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "summary": "A balanced Jaipur plan from this source would be: road-trip arrival, aesthetic BnB check-in, light dinner, one slow premium breakfast/photo property visit, optional cultural dinner only if energy and distance work, then return.",
+        "best_for": [
+          "weekend trips",
+          "relaxed itineraries",
+          "groups mixing work and travel"
+        ],
+        "not_ideal_for": [
+          "fast-paced sightseeing trips"
+        ]
+      },
+      {
+        "source_url": "https://www.youtube.com/watch?v=u6Ol9OIe_As",
+        "source_title": "unknown",
+        "tags": {
+          "budget_level": "mid_range",
+          "traveler_type": "mixed",
+          "trip_vibe": "stable_planned",
+          "creator_type": "travel_company",
+          "risk_profile": "safe_mainstream",
+          "language": "english",
+          "season_context": "unknown"
+        },
+        "ingested_at": "2026-06-24T10:03:58.062Z",
+        "summary": "The city works well for a planned heritage loop that combines palace stay, astronomy, iconic facades, sunrise views, and a craft workshop.",
+        "best_for": [
+          "first-time visitors",
+          "families",
+          "couples",
+          "culture-focused travelers"
+        ],
+        "not_ideal_for": [
+          "travelers who dislike early starts",
+          "visitors seeking only nightlife"
+        ]
+      }
+    ]
+  },
+  "last_updated": "2026-06-26T19:13:52.970Z",
+  "city_insights": {
+    "overview": [
+      "Jaipur is strongest as an old-city plus fort destination: combine Hawa Mahal, bazaars, City Palace or Jantar Mantar, then keep a separate Amber/Nahargarh side of town block.",
+      "Heat and travel time matter more than distance on paper; short rides, early starts, and a midday reset make plans work better."
+    ],
+    "landmarks": [
+      "Amber Fort / Amber Palace: anchor fort stop; go early to reduce heat, crowds, and photo friction.",
+      "Hawa Mahal: best as an early old-city photo and walk starting point, not a long standalone stop.",
+      "Jantar Mantar and City Palace: pair naturally with Hawa Mahal and Johri Bazaar in the same old-city block.",
+      "Johri Bazaar and Bapu Bazaar: good for shopping and street atmosphere; negotiate and keep valuables close.",
+      "Patrika Gate: useful for photos when the group wants a lighter stop away from the old-city crowd.",
+      "Nahargarh / Jaigarh / Jal Mahal: best grouped with the Amber side, not squeezed after a tiring market day.",
+      "Galtaji Temple: scenic but has monkeys and uneven movement; better for groups comfortable with a slightly rougher stop.",
+      "Chokhi Dhani: make it a dedicated evening with transport planned; it is far and can feel heavy after a packed day."
+    ],
+    "food": [
+      "Rawat is a practical kachori/snack stop for classic Jaipur food.",
+      "LMB works for a central old-city vegetarian meal or sweets stop.",
+      "Rajmahal Palace-style breakfasts are a splurge, not a budget default.",
+      "Carry water and use a proper lunch break during hot months instead of stacking street food stops without rest."
+    ],
+    "commute": [
+      "Use e-rickshaws and short autos inside old-city lanes; agree fare before boarding.",
+      "Metro can help on some Jaipur corridors, but last-mile old-city movement still needs e-rickshaw or walking.",
+      "Do not plan Chokhi Dhani or far forts without return transport, especially at night."
+    ],
+    "scams_warnings": [
+      "Agree auto/e-rickshaw fare before sitting, especially around tourist gates and markets.",
+      "Avoid shopping pressure from guide-linked stores unless the group actually wants handicrafts.",
+      "Keep wallets and phones close in crowded bazaars and photo points.",
+      "Do not overpack the day in summer; heat can turn a good route into a fatigue problem.",
+      "Watch monkeys and loose belongings around Galtaji and some fort-side areas."
+    ],
+    "stay_areas": [
+      "MI Road / C-Scheme works for balanced access to food, transport, and old-city rides.",
+      "Old City is atmospheric but less convenient for cars and late returns.",
+      "Bani Park can suit budget stays with manageable access to railway station and central Jaipur."
+    ],
+    "itinerary_patterns": [
+      "Old-city morning: Hawa Mahal, Jantar Mantar or City Palace, Johri Bazaar, then lunch and rest.",
+      "Fort-side block: Amber early, optional Jaigarh or Jal Mahal, then Nahargarh near sunset if energy allows.",
+      "Keep Chokhi Dhani as a separate evening rather than adding it after a full fort-and-market day.",
+      "For low-walking plans, use short e-rickshaw hops between Hawa Mahal, City Palace, Jantar Mantar, and market edges."
+    ],
+    "budget_tips": [
+      "Budget groups should spend on reliable local transport and water breaks before optional premium palace cafes.",
+      "Markets are negotiable; decide buying limits before entering handicraft-heavy areas.",
+      "Shared rides between old city, forts, and hotel areas can save time compared with chasing the cheapest option every leg."
+    ],
+    "season_weather": [
+      "Summer and hot afternoons need early sightseeing, AC lunch, and a slower second half.",
+      "Winter is easier for forts and walking-heavy plans, but popular gates still get crowded.",
+      "Monsoon can improve views but makes uneven fort/temple paths more slippery."
+    ],
+    "local_tips": [
+      "Start old-city walks early before heat and shop crowds build.",
+      "Carry cash for short rides, small food stops, and market purchases.",
+      "Put photo-heavy stops before lunch; after lunch, choose museums, cafes, or a hotel reset if the group is tired."
+    ],
+    "audience_fit": {
+      "friends": [
+        "Old-city food walks, bazaars, fort photos, and a dedicated Chokhi Dhani evening work well if transport is sorted."
+      ],
+      "couples": [
+        "Use a lighter route with Patrika Gate, City Palace, sunset viewpoints, and fewer market errands."
+      ],
+      "family": [
+        "Prefer Amber early, City Palace/Jantar Mantar, proper lunch breaks, and avoid late far-away add-ons with kids or seniors."
+      ],
+      "solo": [
+        "Old-city lanes are rewarding in daylight; keep return rides planned and avoid isolated late-night movement."
+      ],
+      "mixed": [
+        "Split shopping/photo energy from rest needs by using a central lunch reset and optional evening add-ons."
+      ]
+    },
+    "trip_length_fit": {
+      "half_day": [
+        "Old-city snapshot: Hawa Mahal, Jantar Mantar or City Palace, quick bazaar walk, snack stop."
+      ],
+      "one_day": [
+        "Amber early, old city around late morning, lunch/rest, Patrika Gate or Nahargarh sunset depending on energy."
+      ],
+      "weekend_2_3_days": [
+        "Day 1 old city and markets, day 2 Amber/Nahargarh/Jaigarh, day 3 lighter food, museum, or shopping buffer."
+      ],
+      "short_trip_4_7_days": [
+        "Add Galtaji, craft/blue pottery time, slower cafes, and nearby day trips without rushing core sights."
+      ],
+      "under_1_month": [
+        "Use Jaipur as a relaxed base for craft learning, food exploration, and day trips while avoiding daily heat-heavy sightseeing."
+      ]
+    }
+  }
+}

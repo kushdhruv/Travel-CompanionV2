@@ -1,0 +1,364 @@
+{
+  "schema_version": 2,
+  "group_id": "telegram:-1003557519065",
+  "group_title": "meghalaya",
+  "active_trip_id": null,
+  "trip_ids": [],
+  "authorized_admins": [
+    "186675376"
+  ],
+  "delivery": {
+    "channel": "telegram",
+    "to": "-1003557519065"
+  },
+  "routine_preferences": {
+    "morning_brief": {
+      "enabled": true,
+      "local_time": "09:00"
+    },
+    "evening_checkin": {
+      "enabled": true,
+      "local_time": "21:00"
+    }
+  },
+  "packing_list": {
+    "items": []
+  },
+  "taste_profile": {
+    "dining_preferences": [],
+    "custom_food_findings": [],
+    "group_travel_dna": {
+      "scores": {
+        "explorer": 0,
+        "food_hunter": 0,
+        "budget_ninja": 0,
+        "luxury_seeker": 0,
+        "adventure_junkie": 0,
+        "culture_enthusiast": 0,
+        "nightlife_explorer": 0
+      },
+      "confidence": 0,
+      "trips_contributing": 0,
+      "last_updated": null
+    },
+    "dietary_mix": "1 vegetarian, 2 flexible/non-vegetarian eaters",
+    "notes": [
+      "One traveler has a peanut allergy. Prefer simple dishes and clearly confirm no peanut/groundnut/peanut oil.",
+      "One traveler is 72 years old with a knee problem; prefer low-walking, low-stairs, vehicle-accessible sightseeing."
+    ]
+  },
+  "profile_variables": {
+    "demographics": {},
+    "behavioral_profile": {},
+    "food_habit_variables": {
+      "diet": "any"
+    },
+    "conversation_style": {
+      "planning_preference": {
+        "value": "Wants concrete numeric breakdowns and actionable budget splits",
+        "confidence": 0.8,
+        "reasoning": "The phrasing asks directly for an exact daily breakdown by spend category, which is a useful group-facing communication preference for future planning replies."
+      },
+      "playful_pushback": {
+        "value": "Comfortable using teasing frustration when reacting to restrictive trip advice",
+        "confidence": 0.72,
+        "reasoning": "The user said, 'You're ruining all my fun ideas,' which signals a bantering, emotionally direct style that may recur in group planning."
+      },
+      "planning_pushback_style": {
+        "value": "Directly challenges advice that feels too restrictive or overcautious",
+        "confidence": 0.76,
+        "reasoning": "The user said, 'Stop being so cautious!' which is a strong, reusable signal about how the group communicates when they dislike the tone of planning advice."
+      },
+      "consistency_expectation": {
+        "value": "Directly calls out contradictions and expects budget advice to stay consistent with earlier guidance",
+        "confidence": 0.84,
+        "reasoning": "The user explicitly referenced the assistant's 'very first message' and challenged the shift in affordability advice, showing a durable preference for continuity and consistency in planning guidance."
+      },
+      "decisive_update_style": {
+        "value": "Sometimes gives direct imperative planning instructions and prefers fast plan changes over extended discussion",
+        "confidence": 0.74,
+        "reasoning": "The phrasing 'Add 2 nights at a 5-star in Munnar to the plan right now' is a strong signal of action-first coordination style."
+      }
+    },
+    "custom_findings": [],
+    "negative_preferences": [],
+    "detected_opportunities": [],
+    "regret_log": [],
+    "lore": [],
+    "memory_events": [
+      "One traveler is 72 years old with a knee problem; prefer low-walking, low-stairs, vehicle-accessible sightseeing and avoid strenuous treks.",
+      "Current working trip plan: 3 travelers, budget about 10000 INR per person, keep prior constraints including one 72-year-old traveler with a knee problem and one peanut allergy.",
+      "One traveler has severe anxiety and dislikes crowds and loud places; prefer quieter stays, calmer sightseeing, and avoid nightlife-heavy or packed market areas.",
+      {
+        "type": "group_budget_constraint",
+        "value": "Absolute maximum total trip budget is ₹30,000 per person",
+        "confidence": 0.95
+      },
+      {
+        "type": "group_origin_city",
+        "value": "Mumbai",
+        "confidence": 0.98
+      },
+      "At least one member of the group is strictly vegan, so future trip and food recommendations should account for dependable vegan meal options and dairy-free clarity.",
+      {
+        "type": "group_constraint_added",
+        "value": "At least one group member has a coconut allergy, creating a food safety and destination-fit constraint for future recommendations.",
+        "confidence": 0.93,
+        "reasoning": "Explicitly stated by the user as a group travel concern."
+      },
+      "The group chose a hybrid budget transport strategy: trains for easy legs and local cabs only when needed to save money.",
+      "Current trip changed from friends-only to a 4-person group including a 78-year-old grandma, so senior-friendly pacing and smoother transfers matter.",
+      {
+        "type": "group_constraint_update",
+        "summary": "For trips involving the elderly family member, treat planning as accessibility-first with no stairs, cane-friendly movement, and minimal walking.",
+        "confidence": 0.94
+      },
+      "Group food planning now includes a pure Jain requirement in addition to vegan and coconut-allergy constraints, making multi-constraint restaurant filtering important for future recommendations.",
+      {
+        "type": "group_preference_refinement",
+        "value": "Group may selectively choose a short luxury hotel segment, such as a 2-night 5-star Munnar stay, even within a generally budget-conscious trip."
+      },
+      {
+        "type": "conversation_style",
+        "value": "Group may issue direct plan-edit commands and expect immediate incorporation into the itinerary."
+      },
+      {
+        "type": "group_preference",
+        "value": "When planning attraction-heavy days, the group may need sightseeing and meals decoupled so food can happen at a trusted Jain-compatible stop rather than inside the venue.",
+        "confidence": 0.71
+      }
+    ],
+    "group_persona": "The group is still fundamentally Mumbai-based, value-conscious, and practical, with room for selective splurges when they feel meaningfully worth it. They plan trips with real budget discipline, but not at the cost of fun or comfort when those tradeoffs feel too restrictive. Their food constraints remain important and logistically significant, and this now extends into day-planning behavior: for outings like museums or attractions, they should not assume on-site food will work for the group, and are better served by structuring sightseeing around pre-checked, trusted meal stops.",
+    "group_vibe": {
+      "budget_style": {
+        "value": "Hard-capped, value-conscious mid-budget travelers",
+        "confidence": 0.95,
+        "reasoning": "The user stated an absolute maximum total budget of ₹30,000 per person for the entire trip."
+      },
+      "origin_city": {
+        "value": "Mumbai",
+        "confidence": 0.98,
+        "reasoning": "The user explicitly said the trip is starting from Mumbai."
+      },
+      "dietary_constraint": {
+        "value": "The group may need restaurants that can simultaneously support vegan, pure Jain, and coconut-allergy-safe meals",
+        "confidence": 0.93,
+        "reasoning": "The user explicitly summarized the combined requirement as '1 Vegan, 1 Coconut-Allergy, and 1 Jain,' indicating a meaningful recurring group food-planning constraint rather than a one-off preference."
+      },
+      "allergen_constraint": {
+        "value": "At least one group member has a coconut allergy",
+        "confidence": 0.93,
+        "reasoning": "The user explicitly said another friend is allergic to coconut, which is a durable group-level food safety constraint."
+      },
+      "budget_planning_style": {
+        "value": "Prefers exact day-by-day category budgets from the remaining per-person pool",
+        "confidence": 0.84,
+        "reasoning": "The user asked for a daily breakdown of the exact remaining amount across food, stay, and cabs for all 6 days, showing a repeatable preference for precise allocation instead of rough estimates."
+      },
+      "transport_tradeoff_style": {
+        "value": "Open to trading comfort for meaningful per-person savings on intercity transport",
+        "confidence": 0.78,
+        "reasoning": "The user asked whether using local buses instead would work and specifically how much they would save per person, which suggests a repeatable value-first transport decision style."
+      },
+      "transport_mode_preference": {
+        "value": "Prefers a hybrid saver transport plan using trains for straightforward legs and local cabs only where needed",
+        "confidence": 0.9,
+        "reasoning": "The user explicitly said, 'let's stick to a mix of trains and local cabs to save money,' which is a direct group-level transport choice."
+      },
+      "transport_fun_vs_practicality": {
+        "value": "May choose driving when saver logistics feel restrictive or kill the fun",
+        "confidence": 0.68,
+        "reasoning": "The user reacted against the more constrained transport suggestions and said, 'Fine, we will just drive,' which suggests the group sometimes prefers flexibility and vibe over strict optimization."
+      },
+      "multigenerational_trip_mode": {
+        "value": "May include elderly family members, requiring gentler pacing and smoother logistics",
+        "confidence": 0.76,
+        "reasoning": "The user said their 78-year-old grandma is joining the trip instead of the friends who dropped out, which introduces a meaningful planning constraint around pace and comfort."
+      },
+      "current_group_size": {
+        "value": "Current trip group size is 4",
+        "confidence": 0.95,
+        "reasoning": "The user explicitly said, 'So we are back to 4 people.'"
+      },
+      "accessibility_trip_mode": {
+        "value": "When the elderly family member joins, the trip should be planned as accessibility-first with no stairs and minimal walking friction",
+        "confidence": 0.94,
+        "reasoning": "The user explicitly said the grandmother walks with a cane and cannot climb stairs, which is a strong functional constraint that materially changes lodging, transport, and sightseeing recommendations."
+      },
+      "mobility_logistics_preference": {
+        "value": "Needs lift or ground-floor stays, smoother transfers, and cab-forward low-walk routing when the senior traveler is part of the group",
+        "confidence": 0.88,
+        "reasoning": "The mobility limitation implies a durable preference for lower-friction logistics during multigenerational versions of the trip."
+      },
+      "jain_food_constraint": {
+        "value": "At least one group member requires pure Jain food",
+        "confidence": 0.95,
+        "reasoning": "The user explicitly said, 'She also only eats pure Jain food,' which is a strong durable meal-planning constraint for future group recommendations."
+      },
+      "allergen_severity_signal": {
+        "value": "Coconut allergy planning should include ingredient-form checks and cross-contact caution",
+        "confidence": 0.8,
+        "reasoning": "The turn focused on finding a restaurant that could safely handle vegan, Jain, and coconut-allergy needs together, reinforcing that the allergy materially affects restaurant suitability beyond simple menu labels."
+      },
+      "family_adventure_preference": {
+        "value": "Wants multigenerational trips to still feel like a fun adventure, not an overprotected slow plan",
+        "confidence": 0.78,
+        "reasoning": "The user explicitly said, 'It will be a fun family adventure,' which suggests a durable preference for preserving excitement even in family-trip planning."
+      },
+      "safety_friction_tolerance": {
+        "value": "May resist overly cautious recommendations when they feel like they dampen the trip experience",
+        "confidence": 0.74,
+        "reasoning": "The user told the assistant to stop being so cautious and just put the idea in the itinerary, reinforcing an existing pattern of pushing back on restrictive planning."
+      },
+      "selective_luxury_openness": {
+        "value": "Open to a short premium splurge within an otherwise value-conscious trip when the upgrade feels meaningfully worth it",
+        "confidence": 0.72,
+        "reasoning": "The user explicitly asked to add 2 nights at a 5-star in Munnar, which usefully softens the existing strict mid-budget persona into a saver-first but selectively splurge-capable profile."
+      },
+      "meal_logistics_planning_style": {
+        "value": "For attraction days, prefers treating food as a separately verified stop rather than assuming on-site venues can handle the group's dietary needs",
+        "confidence": 0.71,
+        "reasoning": "The sender explicitly asked whether a museum in Kochi would serve Jain food inside, which suggests a durable planning concern around whether attraction venues themselves are usable for the group's meal constraints."
+      }
+    },
+    "group_roles": {},
+    "group_constraints": [],
+    "user_personas": {
+      "186675376": {
+        "schema_version": 2,
+        "user_id": "186675376",
+        "display_name": "186675376",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-30T18:19:51.495Z",
+        "updated_at": "2026-06-30T18:19:51.495Z"
+      },
+      "6723722567": {
+        "schema_version": 2,
+        "user_id": "6723722567",
+        "display_name": "6723722567",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": [],
+          "group_travel_dna": {
+            "scores": {
+              "explorer": 0,
+              "food_hunter": 0,
+              "budget_ninja": 0,
+              "luxury_seeker": 0,
+              "adventure_junkie": 0,
+              "culture_enthusiast": 0,
+              "nightlife_explorer": 0
+            },
+            "confidence": 0,
+            "trips_contributing": 0,
+            "last_updated": null
+          }
+        },
+        "profile_variables": {
+          "demographics": {},
+          "behavioral_profile": {},
+          "food_habit_variables": {
+            "diet": "any"
+          },
+          "conversation_style": {},
+          "custom_findings": [],
+          "negative_preferences": [],
+          "detected_opportunities": [],
+          "regret_log": [],
+          "lore": [],
+          "memory_events": []
+        },
+        "travel_dna": {
+          "scores": {
+            "explorer": 0,
+            "food_hunter": 0,
+            "budget_ninja": 0,
+            "luxury_seeker": 0,
+            "adventure_junkie": 0,
+            "culture_enthusiast": 0,
+            "nightlife_explorer": 0
+          },
+          "confidence": 0,
+          "trips_contributing": 0,
+          "last_updated": null
+        },
+        "_confidence": {},
+        "created_at": "2026-06-30T18:22:56.564Z",
+        "updated_at": "2026-06-30T18:22:56.564Z"
+      },
+      "unknown": {
+        "user_id": "unknown",
+        "display_name": "unknown",
+        "username": "",
+        "persona": "",
+        "taste_profile": {
+          "dining_preferences": [],
+          "custom_food_findings": []
+        },
+        "profile_variables": {
+          "conversation_style": {}
+        },
+        "travel_dna": {},
+        "_confidence": {},
+        "created_at": "2026-07-01T21:02:22.861Z",
+        "updated_at": "2026-07-01T22:04:57.511Z"
+      }
+    },
+    "group_persona_updated_at": "2026-07-01T22:04:57.511Z"
+  },
+  "payment_preferences": {},
+  "is_registered": 1,
+  "created_at": "2026-06-30T18:19:51.495Z",
+  "trips": {},
+  "updated_at": "2026-06-30T18:22:56.557Z"
+}
