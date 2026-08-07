@@ -1,6 +1,12 @@
 # Travel Companion
 
+[![Telegram Bot API](https://img.shields.io/badge/Telegram-Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://core.telegram.org/bots/api)
+[![Agent Harness](https://img.shields.io/badge/Harness-OpenClaw-000000?style=flat-square)](https://github.com/openclaw)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docker.com)
+
 A conversational travel assistant deployed over Telegram, built on the [OpenClaw](https://github.com/openclaw) agent harness. It plans trips, tracks shared expenses, and remembers what each traveller actually likes — across both direct chats and group conversations.
+
 
 ---
 
